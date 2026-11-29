@@ -2087,28 +2087,30 @@ Enjoy 🤩
   - [Epic Privacy Browser](https://epicbrowser.com) 始终在私密模式下运行
   - ![GitHub Repo stars](https://img.shields.io/github/stars/win32ss/supermium) [Supermium](https://github.com/win32ss/supermium) 兼容XP、2003、Vista、7 和 8.x
   - [Samsung Browser](https://browser.samsung.com/) (Windows, Android) 三星浏览器，桌面浏览器基于 Chromium
+  - ![GitHub Repo stars](https://img.shields.io/github/stars/vortexnode/SBrowserX) [SBrowserX](https://github.com/vortexnode/SBrowserX) (Android)
   - [Tempest Browser](https://tempest.com/browser) 暴风雨浏览器
   - ![GitHub Repo stars](https://img.shields.io/github/stars/minbrowser/min) [Min Browser](https://github.com/minbrowser/min) 开源，Chromium 内核
   - ![GitHub Repo stars](https://img.shields.io/github/stars/uazo/cromite) [Cromite](https://github.com/uazo/cromite) (Android, Windows, Linux) Cromite是从Bromite fork（分支）出来的项目，内置广告拦截功能和隐私保护，Win版是绿色版
   - ![GitHub Repo stars](https://img.shields.io/github/stars/gonzazoid/Ultimatum) [Ultimatum](https://github.com/gonzazoid/Ultimatum) (Android) Ultimatum is a chromium fork with webextensions support
   - ![GitHub Repo stars](https://img.shields.io/github/stars/imputnet/helium) [Helium](https://github.com/imputnet/helium) Chromium (fork), 氦气, 来自imputnet团队(开发过cobalt.tools), based on ungoogled-chromium，将支持 Widevine DRM，支持MV2，内置uBO  ⭐
-  - [Wavebox](https://wavebox.io) 💵
+  - [Wavebox](https://wavebox.io) (macOS, Windows, Linux)💵
   - ![GitHub Repo stars](https://img.shields.io/github/stars/MiddleSchoolStudent/BotBrowser) [BotBrowser](https://github.com/MiddleSchoolStudent/BotBrowser) (Windows, macOS, Linux) 绕过 Cloudflare、Shape、PerimeterX、Datadome、Akamai、Kasada、hCaptcha、FunCaptcha 和 reCAPTCHA
-  - ![GitHub Repo stars](https://img.shields.io/github/stars/multiboxlabs/flow-browser) [Flow Browser](https://github.com/multiboxlabs/flow-browser) built on Electron.由于 Electron 的存在，性能会有所下降
-  - ![GitHub Repo stars](https://img.shields.io/github/stars/browseros-ai/BrowserOS) [BrowserOS](https://github.com/browseros-ai/BrowserOS) (macOS, 即将支持 Linux) 在您的浏览器上运行的AI代理，而不是在云中运行
+  - ![GitHub Repo stars](https://img.shields.io/github/stars/multiboxlabs/flow-browser) [Flow Browser](https://github.com/multiboxlabs/flow-browser) built on Electron. 由于 Electron 的存在，性能会有所下降
+  - ![GitHub Repo stars](https://img.shields.io/github/stars/browseros-ai/BrowserOS) [BrowserOS](https://github.com/browseros-ai/BrowserOS) (macOS, Linux) 在您的浏览器上运行的AI代理，而不是在云中运行
   - ![GitHub Repo stars](https://img.shields.io/github/stars/the-ora/browser) [Ora Browser](https://github.com/the-ora/browser) (macOS)
   - [AdsPower](https://www.adspower.com) 指纹浏览器
   - [Sailfish](https://github.com/SailfishBrowser) (iOS, macOS) Open source Chromium Engine
-  - [Elixir](https://github.com/SF-FLAM/ElixirBrowser) (Android) a Chromium-based browser with full extension support
+  - [Elixir](https://github.com/SF-FLAM/ElixirBrowser) (Android) Chromium-based browser with full extension support
   - ![GitHub Repo stars](https://img.shields.io/github/stars/VictorKildahl/cra) [Cra Browser](https://github.com/VictorKildahl/cra) (macOS, iOS) Chromium-based, solo developer
-  - ![GitHub Repo stars](https://img.shields.io/github/stars/mantrakp04/ardia) [Ardia](https://github.com/mantrakp04/ardia) (macOS) Chromium-based
+  - ![GitHub Repo stars](https://img.shields.io/github/stars/mantrakp04/ardia) [Ardia](https://github.com/mantrakp04/ardia) (Windows, macOS, Linux, iOS, Android) Chromium-based，Rust写的
   - ![GitHub Repo stars](https://img.shields.io/github/stars/razegrowth/Quo) [Quo](https://github.com/razegrowth/Quo)
   - ![GitHub Repo stars](https://img.shields.io/github/stars/Compass-Browser/Compass) [Compass](https://github.com/Compass-Browser/Compass)
-  - ![GitHub Repo stars](https://img.shields.io/github/stars/MartinPTielemans/ilo) [ilo] (https://github.com/MartinPTielemans/ilo)
+  - ![GitHub Repo stars](https://img.shields.io/github/stars/MartinPTielemans/ilo) [ilo](https://github.com/MartinPTielemans/ilo)
   - [Slimjet](https://www.slimjet.com) (Windows, macOS, Linux) Blink，FlashPeak Inc.总部在美国得克萨斯州奥斯丁市
   - [Luma](https://lumabrowser.dev/)  (Windows) from Italy
-  - ![GitHub Repo stars](https://img.shields.io/github/stars/magnetite-browser/magnetite) [Magnetite](https://github.com/magnetite-browser/magnetite)
+  - ![GitHub Repo stars](https://img.shields.io/github/stars/magnetite-browser/magnetite) [Magnetite](https://github.com/magnetite-browser/magnetite) Rust写的, Chromium (CEF)
   - [Strawberry browser](https://strawberrybrowser.com/)
+  - [Orbit Browser](https://github.com/emilnator/orbit) (macOS) 基于 Chromium，通过 CEF 嵌入，Rust写的
 
 
 
@@ -2124,7 +2126,7 @@ Enjoy 🤩
   - [Quetta Browser](https://www.quetta.net) (Windows, macOS, iOS, Android)
   - ![GitHub Repo stars](https://img.shields.io/github/stars/phibrowser/phibrowser-mac) [Phi Browser](https://github.com/phibrowser/phibrowser-mac) (macOS, Windows) Chromium (fork)
   - ![GitHub Repo stars](https://img.shields.io/github/stars/zephium-browser/zephium) [Zephium](https://github.com/zephium-browser/zephium) (Windows, macOS) Chromium (fork), WebKit on macOS, the engine Safari uses, and WebView2 on Windows
-  - ![GitHub Repo stars](https://img.shields.io/github/stars/driceroland/Search) [Search](https://github.com/driceroland/Search) (macOS, iOS)
+  - ![GitHub Repo stars](https://img.shields.io/github/stars/driceroland/Search) [Search](https://github.com/driceroland/Search) (macOS, iOS) WebKit
 
 - **Firefox，Gecko 内核**
   - ![GitHub Repo stars](https://img.shields.io/github/stars/mozilla-firefox/firefox) [Firefox](https://github.com/mozilla-firefox/firefox) Gecko引擎，支持Widevine。建议至少每 2 年登录一次以保持活跃 ⭐
