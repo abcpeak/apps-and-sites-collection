@@ -494,7 +494,8 @@ Enjoy 🤩
   - [TikTok Analyzer](https://urlebird.com)
 - [Ticketmaster](https://www.ticketmaster.com)
 - [Amazon Prime Video](https://www.amazon.com/gp/video/storefront)
-- [Stream](https://www.stremio.com) 媒体中心
+- [Stremio](https://www.stremio.com) 媒体中心
+- [Linkstreams](https://linkstreams.app/) (Android, Android TV) 用短码分享 Stremio 插件列表，无需注册。每台设备单独保存观看进度。
 - [IMDB](https://www.imdb.com) IMDb 是亚马逊旗下公司
 - [Vimeo](https://vimeo.com)
 - [Netflix](https://www.netflix.com) 网飞
