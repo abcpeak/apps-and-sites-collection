@@ -40,6 +40,7 @@ Enjoy 🤩
 - 在线PDF编辑: [sejda.com/pdf-editor](https://www.sejda.com/pdf-editor)
 - 压缩: [tinywow.com/pdf/compress](https://tinywow.com/pdf/compress)、[pdf2go.com/compress-pdf](https://www.pdf2go.com/compress-pdf)
 - 在线PDF转换工具: [Smallpdf](https://smallpdf.com)、[cleverpdf](https://www.cleverpdf.com/cn)
+- [PDF Fan](https://pdf.fan/) 在线 PDF 工具集，支持合并、拆分、插入页面、压缩和格式转换。可在浏览器中预览并调整页面顺序。
 - [PDF-XChange Editor Plus](https://www.tracker-software.com/product/downloads) PDF编辑
 - ![GitHub Repo stars](https://img.shields.io/github/stars/storytold/pdfcraft) [PdfCraft](https://github.com/storytold/pdfcraft) (Windows, Linux, macOS) ⭐
 - ![GitHub Repo stars](https://img.shields.io/github/stars/ocrmypdf/OCRmyPDF) [OCRmyPDF](https://github.com/ocrmypdf/OCRmyPDF)
