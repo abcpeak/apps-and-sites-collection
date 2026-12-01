@@ -73,7 +73,7 @@ Enjoy 🤩
 - ![GitHub Repo stars](https://img.shields.io/github/stars/koreader/koreader) [KOReader](https://github.com/koreader/koreader) (Android, Linux) ⭐
 - [NeatReader](https://www.neat-reader.com) ePub Reader
 - [BookFusion](https://www.bookfusion.com) eBook Reader, Manager & Cloud
-- [ePubkit](https://epubkit.app) (Windows, macOS) 将网页转换为EPUB电子书
+- [ePubkit](https://epubkit.app) (Windows, macOS) Convert web page to EPUB e-book
 - [Yomu EBook Reader](https://apps.apple.com/app/id562211012) (iOS)
 - [英阅阅读器(EReader)](https://apps.apple.com/app/id1558805880) (iOS, Android)
 - [PocketBook](https://pocketbook.ch/en-ch/app)
@@ -87,6 +87,7 @@ Enjoy 🤩
 - ![GitHub Repo stars](https://img.shields.io/github/stars/santinic/audiblez) [audiblez](https://github.com/santinic/audiblez) Generate audiobooks from e-books
 - ![GitHub Repo stars](https://img.shields.io/github/stars/debpalash/VoiceStudio) [VoiceStudio](https://github.com/debpalash/VoiceStudio) audiobook creation
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Anxcye/anx-reader) [Anx Reader](https://github.com/Anxcye/anx-reader) (Windows, macOS, iOS, Android) support various e-book formats ⭐
+- ![GitHub Repo stars](https://img.shields.io/github/stars/Aryan-Raj3112/episteme) [Episteme Reader](https://github.com/Aryan-Raj3112/episteme)
 
 ### 📓Library Resource Repository 图书资源库
 
@@ -1473,6 +1474,7 @@ Enjoy 🤩
 - [Newsblur](https://www.newsblur.com)
 - ![GitHub Repo stars](https://img.shields.io/github/stars/prof18/feed-flow) [FeedFlow](https://github.com/prof18/feed-flow) (Windows, Android, iOS, macOS) 开源免费RSSReader
 - [Pintap: An RSS Reader](https://apps.apple.com/us/app/pintap-an-rss-reader/id6463398545)
+- ![GitHub Repo stars](https://img.shields.io/github/stars/t21dev/turbo-reader) [Turbo Reader](https://github.com/t21dev/turbo-reader) (Windows, Android, macOS) RSS reader built with Rust
 - ![GitHub Repo stars](https://img.shields.io/github/stars/spacecowboy/Feeder) [Feeder](https://github.com/spacecowboy/Feeder) (Android) RSS reader app
 - [feeeed](https://apps.apple.com/us/app/feeeed-rss-reader-and-more/id1600187490) (iOS, macOS) ⭐
 - ![GitHub Repo stars](https://img.shields.io/github/stars/DIYgod/RSSHub) [RSSHub](https://github.com/DIYgod/RSSHub) RSS feed generator
@@ -1492,8 +1494,6 @@ Enjoy 🤩
 
 订阅源
 - [tidings-rss](https://github.com/fuxiaoai/tidings-rss)
-
-
 
 ### 🔐Password Manager 密码管理 PWM
 
