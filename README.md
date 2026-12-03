@@ -58,7 +58,10 @@ Enjoy 🤩
 ### 📙Reading 看书软件 电子书
 
 - [Audible](https://www.audible.com) 有声电子书
+- ![GitHub Repo stars](https://img.shields.io/github/stars/Aidoku/Aidoku) [Aidoku](https://github.com/Aidoku/Aidoku) 漫画阅读器 ⭐
+	- [Aidoku-Community/sources](https://github.com/Aidoku-Community/sources)
 - ![GitHub Repo stars](https://img.shields.io/github/stars/readest/readest) [Readest](https://github.com/readest/readest) (全平台) 免费版500M存储⭐
+- ![GitHub Repo stars](https://img.shields.io/github/stars/sobranie2406/modureader) [modureader](https://github.com/sobranie2406/modureader) 默读 ebook and PDF reader
 - [Libby, by OverDrive](https://libbyapp.com)
 - [Amazon Kindle](https://www.amazon.com/b?ie=UTF8&node=16571048011)
 - [Moon+ Reader Pro](https://play.google.com/store/apps/details?id=com.flyersoft.moonreader) (Android) 静读天下
@@ -1832,6 +1835,7 @@ Enjoy 🤩
   - ![GitHub Repo stars](https://img.shields.io/github/stars/zhongyang219/TrafficMonitor) [TrafficMonitor](https://github.com/zhongyang219/TrafficMonitor) 显示网速、CPU及内存利用率的桌面悬浮窗软件 Feb 10, 2025
   - ![GitHub Repo stars](https://img.shields.io/github/stars/Diorser/LiteMonitor) [LiteMonitor](https://github.com/Diorser/LiteMonitor) 桌面硬件监控软件，实时监测 CPU、GPU、内存、磁盘、网络等系统性能
   - [Net Speed Meter](https://netspeedm.com) 显示网速的软件
+  - ![GitHub Repo stars](https://img.shields.io/github/stars/domcyrus/rustnet) [RustNet](https://github.com/domcyrus/rustnet) 终端网络监控 built with Rust
   - [Test your IPv6](https://test-ipv6.com)
   - ![GitHub Repo stars](https://img.shields.io/github/stars/GyulyVGC/sniffnet) [sniffnet](https://github.com/GyulyVGC/sniffnet) 监控网络，互联网流量流向的国家和域名信息、使用的协议，了解哪些应用和程序正在占用你的带宽，Built with Rust ⭐
   - Speed Test 网速测试：[Speed Cloudflare](https://speed.cloudflare.com), [Speedtest](https://www.speedtest.net)、[fast](https://fast.com)、[LibreSpeed](https://librespeed.org)
@@ -2014,6 +2018,7 @@ Enjoy 🤩
 - [中文输入法](https://apps.microsoft.com/detail/xpfpt96q7b9s4n?launch=true&hl=zh-CN&gl=CN) (Windows) 微软出的输入法。简单，准确，更懂中文
 - ![GitHub Repo stars](https://img.shields.io/github/stars/rime/weasel) [Rime 中州韻輸入法引擎](https://github.com/rime/weasel) (小狼毫 weasel for Win；鼠须管 squirrel for macOS；中州韵 Linux + IBus 輸入法框架) 跨平台开源免费 ⭐
   - ![GitHub Repo stars](https://img.shields.io/github/stars/gurecn/YuyanIme) [YuyanIme](https://github.com/gurecn/YuyanIme) (Android) 雨燕拼音输入法
+  - [Rime](https://github.com/oodzchen/rime-desktop) 裘钟，跨平台图形化管理 Rime 输入法配置
 - [仓输入法](https://apps.apple.com/us/app/%E4%BB%93%E8%BE%93%E5%85%A5%E6%B3%95/id6446617683) (iOS)
 - ![GitHub Repo stars](https://img.shields.io/github/stars/qingjian-team/qingjian) [青简 Qingjian](https://github.com/qingjian-team/qingjian/) (Windows, macOS, Linux, Android)
 - ![GitHub Repo stars](https://img.shields.io/github/stars/metasequoiaime/MSIME-Windows) [水杉输入法](https://github.com/metasequoiaime/MSIME-Windows) (Windows, macOS, iOS, Linux, Android)
@@ -2102,7 +2107,7 @@ Enjoy 🤩
   - [Sailfish](https://github.com/SailfishBrowser) (iOS, macOS) Open source Chromium Engine
   - [Elixir](https://github.com/SF-FLAM/ElixirBrowser) (Android) Chromium-based browser with full extension support
   - ![GitHub Repo stars](https://img.shields.io/github/stars/VictorKildahl/cra) [Cra Browser](https://github.com/VictorKildahl/cra) (macOS, iOS) Chromium-based, solo developer
-  - ![GitHub Repo stars](https://img.shields.io/github/stars/mantrakp04/ardia) [Ardia](https://github.com/mantrakp04/ardia) (Windows, macOS, Linux, iOS, Android) Chromium-based，Built with Rust
+  - ![GitHub Repo stars](https://img.shields.io/github/stars/mantrakp04/ardia) [Ardia](https://github.com/mantrakp04/ardia) (Windows, macOS, Linux, iOS, Android) Chromium-based. Built with Rust, Helium core
   - ![GitHub Repo stars](https://img.shields.io/github/stars/razegrowth/Quo) [Quo](https://github.com/razegrowth/Quo)
   - ![GitHub Repo stars](https://img.shields.io/github/stars/Compass-Browser/Compass) [Compass](https://github.com/Compass-Browser/Compass)
   - ![GitHub Repo stars](https://img.shields.io/github/stars/MartinPTielemans/ilo) [ilo](https://github.com/MartinPTielemans/ilo)
@@ -2154,7 +2159,7 @@ Enjoy 🤩
   - [Falkon](https://www.falkon.org) 使用QtWebEngine渲染引擎的KDE Web浏览器
   - ![GitHub Repo stars](https://img.shields.io/github/stars/qutebrowser/qutebrowser) [qutebrowser](https://github.com/qutebrowser/qutebrowser) (Windows, macOS) QtWebEngine引擎，A keyboard-driven, vim-like browser based on Python and Qt.
 
-- ![GitHub Repo stars](https://img.shields.io/github/stars/LadybirdBrowser/ladybird) [Ladybird](https://github.com/LadybirdBrowser/ladybird) (Linux, macOS) using a novel engine based on web standards ⭐⭐
+- ![GitHub Repo stars](https://img.shields.io/github/stars/LadybirdBrowser/ladybird) [Ladybird](https://github.com/LadybirdBrowser/ladybird) (Linux, macOS) 瓢虫，using a novel engine based on web standards ⭐⭐
   - ![GitHub Repo stars](https://img.shields.io/github/stars/elarisbrowser/elaris) [Elaris web browser](https://github.com/elarisbrowser/elaris) (Linux, macOS)
 
 
@@ -2364,6 +2369,7 @@ Enjoy 🤩
 - [Google Drive](https://drive.google.com) 免费15G，单文件5G
   - [Google Photos](https://photos.google.com) 来自谷歌
 - [iCloud](https://www.icloud.com) 来自苹果，免费5G ⭐
+	- ![GitHub Repo stars](https://img.shields.io/github/stars/YashwanthKamireddi/Skykeep) [Skykeep](https://github.com/YashwanthKamireddi/Skykeep)
 - [Dropbox](https://www.dropbox.com) 支持live图，免费版限制三台设备，12个月内活跃
 - [MEGA](https://mega.nz) 来自新西兰，免费20G，3个月内活跃，支持Save HEIC as JPG
 - [Box](https://www.box.com) 总部位于美国，免费版单文件限制250Mb
@@ -2616,7 +2622,7 @@ Enjoy 🤩
   - ![GitHub Repo stars](https://img.shields.io/github/stars/FrizzleM/SideInstaller) [SideInstaller](https://github.com/FrizzleM/SideInstaller) An an app that installs Sidestore on iOS 27, fully on-device
   - ![GitHub Repo stars](https://img.shields.io/github/stars/nab138/iloader) [iloader](https://github.com/nab138/iloader) (Windows, Linux, macOS) Install SideStore ⭐
   - ![GitHub Repo stars](https://img.shields.io/github/stars/opa334/TrollStore) [TrollStore](https://github.com/opa334/TrollStore) 巨魔商店，需越狱（电话录音，收费游戏免费装，无限制的音乐软件，强力去广告）
-
+- ![GitHub Repo stars](https://img.shields.io/github/stars/barismd/BariStore) [BariStore](https://github.com/barismd/BariStore)
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Lakr233/Asspp) [Asspp](https://github.com/Lakr233/Asspp) 一个界面管理多个 Apple ID，还能获取历史版本
 - [ESign Reborn](https://esignreborn.com/zh-hans/) ESign iOS 的替代品
 -  ![GitHub Repo stars](https://img.shields.io/github/stars/LiveContainer/LiveContainer) [LiveContainer](https://github.com/LiveContainer/LiveContainer) Run iOS apps without actually installing them
@@ -2628,7 +2634,7 @@ Enjoy 🤩
 - [AirSign](https://tarplay.com/airsign/guide) 无需PC或Mac，即可直接在设备上签名和安装应用
 - [ForgeSign](https://github.com/Mesutcydev/ForgeSign-iOS) iPhone和iPad的设备内IPA重签名器
 - [AltLoad](https://github.com/mirazbakis/AltLoad) install AltStore and SideStore completely on-device
-- [AltDirect](https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/all-apps.json) SideStore Source
+- AltStore SideStore Source: [AltGallery](https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/all-apps.json) , [Apollo for Reddit](https://github.com/Balackburn/Apollo)
 - ![GitHub Repo stars](https://img.shields.io/github/stars/missuo/resign) [IPA-Resign](https://github.com/missuo/resign) IPA签名工具
 - [Sideloadly](https://sideloadly.io) IPA签名工具
 - ![GitHub Repo stars](https://img.shields.io/github/stars/DanTheMan827/ios-app-signer) [iOS App Signer](https://dantheman827.github.io/ios-app-signer) IPA签名工具
@@ -2718,6 +2724,7 @@ Enjoy 🤩
 ### 💻Virtual Machine 虚拟机
 
 - [Parallels Desktop for Mac](https://www.parallels.com) (macOS)
+- ![GitHub Repo stars](https://img.shields.io/github/stars/mxhm11cr/WSM) [WSM](https://github.com/mxhm11cr/WSM) Run macOS applications on Windows ⭐
 - [Oracle VirtualBox](https://www.virtualbox.org/wiki/Downloads) 开源免费软件 ⭐
 - [VMware Workstation Pro (Free)](https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware%20Workstation%20Pro&freeDownloads=true) (Windows, Linux) 已被博通Broadcom收购，免费向所有用户开放包括商用，Pro可以同时运行多个虚拟机
   - [VMware macOS Unlocker](https://github.com/paolo-projects/unlocker) 由于VMware Workstation不支持macOS，用此工具就可以使用Apple虚拟机
