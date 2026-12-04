@@ -2494,12 +2494,13 @@ Enjoy 🤩
 ### 🖱️Remote Access and Control 远程访问控制
 
 - [Windows App](https://learn.microsoft.com/en-us/windows-app/get-started-connect-devices-desktops-apps) 微软远程桌面应用 Microsoft Remote Desktop
+- ![GitHub Repo stars](https://img.shields.io/github/stars/burakgon/OpenScreens) [OpenScreens](https://github.com/burakgon/OpenScreens) Remote desktop for Mac, iPhone and iPad
 - [TeamViewer](https://www.teamviewer.com/en-us)
   - [TeamViewer QuickSupport](https://www.teamviewer.com/en/info/quicksupport)
 - [AnyDesk](https://anydesk.com/zhs) 德国公司 ⭐
 - [Anyviewer](https://www.anyviewer.com) 傲梅免费远程桌面软件
 - [Chrome Remote Desktop](https://remotedesktop.google.com/access)
-- ![GitHub Repo stars](https://img.shields.io/github/stars/rustdesk/rustdesk) [RustDesk](https://rustdesk.com) 开源远程桌面客户端软件，可以把中继服务器改成自己的服务器，Built with Rust ⭐
+- ![GitHub Repo stars](https://img.shields.io/github/stars/rustdesk/rustdesk) [RustDesk](https://rustdesk.com) 远程桌面，可把中继服务器改成自己的，Built with Rust ⭐
 - [HelpWire](https://www.helpwire.app)
 - ![GitHub Repo stars](https://img.shields.io/github/stars/galaxy-s10/billd-desk) [BilldDesk](https://github.com/galaxy-s10/billd-desk) 远程桌面控制，Pro版本需付费
 - ![GitHub Repo stars](https://img.shields.io/github/stars/dchapyshev/aspia) [aspia](https://github.com/dchapyshev/aspia)
@@ -2634,7 +2635,7 @@ Enjoy 🤩
 - [AirSign](https://tarplay.com/airsign/guide) 无需PC或Mac，即可直接在设备上签名和安装应用
 - [ForgeSign](https://github.com/Mesutcydev/ForgeSign-iOS) iPhone和iPad的设备内IPA重签名器
 - [AltLoad](https://github.com/mirazbakis/AltLoad) install AltStore and SideStore completely on-device
-- AltStore SideStore Source: [AltGallery](https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/all-apps.json) , [Apollo for Reddit](https://github.com/Balackburn/Apollo)
+- AltStore SideStore Source.json: [AltGallery](https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/all-apps.json) , [Apollo for Reddit](https://github.com/Balackburn/Apollo),[Kernarium](https://raw.githubusercontent.com/imxieyi/Kernarium/main/sideload/source.json)
 - ![GitHub Repo stars](https://img.shields.io/github/stars/missuo/resign) [IPA-Resign](https://github.com/missuo/resign) IPA签名工具
 - [Sideloadly](https://sideloadly.io) IPA签名工具
 - ![GitHub Repo stars](https://img.shields.io/github/stars/DanTheMan827/ios-app-signer) [iOS App Signer](https://dantheman827.github.io/ios-app-signer) IPA签名工具
