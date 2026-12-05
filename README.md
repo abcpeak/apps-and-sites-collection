@@ -1430,6 +1430,7 @@ Enjoy 🤩
 - [SnappyMail](https://github.com/the-djmaze/snappymail)
 - [Eppie](https://github.com/Eppie-io/Eppie-App) 来自爱沙尼亚（Estonia）
 - ![GitHub Repo stars](https://img.shields.io/github/stars/shrivatsav-org/monomail) [monomail](https://github.com/shrivatsav-org/monomail) (Android)
+- ![GitHub Repo stars](https://img.shields.io/github/stars/gopkg-dev/damail) [DaMail](https://github.com/gopkg-dev/damail) AI整合不同邮件
 
 #### Mail Forwarding 邮件转发 邮件别名（Alias）
 
@@ -2640,10 +2641,11 @@ Enjoy 🤩
 - [Sideloadly](https://sideloadly.io) IPA签名工具
 - ![GitHub Repo stars](https://img.shields.io/github/stars/DanTheMan827/ios-app-signer) [iOS App Signer](https://dantheman827.github.io/ios-app-signer) IPA签名工具
 
+-  iOS运行安卓或Linux
+	- [Twoyi](https://twoyi.app/) (iOS, Android) runs a separate Android system on iPhone or Android phone
+	- ![GitHub Repo stars](https://img.shields.io/github/stars/imxieyi/Kernarium) [Andarium](https://github.com/imxieyi/Kernarium) (iOS) iOS运行安卓
+	- [Alinkgram](https://alinkgram.com/apps/plus/) installs Android apps on your iPhone
 
-
-- [Twoyi](https://twoyi.app/) (iOS, Android) runs a separate Android system on iPhone or Android phone
-- ![GitHub Repo stars](https://img.shields.io/github/stars/imxieyi/Kernarium) [Andarium](https://github.com/imxieyi/Kernarium) (iOS) iOS运行安卓
 ### 👾Android
 
 - [Android](https://android.com)
