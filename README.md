@@ -1225,7 +1225,7 @@ Enjoy 🤩
 - ![GitHub Repo stars](https://img.shields.io/github/stars/huggingface/transformers) [Transformers](https://github.com/huggingface/transformers) 支持三个最热门的深度学习库：Jax、PyTorch和TensorFlow
   - [Hugging Face](https://huggingface.co)
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Stability-AI/StableLM) [StableLM](https://github.com/Stability-AI/StableLM) 创业公司Stability AI发布训练的大语言模型
-  - [Stable Diffusion Online](https://stablediffusionweb.com) 无代码生成图像
+  - [Yeri AI (原 Stable Diffusion Online)](https://yeri.ai/) 无代码生成图像
   - [DreamStudio](https://beta.dreamstudio.ai)
   - [Stable Audio](https://stableaudio.com) 文字生成音乐模型
   - ![GitHub Repo stars](https://img.shields.io/github/stars/camenduru/stable-diffusion-webui-colab) [stable-diffusion-webui-colab](https://github.com/camenduru/stable-diffusion-webui-colab)
