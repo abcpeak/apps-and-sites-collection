@@ -1417,6 +1417,7 @@ Enjoy 🤩
 - [Thunderbird](https://www.thunderbird.net) 开源，雷鸟邮件客户端
   - ![GitHub Repo stars](https://img.shields.io/github/stars/thunderbird/thunderbird-android) [K-9 Mail](https://k9mail.app) (Android) Thunderbird
   - [Clean themes for Thunderbird](https://celest-watches.com/clean-themes)
+- ![GitHub Repo stars](https://img.shields.io/github/stars/flectar/mail) [Flectar Mail](https://github.com/flectar/mail) Built with Rust ⭐
 - [Spark Mail](https://sparkmailapp.com) 乌克兰公司Readdle的邮箱产品
 - [Missive](https://missiveapp.com) 需付费
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Foundry376/Mailspring) [Mailspring](https://github.com/Foundry376/Mailspring) (macOS, Linux, Windows)
@@ -1507,6 +1508,7 @@ Enjoy 🤩
 - ![GitHub Repo stars](https://img.shields.io/github/stars/aliasvault/aliasvault) [aliasvault](https://github.com/aliasvault/aliasvault)  self-hostable
 - [Microsoft Password Manager in Edge](https://www.microsoft.com/en-us/edge/download) 
 - [Google Password Manager](https://play.google.com/store/apps/details?id=com.google.android.apps.credentialmanager&pli=1) (Android)
+- ![GitHub Repo stars](https://img.shields.io/github/stars/fwdai/rowel) [Rowel](https://github.com/fwdai/rowel) 没有账号，没有服务器，没有订阅
 - [Samsung Pass](https://www.samsung.com/us/support/owners/app/samsung-pass) (Android)
 - ![GitHub Repo stars](https://img.shields.io/github/stars/bitwarden/clients) [Bitwarden](https://github.com/bitwarden/clients) 支持webdav，可自建服务器，支持 Windows 11 原生通行密钥 ⭐⭐
   - ![GitHub Repo stars](https://img.shields.io/github/stars/shuaiplus/NodeWarden) [Nodewarden](https://github.com/shuaiplus/NodeWarden) Bitwarden-compatible server running on Cloudflare Workers ⭐
@@ -1724,7 +1726,7 @@ Enjoy 🤩
   - [Numms](https://apps.apple.com/cn/app/id1644598526), [Calculator with History+](https://apps.apple.com/us/app/calculator-with-history/id1458583388), [Desktop Calculator](https://apps.apple.com/us/app/desktop-calculator/id6450638014), [Calculator mini](https://apps.apple.com/us/app/calculator-mini-combo/id1672581992)
   - ![GitHub Repo stars](https://img.shields.io/github/stars/clementwzk/OpenCalc) [OpenCalc](https://github.com/clementwzk/OpenCalc) (Android)
 - ![GitHub Repo stars](https://img.shields.io/github/stars/AutoDarkMode/Windows-Auto-Night-Mode) [Windows Auto Dark Mode](https://github.com/AutoDarkMode/Windows-Auto-Night-Mode) 根据本地时间自动启用黑暗模式
-- [NetLimiter](https://www.netlimiter.com) 程序网络控制 Change network configuration
+
 - ![GitHub Repo stars](https://img.shields.io/github/stars/sammwyy/MikuMikuBeam) [MikuMikuBeam](https://github.com/sammwyy/MikuMikuBeam) (Windows, Linux, macOS, Android)只需创建代理列表、用户代理列表文件即可开始测压。支持实时攻击可视化、基于工作线程的攻击处理等
 - [AutoOff](https://www.starcodec.com/en/autooff) 自动关机，最后更新2023.8.10
 - ![GitHub Repo stars](https://img.shields.io/github/stars/lukaslangrock/ShutdownTimerClassic) [ShutdownTimerClassic](https://github.com/lukaslangrock/ShutdownTimerClassic) 自动关机
@@ -1733,11 +1735,13 @@ Enjoy 🤩
 - ![GitHub Repo stars](https://img.shields.io/github/stars/MrKai77/Loop) [Loop](https://github.com/MrKai77/Loop) (macOS) 窗口管理
 - [ShortCat](https://shortcat.app) (macOS) 用键盘操作mac电脑
 - ![GitHub Repo stars](https://img.shields.io/github/stars/noah-nuebling/mac-mouse-fix) [Mac Mouse Fix](https://github.com/noah-nuebling/mac-mouse-fix) (macOS) makes your mouse better
+
 - OCR 图片文字识别
   - ![GitHub Repo stars](https://img.shields.io/github/stars/hiroi-sora/Umi-OCR) [Umi-OCR](https://github.com/hiroi-sora/Umi-OCR) 文字识别工具
   - ![GitHub Repo stars](https://img.shields.io/github/stars/TheJoeFin/Text-Grab) [Text-Grab](https://github.com/TheJoeFin/Text-Grab)
   - [CamScanner +](https://apps.apple.com/us/app/camscanner-ocr-scanner/id388624839) (iOS) OCR Scanner
-  - [Fish IdentifierㆍScuba Dive Log](https://apps.apple.com/app/id1457338313)
+  - [Fish IdentifierㆍScuba Dive Log](https://apps.apple.com/app/id1457338313) (iOS)
+
 - Microsoft Official App 微软官方软件
   - [微软开源项目](https://opensource.microsoft.com)
   - ![GitHub Repo stars](https://img.shields.io/github/stars/Microsoft/vscode) [Visual Studio Code](https://code.visualstudio.com) 微软研发的代码编辑器VS Code 集成开发环境（IDE）
@@ -1749,8 +1753,13 @@ Enjoy 🤩
   - [Wintoys](https://apps.microsoft.com/store/detail/wintoys/9P8LTPGCBZXD?hl=en-us&gl=us)
   - [Windows File Recovery](https://apps.microsoft.com/detail/9n26s50ln705?hl=zh-cn&gl=CN) 微软出品的完全免费的删除文件数据恢复工具
   - [Autoruns](https://learn.microsoft.com/en-us/sysinternals/downloads/autoruns) Change Startup Programs
+
+- 网络管理
 - ![GitHub Repo stars](https://img.shields.io/github/stars/BornToBeRoot/NETworkManager) [NETworkManager](https://github.com/BornToBeRoot/NETworkManager) 管理网络和解决网络问题的强大工具
+- [NetLimiter](https://www.netlimiter.com) 程序网络控制 Change network configuration
 - [My NAT](https://apps.apple.com/us/app/my-nat/id6757288463) (iOS) 网络状态检测
+- ![GitHub Repo stars](https://img.shields.io/github/stars/zheznanohana/nekodrop) [nekodrop](https://github.com/zheznanohana/nekodrop) (Windows) 自带无线网卡在PC上原生收发 AirDrop
+
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Caldis/Mos) [Mos](https://github.com/Caldis/Mos) (macOS) 平滑鼠标滚动效果
 - ![GitHub Repo stars](https://img.shields.io/github/stars/lihaoyun6/AirBattery) [AirBattery](https://github.com/lihaoyun6/AirBattery) 在macOS上显示所有设备电量信息在Dock、状态栏、小组件上
 - [MagicKit Pro](https://apps.apple.com//app/id6746649752) (iOS)智能工具箱
@@ -2118,6 +2127,7 @@ Enjoy 🤩
   - [Strawberry browser](https://strawberrybrowser.com/)
   - [Orbit Browser](https://github.com/emilnator/orbit) (macOS, Windows, iOS) 基于 Chromium，通过 CEF 嵌入，Built with Rust
   - [yalqen](https://github.com/YSamed/yalqen)
+  - ![GitHub Repo stars](https://img.shields.io/github/stars/citrolabs/ego-lite) [ego (lite)](https://github.com/citrolabs/ego-lite)
 
 
 
@@ -2134,6 +2144,7 @@ Enjoy 🤩
   - ![GitHub Repo stars](https://img.shields.io/github/stars/phibrowser/phibrowser-mac) [Phi Browser](https://github.com/phibrowser/phibrowser-mac) (macOS, Windows) Chromium (fork)
   - ![GitHub Repo stars](https://img.shields.io/github/stars/zephium-browser/zephium) [Zephium](https://github.com/zephium-browser/zephium) (Windows, macOS) Chromium (fork), WebKit on macOS, the engine Safari uses, and WebView2 on Windows
   - ![GitHub Repo stars](https://img.shields.io/github/stars/driceroland/Search) [Search](https://github.com/driceroland/Search) (macOS, iOS) WebKit
+  - [Aside](https://aside.com) (macOS, Windows) Chromium-based
 
 - **Firefox，Gecko 内核**
   - ![GitHub Repo stars](https://img.shields.io/github/stars/mozilla-firefox/firefox) [Firefox](https://github.com/mozilla-firefox/firefox) Gecko引擎，支持Widevine。建议至少每 2 年登录一次以保持活跃 ⭐
