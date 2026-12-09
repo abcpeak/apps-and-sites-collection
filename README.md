@@ -20,7 +20,7 @@ Enjoy 🤩
 
 ## Table of Contents
 
-| A-F                                             | G-M                                                                                  | N-S                                            | S-Z                                         |
+| A-F                                             | G-M                                                                                  | N-S                                            | T-Z                                         |
 | ----------------------------------------------- | ------------------------------------------------------------------------------------ | ---------------------------------------------- | ------------------------------------------- |
 | [📚Books](#books-图书)                            | [🎨Graphics & Design](#graphics--design-图形和设计)                                       | [🗺️Navigation](#EF%B8%8Fnavigation-导航 )       | [⚽Sports](#sports-体育)                       |
 | [💼Business](#business-商务)                      | [💪Health & Fitness](#health--fitness-健康健美)                                          | [📰News](#news-新闻)                             | [🏖️Travel](#%EF%B8%8Ftravel-旅游)            |
@@ -1363,6 +1363,7 @@ Enjoy 🤩
 - [Digital Notes](https://apps.apple.com/app/id1480653765) (iOS)
 - ![GitHub Repo stars](https://img.shields.io/github/stars/OmGodse/Notally) [Notally](https://github.com/OmGodse/Notally) (Android)
 - [HelixNotes](https://helixnotes.com/) (Linux, Windows, macOS, Android, iOS) GitLab开源
+- [RENotepad](https://github.com/nikkoxgonzales/RENotepad) Built with Rust
 
 ### 👩🏻‍💻Office 办公软件
 
@@ -1735,6 +1736,9 @@ Enjoy 🤩
 - ![GitHub Repo stars](https://img.shields.io/github/stars/MrKai77/Loop) [Loop](https://github.com/MrKai77/Loop) (macOS) 窗口管理
 - [ShortCat](https://shortcat.app) (macOS) 用键盘操作mac电脑
 - ![GitHub Repo stars](https://img.shields.io/github/stars/noah-nuebling/mac-mouse-fix) [Mac Mouse Fix](https://github.com/noah-nuebling/mac-mouse-fix) (macOS) makes your mouse better
+- ![GitHub Repo stars](https://img.shields.io/github/stars/Lemxy/WinRust) [WinRust](https://github.com/Lemxy/WinRust) (Windows) Built with Rust ⭐
+- ![GitHub Repo stars](https://img.shields.io/github/stars/Ray-lea/Argus) [Argus](https://github.com/Ray-lea/Argus) (Windows)  task manager Built with Rust⭐
+- ![GitHub Repo stars](https://img.shields.io/github/stars/RustWTM/RustWTM) [RustWTM](https://github.com/RustWTM/RustWTM)  (Windows) task manager Built with Rust⭐
 
 - OCR 图片文字识别
   - ![GitHub Repo stars](https://img.shields.io/github/stars/hiroi-sora/Umi-OCR) [Umi-OCR](https://github.com/hiroi-sora/Umi-OCR) 文字识别工具
@@ -1845,7 +1849,7 @@ Enjoy 🤩
   - ![GitHub Repo stars](https://img.shields.io/github/stars/zhongyang219/TrafficMonitor) [TrafficMonitor](https://github.com/zhongyang219/TrafficMonitor) 显示网速、CPU及内存利用率的桌面悬浮窗软件 Feb 10, 2025
   - ![GitHub Repo stars](https://img.shields.io/github/stars/Diorser/LiteMonitor) [LiteMonitor](https://github.com/Diorser/LiteMonitor) 桌面硬件监控软件，实时监测 CPU、GPU、内存、磁盘、网络等系统性能
   - [Net Speed Meter](https://netspeedm.com) 显示网速的软件
-  - ![GitHub Repo stars](https://img.shields.io/github/stars/domcyrus/rustnet) [RustNet](https://github.com/domcyrus/rustnet) 终端网络监控 built with Rust
+  - ![GitHub Repo stars](https://img.shields.io/github/stars/domcyrus/rustnet) [RustNet](https://github.com/domcyrus/rustnet) 终端网络监控 built with Rust ⭐
   - [Test your IPv6](https://test-ipv6.com)
   - ![GitHub Repo stars](https://img.shields.io/github/stars/GyulyVGC/sniffnet) [sniffnet](https://github.com/GyulyVGC/sniffnet) 监控网络，互联网流量流向的国家和域名信息、使用的协议，了解哪些应用和程序正在占用你的带宽，Built with Rust ⭐
   - Speed Test 网速测试：[Speed Cloudflare](https://speed.cloudflare.com), [Speedtest](https://www.speedtest.net)、[fast](https://fast.com)、[LibreSpeed](https://librespeed.org)
@@ -2655,7 +2659,7 @@ Enjoy 🤩
 -  iOS运行安卓或Linux
 	- [Twoyi](https://twoyi.app/) (iOS, Android) runs a separate Android system on iPhone or Android phone
 	- ![GitHub Repo stars](https://img.shields.io/github/stars/imxieyi/Kernarium) [Andarium](https://github.com/imxieyi/Kernarium) (iOS) iOS运行安卓
-	- [Alinkgram](https://alinkgram.com/apps/plus/) installs Android apps on your iPhone
+	- [ALink Apps+](https://alinkgram.com/apps/plus/) installs Android apps on your iPhone
 
 ### 👾Android
 
