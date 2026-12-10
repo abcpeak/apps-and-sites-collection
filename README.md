@@ -1949,6 +1949,7 @@ Enjoy 🤩
   - [Windhawk](https://windhawk.net) The customization marketplace for Windows and programs
   - ![GitHub Repo stars](https://img.shields.io/github/stars/icon11-community/Folder11-Ico) [Folder11 Community](https://github.com/icon11-community/Folder11-Ico) windows自定义文件夹目录图标
   - ![GitHub Repo stars](https://img.shields.io/github/stars/eythaann/Seelen-UI) [Seelen UI](https://github.com/eythaann/Seelen-UI) Windows桌面自定义，个性化桌面
+  - [NotchNook Windows](https://notchnook.win/) (Windows) 💳 在屏幕顶部以紧凑浮条提供媒体控制、文件托盘、便签、计时器和编程代理状态。可试用 48 小时，买断许可支持两台电脑。
   - [HiDock](https://hidock.app) (macOS) custom Dock settings
   - [Today •](https://apps.apple.com/us/app/today/id6443714928) Calendar events in menu bar (macOS)
 - 🕒Time 时间
