@@ -1559,6 +1559,7 @@ Enjoy 🤩
 - ![GitHub Repo stars](https://img.shields.io/github/stars/beemdevelopment/Aegis) [Aegis](https://github.com/beemdevelopment/Aegis) (Android) 没有云端同步
 - ![GitHub Repo stars](https://img.shields.io/github/stars/stratumauth/app) [Stratum](https://stratumauth.com) (Android)
 - [Step Two](https://steptwo.app) (iOS, macOS)
+- ![GitHub Repo stars](https://img.shields.io/github/stars/gicek/safay) [safay](https://github.com/gicek/safay) (macOS, Windows, Linux, iOS and Android) 使用安全抗量子算法加密
 
 ### 🔐Encryption 文件磁盘加密
 
@@ -2132,7 +2133,8 @@ Enjoy 🤩
   - [Orbit Browser](https://github.com/emilnator/orbit) (macOS, Windows, iOS) 基于 Chromium，通过 CEF 嵌入，Built with Rust
   - [yalqen](https://github.com/YSamed/yalqen)
   - ![GitHub Repo stars](https://img.shields.io/github/stars/citrolabs/ego-lite) [ego (lite)](https://github.com/citrolabs/ego-lite)
-
+  - ![GitHub Repo stars](https://img.shields.io/github/stars/computer-agent-labs/dew) [dew](https://github.com/computer-agent-labs/dew) 由前 SigmaOS 联合创始人开发
+  - [Aside](https://aside.com) (macOS, Windows) Chromium-based
 
 
 - [Safari](https://www.apple.com/safari) (macOS, iOS) WebKit引擎，Apple公司开发
@@ -2148,7 +2150,7 @@ Enjoy 🤩
   - ![GitHub Repo stars](https://img.shields.io/github/stars/phibrowser/phibrowser-mac) [Phi Browser](https://github.com/phibrowser/phibrowser-mac) (macOS, Windows) Chromium (fork)
   - ![GitHub Repo stars](https://img.shields.io/github/stars/zephium-browser/zephium) [Zephium](https://github.com/zephium-browser/zephium) (Windows, macOS) Chromium (fork), WebKit on macOS, the engine Safari uses, and WebView2 on Windows
   - ![GitHub Repo stars](https://img.shields.io/github/stars/driceroland/Search) [Search](https://github.com/driceroland/Search) (macOS, iOS) WebKit
-  - [Aside](https://aside.com) (macOS, Windows) Chromium-based
+
 
 - **Firefox，Gecko 内核**
   - ![GitHub Repo stars](https://img.shields.io/github/stars/mozilla-firefox/firefox) [Firefox](https://github.com/mozilla-firefox/firefox) Gecko引擎，支持Widevine。建议至少每 2 年登录一次以保持活跃 ⭐
