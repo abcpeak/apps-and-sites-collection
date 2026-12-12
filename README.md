@@ -562,6 +562,7 @@ Enjoy 🤩
 - [PromptSmart Pro](https://apps.apple.com/us/app/promptsmart-pro-teleprompter/id894811756)
 - [Teleprompter Top Script Reader](https://apps.apple.com/us/app/teleprompter-top-script-reader/id6636538421) (iOS)
 - [Teleprompter Videos Recording](https://apps.apple.com/us/app/teleprompter-videos-recording/id6745820694) (iOS)
+- [YapCam](https://apps.apple.com/app/id6809358324) (iOS, iPadOS) 跟随你的声音滚动的提词器相机
 
 #### 🎞️Emby Plex Jellyfin 媒体服务器软件 流媒体服务器
 
