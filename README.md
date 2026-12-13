@@ -1951,6 +1951,9 @@ Enjoy 🤩
   - ![GitHub Repo stars](https://img.shields.io/github/stars/icon11-community/Folder11-Ico) [Folder11 Community](https://github.com/icon11-community/Folder11-Ico) windows自定义文件夹目录图标
   - ![GitHub Repo stars](https://img.shields.io/github/stars/eythaann/Seelen-UI) [Seelen UI](https://github.com/eythaann/Seelen-UI) Windows桌面自定义，个性化桌面
   - [HiDock](https://hidock.app) (macOS) custom Dock settings
+  - [NotchNook Pro](https://notchnook.pro/) (macOS) 在屏幕顶部集中管理音乐、文件和任务，并查看 Claude Code 和 Codex 会话。付费，[lo.cafe](https://lo.cafe/) 开发。
+  - [Magic Dock](https://magicdock.app/) (macOS) 提供小组件、主题和可切换工作区的自定义 Dock。付费，[lo.cafe](https://lo.cafe/) 开发。
+  - [Lo-Rain](https://lorain.app/) (macOS) 为桌面添加雨雪、萤火虫和随太阳位置变化的动态壁纸。付费，[lo.cafe](https://lo.cafe/) 开发。
   - [Today •](https://apps.apple.com/us/app/today/id6443714928) Calendar events in menu bar (macOS)
 - 🕒Time 时间
   - [Time.is](https://time.is) - Check Accuracy of System Clock
