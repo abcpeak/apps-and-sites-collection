@@ -1307,6 +1307,7 @@ Enjoy 🤩
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Zettlr/Zettlr) [Zettlr](https://github.com/Zettlr/Zettlr)
 - ![GitHub Repo stars](https://img.shields.io/github/stars/streetwriters/notesnook) [Notesnook](https://github.com/streetwriters/notesnook) 免费50M每月存储
 - ![GitHub Repo stars](https://img.shields.io/github/stars/obsidianmd/obsidian-releases) [Obsidian](https://obsidian.md) (macOS, iOS, Windows, Android, Linux) 闭源Freeware，官方同步收费。Obsidian LiveSync同步插件。同步手机端使用频率高不建议用obsidian-git 。remotely-save通过Cloudflare R2 (S3 API)在多个设备同步，免费每月10G。iCloud同步缺点: Linux 不好同步；每次打开都要同步 iCloud，vault 较大时间会很久；Home 等页面出现多文件的情况（如 Home Dashboard 2），原因是 iCloud 不会自己同步；iCloud 没有版本管理功能，如果不小心误删文件无法找回（设置删除文件时移动到回收站来解决）；没有数据库管理（当笔记数量很多的时候效率变慢）。无网页版。Obsidian插件：Code editor shortcuts, easy typing, kanban, surfing, advanced tables, better command palette, calendar
+- ![GitHub Repo stars](https://img.shields.io/github/stars/s1dashu/quiet-md) [quiet-md](https://github.com/s1dashu/quiet-md) Built with Rust + GPUI⭐
 - ![GitHub Repo stars](https://img.shields.io/github/stars/pbek/QOwnNotes) [QOwnNotes](https://github.com/pbek/QOwnNotes)
 - ![GitHub Repo stars](https://img.shields.io/github/stars/KDE/ghostwriter) [GhostWriter](https://github.com/KDE/ghostwriter)
 - ![GitHub Repo stars](https://img.shields.io/github/stars/nuttyartist/notes) [Notes](https://github.com/nuttyartist/notes) Version 2.2.1 Latest on 2024.10.11
@@ -1750,6 +1751,7 @@ Enjoy 🤩
 - Microsoft Official App 微软官方软件
   - [微软开源项目](https://opensource.microsoft.com)
   - ![GitHub Repo stars](https://img.shields.io/github/stars/Microsoft/vscode) [Visual Studio Code](https://code.visualstudio.com) 微软研发的代码编辑器VS Code 集成开发环境（IDE）
+  - ![GitHub Repo stars](https://img.shields.io/github/stars/rokartur/rscode) [rscode](https://github.com/rokartur/rscode) built with Rust⭐
   - [Sysinternals Suite](https://learn.microsoft.com/en-us/sysinternals/downloads/sysinternals-suite) 微软官方免费提供的系统工具集
     - [ZoomIt](https://learn.microsoft.com/zh-cn/sysinternals/downloads/zoomit) 用于演示的屏幕缩放、批注和录制工具
   - ![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/PowerToys) [Microsoft PowerToys](https://github.com/microsoft/PowerToys) 微软系统增强功能 Windows system utilities to maximize productivity
@@ -2144,7 +2146,7 @@ Enjoy 🤩
   - [Browser Watch](https://apps.apple.com/us/app/browser-watch-wrist-search/id6466570949) (Apple Watch⌚️)
   - [Gear Browser−Extension Engine](https://apps.apple.com/us/app/gear-browser-extension-engine/id1458962238) (iOS)
   - ![GitHub Repo stars](https://img.shields.io/github/stars/OnionBrowser/OnionBrowser) [Onion Browser](https://github.com/OnionBrowser/OnionBrowser) (iOS) WebKit-based，隐私基础
-  - ![GitHub Repo stars](https://img.shields.io/github/stars/pauljoda/Crest) [Crest Browser](https://github.com/pauljoda/Crest) (iOS, macOS) WebKit
+  - ![GitHub Repo stars](https://img.shields.io/github/stars/pauljoda/Crest) [Crest Browser](https://github.com/pauljoda/Crest) (iOS, macOS, Windows) WebKit
   - [Yab Browser](https://yetanotherbrowser.com/) (iOS, macOS) WebKit, a browser like Arc, with AI
   - [Quetta Browser](https://www.quetta.net) (Windows, macOS, iOS, Android)
   - ![GitHub Repo stars](https://img.shields.io/github/stars/phibrowser/phibrowser-mac) [Phi Browser](https://github.com/phibrowser/phibrowser-mac) (macOS, Windows) Chromium (fork)
