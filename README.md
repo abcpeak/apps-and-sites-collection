@@ -1751,7 +1751,7 @@ Enjoy 🤩
 - Microsoft Official App 微软官方软件
   - [微软开源项目](https://opensource.microsoft.com)
   - ![GitHub Repo stars](https://img.shields.io/github/stars/Microsoft/vscode) [Visual Studio Code](https://code.visualstudio.com) 微软研发的代码编辑器VS Code 集成开发环境（IDE）
-  - ![GitHub Repo stars](https://img.shields.io/github/stars/rokartur/rscode) [rscode](https://github.com/rokartur/rscode) built with Rust⭐
+  - ![GitHub Repo stars](https://img.shields.io/github/stars/rokartur/rscode) [RSCode](https://github.com/rokartur/rscode) built with Rust⭐
   - [Sysinternals Suite](https://learn.microsoft.com/en-us/sysinternals/downloads/sysinternals-suite) 微软官方免费提供的系统工具集
     - [ZoomIt](https://learn.microsoft.com/zh-cn/sysinternals/downloads/zoomit) 用于演示的屏幕缩放、批注和录制工具
   - ![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/PowerToys) [Microsoft PowerToys](https://github.com/microsoft/PowerToys) 微软系统增强功能 Windows system utilities to maximize productivity
