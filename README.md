@@ -2353,9 +2353,9 @@ Enjoy 🤩
 
 #### 🌱Launcher 快捷启动
 
-- [Flow Launcher](https://www.flowlauncher.com) 快捷启动工具
+- ![GitHub Repo stars](https://img.shields.io/github/stars/Flow-Launcher/Flow.Launcher) [Flow Launcher](https://github.com/Flow-Launcher/Flow.Launcher) (Windows) 快捷启动工具 ⭐
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Wox-launcher/Wox) [Wox](https://github.com/Wox-launcher/Wox) (Windows, macOS) 开源快速启动工具
-- ![GitHub Repo stars](https://img.shields.io/github/stars/Flow-Launcher/Flow.Launcher) [Flow-Launcher](https://github.com/Flow-Launcher/Flow.Launcher) Quick file search & app launcher  (Windows) ⭐
+- ![GitHub Repo stars](https://img.shields.io/github/stars/Flow-Launcher/Flow.Launcher) [Flow-Launcher](https://github.com/Flow-Launcher/Flow.Launcher) (Windows) Quick file search & app launcher  ⭐
 - ![GitHub Repo stars](https://img.shields.io/github/stars/oliverschwendener/ueli) [ueli](https://github.com/oliverschwendener/ueli) Cross-Platform Keystroke Launcher
 - [GeekDesk](https://github.com/BookerLiu/GeekDesk)
 - [Fences](https://www.stardock.com/products/fences) Stardock公司推出的软件
@@ -2453,7 +2453,6 @@ Enjoy 🤩
 - ![GitHub Repo stars](https://img.shields.io/github/stars/tailscale/tailcat) [tailcat](https://github.com/tailscale/tailcat)
 - ![GitHub Repo stars](https://img.shields.io/github/stars/denislupookov/altersend) [altersend](https://github.com/denislupookov/altersend)Send files directly between devices over the internet - no cloud storage, no size limits.
 - ![GitHub Repo stars](https://img.shields.io/github/stars/jqssun/android-airplay-server) [AirPlay Receiver for Android](https://github.com/jqssun/android-airplay-server) (Android)
-
 
 - 🗃️Archived
   - [Destiny](https://f-droid.org/packages/com.leastauthority.destiny) (Android) 通过 Magic Wormhole 协议创建的应用程序，2023年最后更新
