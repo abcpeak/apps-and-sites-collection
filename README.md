@@ -1217,6 +1217,7 @@ Enjoy 🤩
 - [Coze](https://www.coze.com) 字节跳动 Coze（国际版）
 - [You.com](https://you.com)
 - [Mistral AI](https://chat.mistral.ai/chat)
+- [Yeri AI](https://stablediffusionweb.com) AI 生成全能平台
 
 4.**开源AI模型与框架**
 
@@ -1225,7 +1226,6 @@ Enjoy 🤩
 - ![GitHub Repo stars](https://img.shields.io/github/stars/huggingface/transformers) [Transformers](https://github.com/huggingface/transformers) 支持三个最热门的深度学习库：Jax、PyTorch和TensorFlow
   - [Hugging Face](https://huggingface.co)
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Stability-AI/StableLM) [StableLM](https://github.com/Stability-AI/StableLM) 创业公司Stability AI发布训练的大语言模型
-  - [Stable Diffusion Online](https://stablediffusionweb.com) 无代码生成图像
   - [DreamStudio](https://beta.dreamstudio.ai)
   - [Stable Audio](https://stableaudio.com) 文字生成音乐模型
   - ![GitHub Repo stars](https://img.shields.io/github/stars/camenduru/stable-diffusion-webui-colab) [stable-diffusion-webui-colab](https://github.com/camenduru/stable-diffusion-webui-colab)
@@ -1234,7 +1234,9 @@ Enjoy 🤩
 - ![GitHub Repo stars](https://img.shields.io/github/stars/deepseek-ai/DeepSeek-V3) [DeepSeek-V3](https://github.com/deepseek-ai/DeepSeek-V3) 为可扩展和高效的语言处理而设计
   - ![GitHub Repo stars](https://img.shields.io/github/stars/deepseek-ai/DeepSeek-R1) [DeepSeek-R1](https://github.com/deepseek-ai/DeepSeek-R1) 用于推理任务，加强了大模型的深度思考能力
 
-向量数据库
+5.AI Infrastructure（AI 基础设施）
+
+Vector Database（向量数据库）
 - [Faiss（Meta）](https://github.com/facebookresearch/faiss) 本地部署、免费、性能强；**不支持实时更新**，只能离线建索引。数据量小用 Faiss，不需服务器，不需付费，在自己电脑上就能跑
 - [Milvus（Zilliz）](https://github.com/milvus-io/milvus) 支持**实时插入 / 删除**、分布式、生态好、社区活跃
 - [Qdrant](https://github.com/qdrant/qdrant)
@@ -1244,7 +1246,7 @@ Enjoy 🤩
 - [ragflow](https://github.com/infiniflow/ragflow) 检索增强生成引擎Retrieval-Augmented Generation (RAG) engine
 
 
-5.**其他AI工具与扩展**
+6.**其他AI工具与扩展**
 
 - [NVIDIA ChatRTX](https://www.nvidia.com/en-us/ai-on-rtx/chatrtx) Nvidia英伟达发布的AI工具，可以使用Ilama或Mistral AI模型
 - [Midjourney](https://www.midjourney.com) 通过文本生成图像的AI
@@ -1277,11 +1279,11 @@ Enjoy 🤩
 
 ### ✅To do list, Task, Reminder
 
-- [Clear](https://apps.apple.com/app/id493136154)
-
+- [Clear](https://apps.apple.com/app/id493136154) (iOS)
 - [Google Tasks](https://tasks.google.com/tasks)
 - [iCloud Reminders](https://www.icloud.com/reminders)
 - [Goblin Tools](https://apps.apple.com/us/app/goblin-tools/id6449003064) (iOS)
+
 - 🗃️Archived
   - [gTasks Pro for Google Tasks](https://apps.apple.com/us/app/gtasks-pro-for-google-tasks/id672241079)
   - [Microsoft To Do](https://to-do.live.com/tasks/inbox) 2027.6 关停
