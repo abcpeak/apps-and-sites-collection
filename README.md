@@ -987,6 +987,8 @@ Enjoy 🤩
 - ![GitHub Repo stars](https://img.shields.io/github/stars/91270/MeiamSubtitles) [MeiamSubtitles](https://github.com/91270/MeiamSubtitles) Emby Jellyfin 中文字幕插件
 - [LDDC](https://github.com/chenmozhijin/LDDC) 歌词(卡拉OK歌词)下载匹配工具
 
+- [Name in Tune](https://nameintune.com/)：从名字和共同回忆制作个性化英文歌曲礼物；生成前可审核歌词，完整歌曲提供 MP3/WAV 下载和私人礼物页。
+
 ### 💤White noise 白噪音
 
 - [唯静Serene](https://apps.apple.com/app/id6467129034) (iOS)
