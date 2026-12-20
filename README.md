@@ -54,6 +54,7 @@ Enjoy 🤩
 - ![GitHub Repo stars](https://img.shields.io/github/stars/readur/readur) [readur](https://github.com/readur/readur) 文档管理系统，支持文件上传、OCR 提取文本、多语言搜索和同步，适用于需要快速处理 PDF、图像、Office 文档等的场景
 - [JOPDF](https://www.jopdf.com) (Windows, Linux, macOS) 免费的跨平台PDF编辑器
 - [PDFluent](https://pdfluent.com/) (Windows, macOS) PDF编辑器
+- ![GitHub Repo stars](https://img.shields.io/github/stars/anomalyco/darkline) [Darkline](https://github.com/anomalyco/darkline) native PDF reader. Built with Rust
 
 ### 📙Reading 看书软件 电子书
 
@@ -1437,6 +1438,7 @@ Vector Database（向量数据库）
 - ![GitHub Repo stars](https://img.shields.io/github/stars/shrivatsav-org/monomail) [monomail](https://github.com/shrivatsav-org/monomail) (Android)
 - ![GitHub Repo stars](https://img.shields.io/github/stars/gopkg-dev/damail) [DaMail](https://github.com/gopkg-dev/damail) AI整合不同邮件
 - ![GitHub Repo stars](https://img.shields.io/github/stars/nimbra-mail/desktop) [Nimbra](https://github.com/nimbra-mail/desktop) Built with Rust ⭐
+- ![GitHub Repo stars](https://img.shields.io/github/stars/daedlock/hyperbox) [hyperbox](https://github.com/daedlock/hyperbox) (Linux, macOS, Windows) Built with Rust ⭐
 
 #### Mail Forwarding 邮件转发 邮件别名（Alias）
 
