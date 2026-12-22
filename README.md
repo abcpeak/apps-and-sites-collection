@@ -4,17 +4,13 @@
   <img src="https://raw.githubusercontent.com/abcpeak/apps-and-sites-collection/refs/heads/main/assets/apps-and-sites-collection-banner.png" alt="GitHub repository showcasing 'Best Awesome Apps & Sites Collection' for Developers, Designers, Builders, Creators, Productivity Enthusiasts, and Everyday Users. The image displays a curated collection of apps and websites, organized across different platforms to improve productivity, creativity, and workflow efficiency" style="max-width: 100%;">
 </p>
 
-> 最佳最棒的APP与网站合集，最全面的应用和网站收集汇总，超赞软件和网站收集，最佳实用 App & 网站大全，优秀网站、网址导航、全球必看网站推荐，精选高质量很好用的软件及网址，跨平台 Cross-Platform、免费 Freeware、开源软件 FOSS(Free and Open Source Software)。强烈推荐收藏👉Best Awesome [🧩Apps & Sites Collection](https://github.com/abcpeak/apps-and-sites-collection)⭐资源收集整理的天花板，APP界的百科全书，网站界的维基百科！
+> 最佳最棒的APP与网站合集，最全面的应用和网站收集汇总，超赞软件和网站收集，最佳实用 App & 网站大全，优秀网站、网址导航、全球必看网站推荐，精选高质量很好用的软件及网址， Cross-Platform 跨平台软件、Freeware 免费软件、FOSS(Free and Open Source Software) 开源软件。强烈推荐收藏👉Best Awesome [🧩Apps & Sites Collection](https://github.com/abcpeak/apps-and-sites-collection)⭐资源收集整理的天花板，APP界的百科全书，网站界的维基百科！
 
-[![Telegram Chat](https://img.shields.io/badge/Telegram-交流群-blue.svg?logo=telegram)](https://t.me/+R4hLo3wy6VM1NWM9)
-
-Welcome to the **Curated List of Best Awesome Apps & Sites Collection**!
+Welcome to the **Curated List of Best Awesome [🧩Apps & Sites Collection](https://github.com/abcpeak/apps-and-sites-collection)**!
 
 Multi-platform: Web, Windows, Apple (iOS/iPhone, macOS/Mac, iPadOS/iPad, tvOS/Apple TV, watchOS/Apple Watch, visionOS/Apple Vision), Android (Android TV, Android Watch), Linux, ChromeOS. Extensions (Add-ons). Mobile and Desktop.
 
 Don't forget to show your appreciation by giving this repository a ⭐Star!
-
-Enjoy 🤩
 
 ---
 
@@ -234,7 +230,7 @@ Enjoy 🤩
 - ![GitHub Repo stars](https://img.shields.io/github/stars/voideditor/void) [Void](https://github.com/voideditor/void)
 - [JetBrains Rider](https://www.jetbrains.com/rider) .NET and game dev IDE
 - Online code editor 在线代码编辑器
-  - [Visual Studio Code for the Web](https://vscode.dev)
+  - [Visual Studio Code for the Web](https://vscode.dev) VS Code Web
   - [StackBlitz](https://stackblitz.com)
   - [CodePen](https://codepen.io)
   - [CodeSandbox](https://codesandbox.io)
@@ -962,6 +958,7 @@ Enjoy 🤩
 - ![GitHub Repo stars](https://img.shields.io/github/stars/MrsEWE44/musicDownload) [musicDownload](https://github.com/MrsEWE44/musicDownload) 音乐下载器
 - ![GitHub Repo stars](https://img.shields.io/github/stars/sonorahq/sonora) [Sonora](https://github.com/sonorahq/sonora) A native music streaming client, built with Rust and GPUI
 - ![GitHub Repo stars](https://img.shields.io/github/stars/unchihugo/FluentFlyout) [FluentFlyout](https://github.com/unchihugo/FluentFlyout) (Windows)
+- ![GitHub Repo stars](https://img.shields.io/github/stars/AfalpHy/sylvakru) [sylvakru](https://github.com/AfalpHy/sylvakru) built with Flutter
 
 - 🗃️Archived
   - [Moosync](https://github.com/Moosync/Moosync) (最后更新2024.12)
@@ -1238,13 +1235,15 @@ Enjoy 🤩
 5.AI Infrastructure（AI 基础设施）
 
 Vector Database（向量数据库）
-- [Faiss（Meta）](https://github.com/facebookresearch/faiss) 本地部署、免费、性能强；**不支持实时更新**，只能离线建索引。数据量小用 Faiss，不需服务器，不需付费，在自己电脑上就能跑
-- [Milvus（Zilliz）](https://github.com/milvus-io/milvus) 支持**实时插入 / 删除**、分布式、生态好、社区活跃
+- ![GitHub Repo stars](https://img.shields.io/github/stars/facebookresearch/faiss) [Faiss（Meta）](https://github.com/facebookresearch/faiss) 本地部署、免费、性能强；不支持实时更新，只能离线建索引。数据量小用 Faiss，不需服务器，不需付费，在自己电脑上就能跑
+- ![GitHub Repo stars](https://img.shields.io/github/stars/milvus-io/milvus) [Milvus（Zilliz）](https://github.com/milvus-io/milvus) 支持实时插入 / 删除、分布式、生态好、社区活跃
 - [Qdrant](https://github.com/qdrant/qdrant)
 - [Pinecone](https://www.pinecone.io/)
 - [Weaviate](https://github.com/weaviate/weaviate)
 企业级 RAG（检索增强生成）
 - [ragflow](https://github.com/infiniflow/ragflow) 检索增强生成引擎Retrieval-Augmented Generation (RAG) engine
+
+- ![GitHub Repo stars](https://img.shields.io/github/stars/wrong-nebula/sculta) [sculta](https://github.com/wrong-nebula/sculta) 给 AI 和开发者准备的无头 3D 建模引擎，对标 Blender 但只保留命令行和 MCP 接口 Built with Rust
 
 
 6.**其他AI工具与扩展**
@@ -1280,10 +1279,10 @@ Vector Database（向量数据库）
 
 ### ✅To do list, Task, Reminder
 
-- [Clear](https://apps.apple.com/app/id493136154) (iOS)
-- [Google Tasks](https://tasks.google.com/tasks)
 - [iCloud Reminders](https://www.icloud.com/reminders)
 - [Goblin Tools](https://apps.apple.com/us/app/goblin-tools/id6449003064) (iOS)
+- [Clear](https://apps.apple.com/app/id493136154) (iOS)
+- [Google Tasks](https://tasks.google.com/tasks)
 
 - 🗃️Archived
   - [gTasks Pro for Google Tasks](https://apps.apple.com/us/app/gtasks-pro-for-google-tasks/id672241079)
@@ -1291,7 +1290,7 @@ Vector Database（向量数据库）
 
 ### 📑Note Taking 笔记软件
 
-> 所见即所得（WYSIWYG）编辑器：Marktext、Typora、Obsidian、VS Code（需安装插件）和思源（Siyuan）。本地编辑工具：Typora、Visual Studio Code、Notepad++、Obsidian和Trilium。富文本编辑器（如Word、OneNote）也支持所见即所得。Obsidian、Joplin、Logseq和Typora都扩展了Markdown语法。Typora和Obsidian在Markdown编辑上存在缺陷，如手动换行和某些LaTeX符号无法。
+> 所见即所得（WYSIWYG）编辑器：Marktext、Typora、Obsidian、VS Code（需安装插件）和思源（Siyuan）。本地编辑工具：Typora、Visual Studio Code (VS Code)、Notepad++、Obsidian和Trilium。富文本编辑器（如Word、OneNote）也支持所见即所得。Obsidian、Joplin、Logseq和Typora都扩展了Markdown语法。Typora和Obsidian在Markdown编辑上存在缺陷，如手动换行和某些LaTeX符号无法。
 
 - ![GitHub Repo stars](https://img.shields.io/github/stars/AppFlowy-IO/AppFlowy) [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) (Windows, macOS, Linux) 使用Rust和Flutter构建
 - ![GitHub Repo stars](https://img.shields.io/github/stars/zed-industries/zed) [Zed](https://github.com/zed-industries/zed) (Windows, macOS, Linux) code editor
@@ -1367,7 +1366,10 @@ Vector Database（向量数据库）
 - [Digital Notes](https://apps.apple.com/app/id1480653765) (iOS)
 - ![GitHub Repo stars](https://img.shields.io/github/stars/OmGodse/Notally) [Notally](https://github.com/OmGodse/Notally) (Android)
 - [HelixNotes](https://helixnotes.com/) (Linux, Windows, macOS, Android, iOS) GitLab开源
-- [RENotepad](https://github.com/nikkoxgonzales/RENotepad) Built with Rust
+- ![GitHub Repo stars](https://img.shields.io/github/stars/nikkoxgonzales/RENotepad) [RENotepad](https://github.com/nikkoxgonzales/RENotepad) Built with Rust
+- ![GitHub Repo stars](https://img.shields.io/github/stars/DEEIX-AI/Winc) [Winc](https://github.com/DEEIX-AI/Winc) Built with Rust and CPUI
+- ![GitHub Repo stars](https://img.shields.io/github/stars/DejavuMoe/TypeDown) [TypeDown](https://github.com/DejavuMoe/TypeDown) (macOS, Windows, Linux)
+- [Blue Editor](https://github.com/betterblueblue/blue-editor) 本地 Markdown
 
 ### 👩🏻‍💻Office 办公软件
 
@@ -1755,7 +1757,7 @@ Vector Database（向量数据库）
 
 - Microsoft Official App 微软官方软件
   - [微软开源项目](https://opensource.microsoft.com)
-  - ![GitHub Repo stars](https://img.shields.io/github/stars/Microsoft/vscode) [Visual Studio Code](https://code.visualstudio.com) 微软研发的代码编辑器VS Code 集成开发环境（IDE）
+  - ![GitHub Repo stars](https://img.shields.io/github/stars/Microsoft/vscode) [Visual Studio Code](https://code.visualstudio.com) 微软研发的代码编辑器 VS Code 集成开发环境（IDE）
   - ![GitHub Repo stars](https://img.shields.io/github/stars/rokartur/rscode) [RSCode](https://github.com/rokartur/rscode) built with Rust⭐
   - [Sysinternals Suite](https://learn.microsoft.com/en-us/sysinternals/downloads/sysinternals-suite) 微软官方免费提供的系统工具集
     - [ZoomIt](https://learn.microsoft.com/zh-cn/sysinternals/downloads/zoomit) 用于演示的屏幕缩放、批注和录制工具
@@ -2142,6 +2144,7 @@ Vector Database（向量数据库）
   - ![GitHub Repo stars](https://img.shields.io/github/stars/citrolabs/ego-lite) [ego (lite)](https://github.com/citrolabs/ego-lite)
   - ![GitHub Repo stars](https://img.shields.io/github/stars/computer-agent-labs/dew) [dew](https://github.com/computer-agent-labs/dew) 由前 SigmaOS 联合创始人开发
   - [Aside](https://aside.com) (macOS, Windows) Chromium-based
+  - [sideraven](https://github.com/Dweep4269/sideraven) (Android) Iceraven fork with a Zen Browser
 
 
 - [Safari](https://www.apple.com/safari) (macOS, iOS) WebKit引擎，Apple公司开发
