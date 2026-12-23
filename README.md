@@ -768,6 +768,7 @@ Don't forget to show your appreciation by giving this repository a ⭐Star!
 - [Darktable](https://www.darktable.org) 图片管理编辑软件
 - [Blender](https://www.blender.org) 动画设计 开源免费三维图形图像软件
 - ![GitHub Repo stars](https://img.shields.io/github/stars/NickeManarin/ScreenToGif) [ScreenToGif](https://github.com/NickeManarin/ScreenToGif) 屏幕录制GIF工具
+- ![GitHub Repo stars](https://img.shields.io/github/stars/25Dark25/ObsLite) [ObsLite](https://github.com/25Dark25/ObsLite) Lightweight screen recorder 轻量级屏幕录制器
 - [Inkscape](https://inkscape.org) 矢量图形编辑器
 - [Krita](https://krita.org/en) 矢量图形编辑器
 - [Scribus](https://www.scribus.net) 免费开源的设计排版软件
