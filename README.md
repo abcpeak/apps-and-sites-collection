@@ -1291,10 +1291,13 @@ Vector Database（向量数据库）
 
 ### 📑Note Taking 笔记软件
 
-> 所见即所得（WYSIWYG）编辑器：Marktext、Typora、Obsidian、VS Code（需安装插件）和思源（Siyuan）。本地编辑工具：Typora、Visual Studio Code (VS Code)、Notepad++、Obsidian和Trilium。富文本编辑器（如Word、OneNote）也支持所见即所得。Obsidian、Joplin、Logseq和Typora都扩展了Markdown语法。Typora和Obsidian在Markdown编辑上存在缺陷，如手动换行和某些LaTeX符号无法。
+> WYSIWYG（所见即所得）：Marktext、Typora、Obsidian、VS Code、思源（Siyuan）等。本地编辑工具：Typora、VS Code、Notepad++、Obsidian、Trilium等。富文本编辑器（如Word、OneNote）。Obsidian、Joplin、Logseq和Typora都扩展了Markdown语法。
 
 - ![GitHub Repo stars](https://img.shields.io/github/stars/AppFlowy-IO/AppFlowy) [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) (Windows, macOS, Linux) 使用Rust和Flutter构建
-- ![GitHub Repo stars](https://img.shields.io/github/stars/zed-industries/zed) [Zed](https://github.com/zed-industries/zed) (Windows, macOS, Linux) code editor
+- ![GitHub Repo stars](https://img.shields.io/github/stars/zed-industries/zed) [Zed](https://github.com/zed-industries/zed) (Windows, macOS, Linux) code editor Built with Rust ⭐⭐
+- ![GitHub Repo stars](https://img.shields.io/github/stars/rokartur/rscode) [RSCode](https://github.com/rokartur/rscode) built with Rust⭐
+- ![GitHub Repo stars](https://img.shields.io/github/stars/lapce/lapce) [lapce](https://github.com/lapce/lapce) Built with Rust
+- ![GitHub Repo stars](https://img.shields.io/github/stars/athasdev/athas) [Athas](https://github.com/athasdev/athas) Code editor Built with Rust
 - ![GitHub Repo stars](https://img.shields.io/github/stars/marktext/marktext) [Marktext](https://github.com/marktext/marktext) 搜索效率太慢
 - ![GitHub Repo stars](https://img.shields.io/github/stars/laurent22/joplin) [Joplin](https://joplinapp.org) (iOS, Windows, Android) E2EE端到端加密。安卓不支持笔记内搜索，附件管理比较混乱，且数据存储在数据库中，没有回收站，笔记删除或笔记同步丢失无法找回，界面简陋
 - ![GitHub Repo stars](https://img.shields.io/github/stars/toeverything/AFFiNE) [AFFiNE](https://github.com/toeverything/AFFiNE) 集写作、绘画、计划管理与一体的软件，免费10G，不支持国家emoji ⭐
@@ -1310,7 +1313,7 @@ Vector Database（向量数据库）
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Zettlr/Zettlr) [Zettlr](https://github.com/Zettlr/Zettlr)
 - ![GitHub Repo stars](https://img.shields.io/github/stars/streetwriters/notesnook) [Notesnook](https://github.com/streetwriters/notesnook) 免费50M每月存储
 - ![GitHub Repo stars](https://img.shields.io/github/stars/obsidianmd/obsidian-releases) [Obsidian](https://obsidian.md) (macOS, iOS, Windows, Android, Linux) 闭源Freeware，官方同步收费。Obsidian LiveSync同步插件。同步手机端使用频率高不建议用obsidian-git 。remotely-save通过Cloudflare R2 (S3 API)在多个设备同步，免费每月10G。iCloud同步缺点: Linux 不好同步；每次打开都要同步 iCloud，vault 较大时间会很久；Home 等页面出现多文件的情况（如 Home Dashboard 2），原因是 iCloud 不会自己同步；iCloud 没有版本管理功能，如果不小心误删文件无法找回（设置删除文件时移动到回收站来解决）；没有数据库管理（当笔记数量很多的时候效率变慢）。无网页版。Obsidian插件：Code editor shortcuts, easy typing, kanban, surfing, advanced tables, better command palette, calendar
-- ![GitHub Repo stars](https://img.shields.io/github/stars/s1dashu/quiet-md) [quiet-md](https://github.com/s1dashu/quiet-md) Built with Rust + GPUI⭐
+- ![GitHub Repo stars](https://img.shields.io/github/stars/s1dashu/quiet-md) [Quiet](https://github.com/s1dashu/quiet-md) (macOS, Windows, Linux) Built with Rust + GPUI⭐
 - ![GitHub Repo stars](https://img.shields.io/github/stars/pbek/QOwnNotes) [QOwnNotes](https://github.com/pbek/QOwnNotes)
 - ![GitHub Repo stars](https://img.shields.io/github/stars/KDE/ghostwriter) [GhostWriter](https://github.com/KDE/ghostwriter)
 - ![GitHub Repo stars](https://img.shields.io/github/stars/nuttyartist/notes) [Notes](https://github.com/nuttyartist/notes) Version 2.2.1 Latest on 2024.10.11
@@ -1759,7 +1762,6 @@ Vector Database（向量数据库）
 - Microsoft Official App 微软官方软件
   - [微软开源项目](https://opensource.microsoft.com)
   - ![GitHub Repo stars](https://img.shields.io/github/stars/Microsoft/vscode) [Visual Studio Code](https://code.visualstudio.com) 微软研发的代码编辑器 VS Code 集成开发环境（IDE）
-  - ![GitHub Repo stars](https://img.shields.io/github/stars/rokartur/rscode) [RSCode](https://github.com/rokartur/rscode) built with Rust⭐
   - [Sysinternals Suite](https://learn.microsoft.com/en-us/sysinternals/downloads/sysinternals-suite) 微软官方免费提供的系统工具集
     - [ZoomIt](https://learn.microsoft.com/zh-cn/sysinternals/downloads/zoomit) 用于演示的屏幕缩放、批注和录制工具
   - ![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/PowerToys) [Microsoft PowerToys](https://github.com/microsoft/PowerToys) 微软系统增强功能 Windows system utilities to maximize productivity
@@ -2088,6 +2090,8 @@ Vector Database（向量数据库）
 
 > 支持Manifest V2：Brave, Safari, Firefox, Supermium。不再支持Manifest V2：Edge, Chrome, Vivaldi。原生广告拦截功能：Brave, Vivaldi, Edge, DuckDuckGo。
 
+- ![GitHub Repo stars](https://img.shields.io/github/stars/citrolabs/ego-lite) [ego (lite)](https://github.com/citrolabs/ego-lite) browser for AI agents
+
 - **The Chromium-based web browser，Blink内核，Webkit的分支**
   - ![GitHub Repo stars](https://img.shields.io/github/stars/chromium/chromium) [Chromium](https://github.com/chromium/chromium) The Chromium Projects，遵循Berkeley Software Distribution (BSD)许可协议
   - [Google Chrome](https://www.google.com/intl/zh-CN/chrome) 谷歌浏览器，[Chrome status](https://chromestatus.com/roadmap)
@@ -2142,7 +2146,6 @@ Vector Database（向量数据库）
   - [Strawberry browser](https://strawberrybrowser.com/)
   - [Orbit Browser](https://github.com/emilnator/orbit) (macOS, Windows, iOS) 基于 Chromium，通过 CEF 嵌入，Built with Rust
   - [yalqen](https://github.com/YSamed/yalqen)
-  - ![GitHub Repo stars](https://img.shields.io/github/stars/citrolabs/ego-lite) [ego (lite)](https://github.com/citrolabs/ego-lite)
   - ![GitHub Repo stars](https://img.shields.io/github/stars/computer-agent-labs/dew) [dew](https://github.com/computer-agent-labs/dew) 由前 SigmaOS 联合创始人开发
   - [Aside](https://aside.com) (macOS, Windows) Chromium-based
   - [sideraven](https://github.com/Dweep4269/sideraven) (Android) Iceraven fork with a Zen Browser
@@ -2884,6 +2887,7 @@ Vector Database（向量数据库）
 - [Filehippo](https://filehippo.com)
 - [lo4d](https://www.lo4d.com) 免费软件
 - ![GitHub Repo stars](https://img.shields.io/github/stars/rainxchzed/Github-Store) [Github-Store](https://github.com/rainxchzed/Github-Store) (Android, Windows) App store for GitHub releases
+- ![GitHub Repo stars](https://img.shields.io/github/stars/rustyardorg/rustyard) [rustyard](https://github.com/rustyardorg/rustyard) Rust apps ⭐
 
 ### 影视资源站（PT站、BT资源网站）
 
