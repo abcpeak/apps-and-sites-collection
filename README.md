@@ -2333,6 +2333,7 @@ Vector Database（向量数据库）
 - ![GitHub Repo stars](https://img.shields.io/github/stars/files-community/Files) [Files](https://github.com/files-community/Files) 开源文件管理器 ⭐
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Koimsurai/Arke) [Arke](https://github.com/Koimsurai/Arke) Built with Rust and GPUI ⭐⭐⭐
 - ![GitHub Repo stars](https://img.shields.io/github/stars/gelenmedya/rustyfiles) [rustyfiles](https://github.com/gelenmedya/rustyfiles) ⭐
+- ![GitHub Repo stars](https://img.shields.io/github/stars/yuan278501381/Tools3000) [Tools3000](https://github.com/yuan278501381/Tools3000) Built with Rust and C++20
 - [Everything](https://www.voidtools.com) (Windows) 文件查找 文件重命名 ⭐
   - ![GitHub Repo stars](https://img.shields.io/github/stars/srwi/EverythingToolbar) [EverythingToolbar](https://github.com/srwi/EverythingToolbar) Tweaked Taskbars
 - [Listary](https://www.listary.com) 第三方的文件管理系统 搜索实用程序
