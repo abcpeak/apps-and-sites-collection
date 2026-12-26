@@ -4,23 +4,19 @@
   <img src="https://raw.githubusercontent.com/abcpeak/apps-and-sites-collection/refs/heads/main/assets/apps-and-sites-collection-banner.png" alt="GitHub repository showcasing 'Best Awesome Apps & Sites Collection' for Developers, Designers, Builders, Creators, Productivity Enthusiasts, and Everyday Users. The image displays a curated collection of apps and websites, organized across different platforms to improve productivity, creativity, and workflow efficiency" style="max-width: 100%;">
 </p>
 
-> 最佳最棒的APP与网站合集，最全面的应用和网站收集汇总，超赞软件和网站收集，最佳实用 App & 网站大全，优秀网站、网址导航、全球必看网站推荐，精选高质量很好用的软件及网址，跨平台 Cross-Platform、免费 Freeware、开源软件 FOSS(Free and Open Source Software)。强烈推荐收藏👉Best Awesome [🧩Apps & Sites Collection](https://github.com/abcpeak/apps-and-sites-collection)⭐资源收集整理的天花板，APP界的百科全书，网站界的维基百科！
+> 最佳最棒的APP与网站合集，最全面的应用和网站收集汇总，超赞软件和网站收集，最佳实用 App & 网站大全，优秀网站、网址导航、全球必看网站推荐，精选高质量很好用的软件及网址， Cross-Platform 跨平台软件、Freeware 免费软件、FOSS(Free and Open Source Software) 开源软件。强烈推荐收藏👉Best Awesome [🧩Apps & Sites Collection](https://github.com/abcpeak/apps-and-sites-collection)⭐资源收集整理的天花板，APP界的百科全书，网站界的维基百科！
 
-[![Telegram Chat](https://img.shields.io/badge/Telegram-交流群-blue.svg?logo=telegram)](https://t.me/+R4hLo3wy6VM1NWM9)
-
-Welcome to the **Curated List of Best Awesome Apps & Sites Collection**!
+Welcome to the **Curated List of Best Awesome [🧩Apps & Sites Collection](https://github.com/abcpeak/apps-and-sites-collection)**!
 
 Multi-platform: Web, Windows, Apple (iOS/iPhone, macOS/Mac, iPadOS/iPad, tvOS/Apple TV, watchOS/Apple Watch, visionOS/Apple Vision), Android (Android TV, Android Watch), Linux, ChromeOS. Extensions (Add-ons). Mobile and Desktop.
 
 Don't forget to show your appreciation by giving this repository a ⭐Star!
 
-Enjoy 🤩
-
 ---
 
 ## Table of Contents
 
-| A-F                                             | G-M                                                                                  | N-S                                            | S-Z                                         |
+| A-F                                             | G-M                                                                                  | N-S                                            | T-Z                                         |
 | ----------------------------------------------- | ------------------------------------------------------------------------------------ | ---------------------------------------------- | ------------------------------------------- |
 | [📚Books](#books-图书)                            | [🎨Graphics & Design](#graphics--design-图形和设计)                                       | [🗺️Navigation](#EF%B8%8Fnavigation-导航 )       | [⚽Sports](#sports-体育)                       |
 | [💼Business](#business-商务)                      | [💪Health & Fitness](#health--fitness-健康健美)                                          | [📰News](#news-新闻)                             | [🏖️Travel](#%EF%B8%8Ftravel-旅游)            |
@@ -54,11 +50,15 @@ Enjoy 🤩
 - ![GitHub Repo stars](https://img.shields.io/github/stars/readur/readur) [readur](https://github.com/readur/readur) 文档管理系统，支持文件上传、OCR 提取文本、多语言搜索和同步，适用于需要快速处理 PDF、图像、Office 文档等的场景
 - [JOPDF](https://www.jopdf.com) (Windows, Linux, macOS) 免费的跨平台PDF编辑器
 - [PDFluent](https://pdfluent.com/) (Windows, macOS) PDF编辑器
+- ![GitHub Repo stars](https://img.shields.io/github/stars/anomalyco/darkline) [Darkline](https://github.com/anomalyco/darkline) native PDF reader. Built with Rust
 
 ### 📙Reading 看书软件 电子书
 
 - [Audible](https://www.audible.com) 有声电子书
+- ![GitHub Repo stars](https://img.shields.io/github/stars/Aidoku/Aidoku) [Aidoku](https://github.com/Aidoku/Aidoku) 漫画阅读器 ⭐
+	- [Aidoku-Community/sources](https://github.com/Aidoku-Community/sources)
 - ![GitHub Repo stars](https://img.shields.io/github/stars/readest/readest) [Readest](https://github.com/readest/readest) (全平台) 免费版500M存储⭐
+- ![GitHub Repo stars](https://img.shields.io/github/stars/sobranie2406/modureader) [modureader](https://github.com/sobranie2406/modureader) 默读 ebook and PDF reader
 - [Libby, by OverDrive](https://libbyapp.com)
 - [Amazon Kindle](https://www.amazon.com/b?ie=UTF8&node=16571048011)
 - [Moon+ Reader Pro](https://play.google.com/store/apps/details?id=com.flyersoft.moonreader) (Android) 静读天下
@@ -73,7 +73,7 @@ Enjoy 🤩
 - ![GitHub Repo stars](https://img.shields.io/github/stars/koreader/koreader) [KOReader](https://github.com/koreader/koreader) (Android, Linux) ⭐
 - [NeatReader](https://www.neat-reader.com) ePub Reader
 - [BookFusion](https://www.bookfusion.com) eBook Reader, Manager & Cloud
-- [ePubkit](https://epubkit.app) (Windows, macOS) 将网页转换为EPUB电子书
+- [ePubkit](https://epubkit.app) (Windows, macOS) Convert web page to EPUB e-book
 - [Yomu EBook Reader](https://apps.apple.com/app/id562211012) (iOS)
 - [英阅阅读器(EReader)](https://apps.apple.com/app/id1558805880) (iOS, Android)
 - [PocketBook](https://pocketbook.ch/en-ch/app)
@@ -87,6 +87,7 @@ Enjoy 🤩
 - ![GitHub Repo stars](https://img.shields.io/github/stars/santinic/audiblez) [audiblez](https://github.com/santinic/audiblez) Generate audiobooks from e-books
 - ![GitHub Repo stars](https://img.shields.io/github/stars/debpalash/VoiceStudio) [VoiceStudio](https://github.com/debpalash/VoiceStudio) audiobook creation
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Anxcye/anx-reader) [Anx Reader](https://github.com/Anxcye/anx-reader) (Windows, macOS, iOS, Android) support various e-book formats ⭐
+- ![GitHub Repo stars](https://img.shields.io/github/stars/Aryan-Raj3112/episteme) [Episteme Reader](https://github.com/Aryan-Raj3112/episteme)
 
 ### 📓Library Resource Repository 图书资源库
 
@@ -229,7 +230,7 @@ Enjoy 🤩
 - ![GitHub Repo stars](https://img.shields.io/github/stars/voideditor/void) [Void](https://github.com/voideditor/void)
 - [JetBrains Rider](https://www.jetbrains.com/rider) .NET and game dev IDE
 - Online code editor 在线代码编辑器
-  - [Visual Studio Code for the Web](https://vscode.dev)
+  - [Visual Studio Code for the Web](https://vscode.dev) VS Code Web
   - [StackBlitz](https://stackblitz.com)
   - [CodePen](https://codepen.io)
   - [CodeSandbox](https://codesandbox.io)
@@ -484,6 +485,7 @@ Enjoy 🤩
 
 - [YouTube](https://youtube.com) 油管
   - ![GitHub Repo stars](https://img.shields.io/github/stars/FreeTubeApp/FreeTube) [FreeTube](https://github.com/FreeTubeApp/FreeTube) (Windows, macOS, Linux) YouTube第三方客户端去广告 ⭐
+  - [TubeHaus](https://github.com/biolend83/tubehaus) A private YouTube client
 - [Odysee](https://odysee.com)
 - [Rumble](https://rumble.com)
 - [Max: Stream HBO, TV, &amp; Movies](https://www.max.com)
@@ -643,6 +645,7 @@ Enjoy 🤩
 
 ## 💰Finance 财务
 
+- [Google Wallet](https://apps.apple.com/us/app/google-wallet/id6761386270?l=zh-Hant-TW) (iOS) Google钱包, 集中管理购物记录、门票和登机牌
 - [Cash App](https://apps.apple.com/us/app/cash-app/id711923939)
 - [PayPal](https://www.paypal.com)
 - [Venmo](https://venmo.com) American mobile payment service
@@ -765,6 +768,7 @@ Enjoy 🤩
 - [Darktable](https://www.darktable.org) 图片管理编辑软件
 - [Blender](https://www.blender.org) 动画设计 开源免费三维图形图像软件
 - ![GitHub Repo stars](https://img.shields.io/github/stars/NickeManarin/ScreenToGif) [ScreenToGif](https://github.com/NickeManarin/ScreenToGif) 屏幕录制GIF工具
+- ![GitHub Repo stars](https://img.shields.io/github/stars/25Dark25/ObsLite) [ObsLite](https://github.com/25Dark25/ObsLite) Lightweight screen recorder 轻量级屏幕录制器
 - [Inkscape](https://inkscape.org) 矢量图形编辑器
 - [Krita](https://krita.org/en) 矢量图形编辑器
 - [Scribus](https://www.scribus.net) 免费开源的设计排版软件
@@ -883,16 +887,17 @@ Enjoy 🤩
 ### 🎶Music Player 音乐播放软件
 
 - [Audacious](https://audacious-media-player.org) (Linux, BSD derivatives, macOS and Windows) open source audio player，2025年还在更新
-- ![GitHub Repo stars](https://img.shields.io/github/stars/monochrome-music/desktop-app) [Monochrome](https://github.com/monochrome-music/desktop-app/) (Windows, Android, iOS) 
+- ![GitHub Repo stars](https://img.shields.io/github/stars/monochrome-music/desktop-app) [Monochrome](https://github.com/monochrome-music/desktop-app/) (Windows, Android, iOS)
+- ![GitHub Repo stars](https://img.shields.io/github/stars/qier222/YesPlayMusic) [YesPlayMusic](https://github.com/qier222/YesPlayMusic) (macOS, Windows, Linux)
 - [Elisa（KDE出品）](https://apps.kde.org/elisa) 嵌入到文件中的歌词显示，不支持LRC歌词文件
 - ![GitHub Repo stars](https://img.shields.io/github/stars/DeaDBeeF-Player/deadbeef) [DeaDBeeF Player](https://github.com/DeaDBeeF-Player/deadbeef)
 - ![GitHub Repo stars](https://img.shields.io/github/stars/strawberrymusicplayer/strawberry) [🍓 Strawberry Music Player](https://github.com/strawberrymusicplayer/strawberry) Clementine的升级版、专为无损发烧友设计
 - [GarageBand](https://apps.apple.com/us/app/garageband/id408709785) 库乐队，制作手机铃声🎧
-- ![GitHub Repo stars](https://img.shields.io/github/stars/mostafaalagamy/Metrolist) [Metrolist](https://github.com/mostafaalagamy/Metrolist) YouTube Music client for Android
+- ![GitHub Repo stars](https://img.shields.io/github/stars/MetrolistGroup/Metrolist) [Metrolist](https://github.com/MetrolistGroup/Metrolist) (Windows, macOS, Android, iOS) YouTube Music client ⭐
 - [Cotton Music](https://apps.apple.com/app/id6752617064) 棉花音乐
 - [Musify](https://apps.apple.com/us/app/musify-music-player/id1575902185)
 - [Spotify](https://www.spotify.com/us/download/other)  (Windows, Android, iOS) 总部位于瑞典斯德哥尔摩，只有Spotify Premium用户可以在移动端播放本地文件
-  - ![GitHub Repo stars](https://img.shields.io/github/stars/crmne/spotifast) [Spotifast](https://github.com/crmne/spotifast) (Linux, macOS, and Windows) Playback needs Spotify Premium. Free accounts can browse and search, but cannot play music through Spotifast.
+  - ![GitHub Repo stars](https://img.shields.io/github/stars/crmne/spotifast) [Spotifast](https://github.com/crmne/spotifast) (Linux, macOS, Windows) Playback needs Spotify Premium. Free accounts can browse and search, but cannot play music through Spotifast.
   - ![GitHub Repo stars](https://img.shields.io/github/stars/KRTirtho/spotube) [Spotube](https://github.com/KRTirtho/spotube) 开源免费跨平台 Spotify 第三方客户端 ⭐ ![Last Commit](https://img.shields.io/github/release-date/KRTirtho/spotube) ![commit-activity](https://img.shields.io/github/commit-activity/m/KRTirtho/spotube)
 - ![GitHub Repo stars](https://img.shields.io/github/stars/sjdonado/idonthavespotify) [I Don't Have Spotify](https://github.com/sjdonado/idonthavespotify) Effortlessly convert Spotify links to your preferred streaming service ![Last Commit](https://img.shields.io/github/release-date/sjdonado/idonthavespotify)
 - [AIMP](https://www.aimp.ru) (Windows, Android, Linux) Artem Izmaylov Media Player 来自俄罗斯的免费专业级音频播放器 ⭐
@@ -902,7 +907,7 @@ Enjoy 🤩
 - [foobar2000](https://www.foobar2000.org) (Windows, iOS) 开源的音乐播放器
   - ![GitHub Repo stars](https://img.shields.io/github/stars/dream7180/foobox-cn) [foobox-cn](https://github.com/dream7180/foobox-cn) foobar2000 DUI配置 ![Last Commit](https://img.shields.io/github/release-date/dream7180/foobox-cn)
   - [columns_ui](https://github.com/reupen/columns_ui/) Alternative UI for the foobar2000 audio player
-- ![GitHub Repo stars](https://img.shields.io/github/stars/digimezzo/dopamine) [Dopamine](https://github.com/digimezzo/dopamine) (Windows, Linux and Mac)
+- ![GitHub Repo stars](https://img.shields.io/github/stars/digimezzo/dopamine) [Dopamine](https://github.com/digimezzo/dopamine) (Windows, Linux, macOS)
 - ![GitHub Repo stars](https://img.shields.io/github/stars/GStreamer/gstreamer) [GStreamer](https://github.com/GStreamer/gstreamer) GStreamer open-source multimedia framework
 - [Winamp](https://winamp.com) (Android, iOS)
 - [Qmmp](https://qmmp.yloftware.com) (Windows) 开源的音乐播放器，Qt-based Multimedia Player，支持winamp的皮肤
@@ -921,7 +926,7 @@ Enjoy 🤩
   - [Evermusic](https://apps.apple.com/us/app/evermusic-cloud-music-player/id885367198) (iOS) 支持WebDAV，适合MP3
   - [Flacbox](https://apps.apple.com/jp/app/id1097564256) (iOS) 适合无损 Hi-Res，用FFMPEG解码稀有格式，支持WebDAV，
   - [Evertag](https://apps.apple.com/app/id1450763230) (iOS) 音乐标签（Metadata）编辑器
-- ![GitHub Repo stars](https://img.shields.io/github/stars/maotoumao/MusicFree) [MusicFree](https://github.com/maotoumao/MusicFree) (Android, Windows) ![Last Commit](https://img.shields.io/github/release-date/maotoumao/MusicFree)
+
 - [LMP Music Hub](https://apps.apple.com/app/id6451009326) (iOS) 支持歌词API，支持本地lrc歌词，灵动岛歌词，不支持infini-cloud，支持koofr ⭐
 - [Music Downloader / MP3 Player](https://apps.apple.com/us/app/music-downloader-mp3-player/id1447312762)  (iOS)(🟢)
 - [BTR AMP Advanced Music Player](https://apps.apple.com/app/id1489180128) (iOS) 拉动进度条有卡顿bug
@@ -953,9 +958,12 @@ Enjoy 🤩
 - [Nobars](https://apps.apple.com/us/app/offline-music-player-nobars/id6805929959) (iOS)
 - ![GitHub Repo stars](https://img.shields.io/github/stars/MrsEWE44/musicDownload) [musicDownload](https://github.com/MrsEWE44/musicDownload) 音乐下载器
 - ![GitHub Repo stars](https://img.shields.io/github/stars/sonorahq/sonora) [Sonora](https://github.com/sonorahq/sonora) A native music streaming client, built with Rust and GPUI
+- ![GitHub Repo stars](https://img.shields.io/github/stars/unchihugo/FluentFlyout) [FluentFlyout](https://github.com/unchihugo/FluentFlyout) (Windows)
+- ![GitHub Repo stars](https://img.shields.io/github/stars/AfalpHy/sylvakru) [sylvakru](https://github.com/AfalpHy/sylvakru) built with Flutter
 
 - 🗃️Archived
   - [Moosync](https://github.com/Moosync/Moosync) (最后更新2024.12)
+  - ![GitHub Repo stars](https://img.shields.io/github/stars/maotoumao/MusicFree) [MusicFree](https://github.com/maotoumao/MusicFree) (Android, Windows) ![Last Commit](https://img.shields.io/github/release-date/maotoumao/MusicFree)
   - [Fiiomusic](https://apps.apple.com/us/app/fiio-music-for-audiophiles/id1235959662) (iOS) (最后更新2023.8)
   - [Grover Podcast](https://apps.microsoft.com/detail/9nblggh6c4bc?hl=en-us&gl=US) manage your favorite podcasts on Windows
   - [Doppler](https://brushedtype.co/doppler) (iOS, macOS)
@@ -1208,6 +1216,7 @@ Enjoy 🤩
 - [Coze](https://www.coze.com) 字节跳动 Coze（国际版）
 - [You.com](https://you.com)
 - [Mistral AI](https://chat.mistral.ai/chat)
+- [Yeri AI](https://stablediffusionweb.com) AI 生成全能平台
 
 4.**开源AI模型与框架**
 
@@ -1216,7 +1225,6 @@ Enjoy 🤩
 - ![GitHub Repo stars](https://img.shields.io/github/stars/huggingface/transformers) [Transformers](https://github.com/huggingface/transformers) 支持三个最热门的深度学习库：Jax、PyTorch和TensorFlow
   - [Hugging Face](https://huggingface.co)
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Stability-AI/StableLM) [StableLM](https://github.com/Stability-AI/StableLM) 创业公司Stability AI发布训练的大语言模型
-  - [Stable Diffusion Online](https://stablediffusionweb.com) 无代码生成图像
   - [DreamStudio](https://beta.dreamstudio.ai)
   - [Stable Audio](https://stableaudio.com) 文字生成音乐模型
   - ![GitHub Repo stars](https://img.shields.io/github/stars/camenduru/stable-diffusion-webui-colab) [stable-diffusion-webui-colab](https://github.com/camenduru/stable-diffusion-webui-colab)
@@ -1225,17 +1233,21 @@ Enjoy 🤩
 - ![GitHub Repo stars](https://img.shields.io/github/stars/deepseek-ai/DeepSeek-V3) [DeepSeek-V3](https://github.com/deepseek-ai/DeepSeek-V3) 为可扩展和高效的语言处理而设计
   - ![GitHub Repo stars](https://img.shields.io/github/stars/deepseek-ai/DeepSeek-R1) [DeepSeek-R1](https://github.com/deepseek-ai/DeepSeek-R1) 用于推理任务，加强了大模型的深度思考能力
 
-向量数据库
-- [Faiss（Meta）](https://github.com/facebookresearch/faiss) 本地部署、免费、性能强；**不支持实时更新**，只能离线建索引。数据量小用 Faiss，不需服务器，不需付费，在自己电脑上就能跑
-- [Milvus（Zilliz）](https://github.com/milvus-io/milvus) 支持**实时插入 / 删除**、分布式、生态好、社区活跃
+5.AI Infrastructure（AI 基础设施）
+
+Vector Database（向量数据库）
+- ![GitHub Repo stars](https://img.shields.io/github/stars/facebookresearch/faiss) [Faiss（Meta）](https://github.com/facebookresearch/faiss) 本地部署、免费、性能强；不支持实时更新，只能离线建索引。数据量小用 Faiss，不需服务器，不需付费，在自己电脑上就能跑
+- ![GitHub Repo stars](https://img.shields.io/github/stars/milvus-io/milvus) [Milvus（Zilliz）](https://github.com/milvus-io/milvus) 支持实时插入 / 删除、分布式、生态好、社区活跃
 - [Qdrant](https://github.com/qdrant/qdrant)
 - [Pinecone](https://www.pinecone.io/)
 - [Weaviate](https://github.com/weaviate/weaviate)
 企业级 RAG（检索增强生成）
 - [ragflow](https://github.com/infiniflow/ragflow) 检索增强生成引擎Retrieval-Augmented Generation (RAG) engine
 
+- ![GitHub Repo stars](https://img.shields.io/github/stars/wrong-nebula/sculta) [sculta](https://github.com/wrong-nebula/sculta) 给 AI 和开发者准备的无头 3D 建模引擎，对标 Blender 但只保留命令行和 MCP 接口 Built with Rust
 
-5.**其他AI工具与扩展**
+
+6.**其他AI工具与扩展**
 
 - [NVIDIA ChatRTX](https://www.nvidia.com/en-us/ai-on-rtx/chatrtx) Nvidia英伟达发布的AI工具，可以使用Ilama或Mistral AI模型
 - [Midjourney](https://www.midjourney.com) 通过文本生成图像的AI
@@ -1268,20 +1280,24 @@ Enjoy 🤩
 
 ### ✅To do list, Task, Reminder
 
-- [Clear](https://apps.apple.com/app/id493136154)
-- [Microsoft To Do](https://to-do.live.com/tasks/inbox)
-- [Google Tasks](https://tasks.google.com/tasks)
 - [iCloud Reminders](https://www.icloud.com/reminders)
 - [Goblin Tools](https://apps.apple.com/us/app/goblin-tools/id6449003064) (iOS)
+- [Clear](https://apps.apple.com/app/id493136154) (iOS)
+- [Google Tasks](https://tasks.google.com/tasks)
+
 - 🗃️Archived
   - [gTasks Pro for Google Tasks](https://apps.apple.com/us/app/gtasks-pro-for-google-tasks/id672241079)
+  - [Microsoft To Do](https://to-do.live.com/tasks/inbox) 2027.6 关停
 
 ### 📑Note Taking 笔记软件
 
-> 所见即所得（WYSIWYG）编辑器：Marktext、Typora、Obsidian、VS Code（需安装插件）和思源（Siyuan）。本地编辑工具：Typora、Visual Studio Code、Notepad++、Obsidian和Trilium。富文本编辑器（如Word、OneNote）也支持所见即所得。Obsidian、Joplin、Logseq和Typora都扩展了Markdown语法。Typora和Obsidian在Markdown编辑上存在缺陷，如手动换行和某些LaTeX符号无法。
+> WYSIWYG（所见即所得）：Marktext、Typora、Obsidian、VS Code、思源（Siyuan）等。本地编辑工具：Typora、VS Code、Notepad++、Obsidian、Trilium等。富文本编辑器（如Word、OneNote）。Obsidian、Joplin、Logseq和Typora都扩展了Markdown语法。
 
 - ![GitHub Repo stars](https://img.shields.io/github/stars/AppFlowy-IO/AppFlowy) [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) (Windows, macOS, Linux) 使用Rust和Flutter构建
-- ![GitHub Repo stars](https://img.shields.io/github/stars/zed-industries/zed) [Zed](https://github.com/zed-industries/zed) (Windows, macOS, Linux) code editor
+- ![GitHub Repo stars](https://img.shields.io/github/stars/zed-industries/zed) [Zed](https://github.com/zed-industries/zed) (Windows, macOS, Linux) code editor Built with Rust ⭐⭐
+- ![GitHub Repo stars](https://img.shields.io/github/stars/rokartur/rscode) [RSCode](https://github.com/rokartur/rscode) built with Rust⭐
+- ![GitHub Repo stars](https://img.shields.io/github/stars/lapce/lapce) [lapce](https://github.com/lapce/lapce) Built with Rust
+- ![GitHub Repo stars](https://img.shields.io/github/stars/athasdev/athas) [Athas](https://github.com/athasdev/athas) Code editor Built with Rust
 - ![GitHub Repo stars](https://img.shields.io/github/stars/marktext/marktext) [Marktext](https://github.com/marktext/marktext) 搜索效率太慢
 - ![GitHub Repo stars](https://img.shields.io/github/stars/laurent22/joplin) [Joplin](https://joplinapp.org) (iOS, Windows, Android) E2EE端到端加密。安卓不支持笔记内搜索，附件管理比较混乱，且数据存储在数据库中，没有回收站，笔记删除或笔记同步丢失无法找回，界面简陋
 - ![GitHub Repo stars](https://img.shields.io/github/stars/toeverything/AFFiNE) [AFFiNE](https://github.com/toeverything/AFFiNE) 集写作、绘画、计划管理与一体的软件，免费10G，不支持国家emoji ⭐
@@ -1297,6 +1313,7 @@ Enjoy 🤩
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Zettlr/Zettlr) [Zettlr](https://github.com/Zettlr/Zettlr)
 - ![GitHub Repo stars](https://img.shields.io/github/stars/streetwriters/notesnook) [Notesnook](https://github.com/streetwriters/notesnook) 免费50M每月存储
 - ![GitHub Repo stars](https://img.shields.io/github/stars/obsidianmd/obsidian-releases) [Obsidian](https://obsidian.md) (macOS, iOS, Windows, Android, Linux) 闭源Freeware，官方同步收费。Obsidian LiveSync同步插件。同步手机端使用频率高不建议用obsidian-git 。remotely-save通过Cloudflare R2 (S3 API)在多个设备同步，免费每月10G。iCloud同步缺点: Linux 不好同步；每次打开都要同步 iCloud，vault 较大时间会很久；Home 等页面出现多文件的情况（如 Home Dashboard 2），原因是 iCloud 不会自己同步；iCloud 没有版本管理功能，如果不小心误删文件无法找回（设置删除文件时移动到回收站来解决）；没有数据库管理（当笔记数量很多的时候效率变慢）。无网页版。Obsidian插件：Code editor shortcuts, easy typing, kanban, surfing, advanced tables, better command palette, calendar
+- ![GitHub Repo stars](https://img.shields.io/github/stars/s1dashu/quiet-md) [Quiet](https://github.com/s1dashu/quiet-md) (macOS, Windows, Linux) Built with Rust + GPUI⭐
 - ![GitHub Repo stars](https://img.shields.io/github/stars/pbek/QOwnNotes) [QOwnNotes](https://github.com/pbek/QOwnNotes)
 - ![GitHub Repo stars](https://img.shields.io/github/stars/KDE/ghostwriter) [GhostWriter](https://github.com/KDE/ghostwriter)
 - ![GitHub Repo stars](https://img.shields.io/github/stars/nuttyartist/notes) [Notes](https://github.com/nuttyartist/notes) Version 2.2.1 Latest on 2024.10.11
@@ -1315,6 +1332,7 @@ Enjoy 🤩
 - [UpNote](https://getupnote.com) 免费版本只能导入TXT和导出TXT与HTML格式，The free version allows up to 50 notes with basic features.
 - ![GitHub Repo stars](https://img.shields.io/github/stars/docmost/docmost) [docmost](https://github.com/docmost/docmost) 协作 wiki 和文档软件
 - [Notion](https://www.notion.com) (cross-platform) Note-Taking ⭐
+- ![GitHub Repo stars](https://img.shields.io/github/stars/tianma-if/edgeever) [edgeever](https://github.com/tianma-if/edgeever) AI-native note-taking app 利用 Cloudflare 免费额度就能部署
 - [Tana](https://tana.inc)
 - [Coda](https://coda.io) All-in-One Doc for Teams，基于Chrome，类似Notion
 - [Bear](https://bear.app/cn) (macOS, iOS) 熊掌记
@@ -1351,7 +1369,11 @@ Enjoy 🤩
 - ![GitHub Repo stars](https://img.shields.io/github/stars/orayemre/Notemod) [Notemod](https://github.com/orayemre/Notemod)
 - [Digital Notes](https://apps.apple.com/app/id1480653765) (iOS)
 - ![GitHub Repo stars](https://img.shields.io/github/stars/OmGodse/Notally) [Notally](https://github.com/OmGodse/Notally) (Android)
-- [HelixNotes](https://helixnotes.com/) (Linux, Windows, macOS, Android, iOS)
+- [HelixNotes](https://helixnotes.com/) (Linux, Windows, macOS, Android, iOS) GitLab开源
+- ![GitHub Repo stars](https://img.shields.io/github/stars/nikkoxgonzales/RENotepad) [RENotepad](https://github.com/nikkoxgonzales/RENotepad) Built with Rust
+- ![GitHub Repo stars](https://img.shields.io/github/stars/DEEIX-AI/Winc) [Winc](https://github.com/DEEIX-AI/Winc) Built with Rust and CPUI
+- ![GitHub Repo stars](https://img.shields.io/github/stars/DejavuMoe/TypeDown) [TypeDown](https://github.com/DejavuMoe/TypeDown) (macOS, Windows, Linux)
+- [Blue Editor](https://github.com/betterblueblue/blue-editor) 本地 Markdown
 
 ### 👩🏻‍💻Office 办公软件
 
@@ -1406,6 +1428,7 @@ Enjoy 🤩
 - [Thunderbird](https://www.thunderbird.net) 开源，雷鸟邮件客户端
   - ![GitHub Repo stars](https://img.shields.io/github/stars/thunderbird/thunderbird-android) [K-9 Mail](https://k9mail.app) (Android) Thunderbird
   - [Clean themes for Thunderbird](https://celest-watches.com/clean-themes)
+- ![GitHub Repo stars](https://img.shields.io/github/stars/flectar/mail) [Flectar Mail](https://github.com/flectar/mail) Built with Rust ⭐
 - [Spark Mail](https://sparkmailapp.com) 乌克兰公司Readdle的邮箱产品
 - [Missive](https://missiveapp.com) 需付费
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Foundry376/Mailspring) [Mailspring](https://github.com/Foundry376/Mailspring) (macOS, Linux, Windows)
@@ -1419,6 +1442,9 @@ Enjoy 🤩
 - [SnappyMail](https://github.com/the-djmaze/snappymail)
 - [Eppie](https://github.com/Eppie-io/Eppie-App) 来自爱沙尼亚（Estonia）
 - ![GitHub Repo stars](https://img.shields.io/github/stars/shrivatsav-org/monomail) [monomail](https://github.com/shrivatsav-org/monomail) (Android)
+- ![GitHub Repo stars](https://img.shields.io/github/stars/gopkg-dev/damail) [DaMail](https://github.com/gopkg-dev/damail) AI整合不同邮件
+- ![GitHub Repo stars](https://img.shields.io/github/stars/nimbra-mail/desktop) [Nimbra](https://github.com/nimbra-mail/desktop) Built with Rust ⭐
+- ![GitHub Repo stars](https://img.shields.io/github/stars/daedlock/hyperbox) [hyperbox](https://github.com/daedlock/hyperbox) (Linux, macOS, Windows) Built with Rust ⭐
 
 #### Mail Forwarding 邮件转发 邮件别名（Alias）
 
@@ -1437,7 +1463,7 @@ Enjoy 🤩
 - [10 Minute Mail](https://10minutemail.com)
 - [temp-mail.org](https://temp-mail.org/en)
 
-#### 邮箱工具
+#### 邮箱工具 Mail tools
 
 - [SOGo](https://www.sogo.nu) SOGo相比Roundcube邮箱界面更加简洁
 - [Roundcube](https://roundcube.net) 免费、开源的Webmail程序，很多著名的安全类邮箱都使用Roundcube作为邮箱的Webmail，如Riseup、A/I、cock.li等
@@ -1448,6 +1474,7 @@ Enjoy 🤩
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Gururagavendra/gmail-cleaner) [Gmail Bulk Unsubscribe & Cleanup Tool](https://github.com/Gururagavendra/gmail-cleaner)
 - ![GitHub Repo stars](https://img.shields.io/github/stars/hieunc229/mailflare) [Mailflare](https://github.com/hieunc229/mailflare) Run it on Cloudflare or Docker
 - ![GitHub Repo stars](https://img.shields.io/github/stars/maillab/cloud-mail) [Cloud Mail](https://github.com/maillab/cloud-mail) 基于 Cloudflare 的一站式邮箱服务平台
+- [openwren](https://github.com/VinceGHER/openwren) (Linux, Windows and macOS)
 ### 🆕RSS feed 订阅
 
 - MailtoRSS：[kill the newsletter](https://kill-the-newsletter.com)
@@ -1465,6 +1492,7 @@ Enjoy 🤩
 - [Newsblur](https://www.newsblur.com)
 - ![GitHub Repo stars](https://img.shields.io/github/stars/prof18/feed-flow) [FeedFlow](https://github.com/prof18/feed-flow) (Windows, Android, iOS, macOS) 开源免费RSSReader
 - [Pintap: An RSS Reader](https://apps.apple.com/us/app/pintap-an-rss-reader/id6463398545)
+- ![GitHub Repo stars](https://img.shields.io/github/stars/t21dev/turbo-reader) [Turbo Reader](https://github.com/t21dev/turbo-reader) (Windows, Android, macOS) RSS reader built with Rust
 - ![GitHub Repo stars](https://img.shields.io/github/stars/spacecowboy/Feeder) [Feeder](https://github.com/spacecowboy/Feeder) (Android) RSS reader app
 - [feeeed](https://apps.apple.com/us/app/feeeed-rss-reader-and-more/id1600187490) (iOS, macOS) ⭐
 - ![GitHub Repo stars](https://img.shields.io/github/stars/DIYgod/RSSHub) [RSSHub](https://github.com/DIYgod/RSSHub) RSS feed generator
@@ -1482,6 +1510,9 @@ Enjoy 🤩
 - ![GitHub Repo stars](https://img.shields.io/github/stars/WCY-dt/MrRSS) [MrRSS](https://github.com/WCY-dt/MrRSS)
 - ![GitHub Repo stars](https://img.shields.io/github/stars/jaywcjlove/quick-rss) [Quick RSS](https://github.com/jaywcjlove/quick-rss) (macOS, iOS)RSS reader
 
+订阅源
+- [tidings-rss](https://github.com/fuxiaoai/tidings-rss)
+
 ### 🔐Password Manager 密码管理 PWM
 
 - 密码泄露检测: [Firefox Monitor](https://monitor.firefox.com)、[HaveIbeenPwned](https://haveibeenpwned.com)、[Intelligence X](https://intelx.io)、[Dehashed](https://www.dehashed.com)
@@ -1490,9 +1521,11 @@ Enjoy 🤩
 - ![GitHub Repo stars](https://img.shields.io/github/stars/aliasvault/aliasvault) [aliasvault](https://github.com/aliasvault/aliasvault)  self-hostable
 - [Microsoft Password Manager in Edge](https://www.microsoft.com/en-us/edge/download) 
 - [Google Password Manager](https://play.google.com/store/apps/details?id=com.google.android.apps.credentialmanager&pli=1) (Android)
+- ![GitHub Repo stars](https://img.shields.io/github/stars/fwdai/rowel) [Rowel](https://github.com/fwdai/rowel) 没有账号，没有服务器，没有订阅
 - [Samsung Pass](https://www.samsung.com/us/support/owners/app/samsung-pass) (Android)
-- ![GitHub Repo stars](https://img.shields.io/github/stars/bitwarden/clients) [Bitwarden](https://github.com/bitwarden/clients) 基于 GPLv3 协议开源，支持webdav的开源密码管理器，可自建服务器。成立于2016年，总部位于美国的堪萨斯州 ⭐⭐
+- ![GitHub Repo stars](https://img.shields.io/github/stars/bitwarden/clients) [Bitwarden](https://github.com/bitwarden/clients) 支持webdav，可自建服务器，支持 Windows 11 原生通行密钥 ⭐⭐
   - ![GitHub Repo stars](https://img.shields.io/github/stars/shuaiplus/NodeWarden) [Nodewarden](https://github.com/shuaiplus/NodeWarden) Bitwarden-compatible server running on Cloudflare Workers ⭐
+  - ![GitHub Repo stars](https://img.shields.io/github/stars/dani-garcia/vaultwarden) [vaultwarden](https://github.com/dani-garcia/vaultwarden) Unofficial Bitwarden compatible server，Built with Rust ⭐⭐⭐
 - [KeePass](https://keepass.info) 开源免费，可以设置webdav同步，使用C#开发
   - ![GitHub Repo stars](https://img.shields.io/github/stars/keepassxreboot/keepassxc) [KeePassXC](https://keepassxc.org) (Windows, Linux, macOS) 开源免费，采用C++开发，在KeePassX的基础上添加了许多新功能 ⭐
   - ![GitHub Repo stars](https://img.shields.io/github/stars/strongbox-password-safe/Strongbox) [Strongbox](https://github.com/strongbox-password-safe/Strongbox) (iOS, macOS) 需付费 A KeePass/Password Safe Client
@@ -1538,6 +1571,7 @@ Enjoy 🤩
 - ![GitHub Repo stars](https://img.shields.io/github/stars/beemdevelopment/Aegis) [Aegis](https://github.com/beemdevelopment/Aegis) (Android) 没有云端同步
 - ![GitHub Repo stars](https://img.shields.io/github/stars/stratumauth/app) [Stratum](https://stratumauth.com) (Android)
 - [Step Two](https://steptwo.app) (iOS, macOS)
+- ![GitHub Repo stars](https://img.shields.io/github/stars/gicek/safay) [safay](https://github.com/gicek/safay) (macOS, Windows, Linux, iOS and Android) 使用安全抗量子算法加密
 
 ### 🔐Encryption 文件磁盘加密
 
@@ -1611,9 +1645,10 @@ Enjoy 🤩
 - [Parler](https://parler.com)
 - [MeWe](https://mewe.com)
 - ![GitHub Repo stars](https://img.shields.io/github/stars/HuLaSpark/HuLa) [HuLa](https://github.com/HuLaSpark/HuLa) 基于Tauri v2+Vue3的跨平台即时通讯
-- ![GitHub Repo stars](https://img.shields.io/github/stars/telegramdesktop/tdesktop) [Telegram](https://github.com/telegramdesktop/tdesktop) 来自俄罗斯的加密通讯软件 ⭐
+- ![GitHub Repo stars](https://img.shields.io/github/stars/telegramdesktop/tdesktop) [Telegram](https://github.com/telegramdesktop/tdesktop) 官方版，来自俄罗斯的加密通讯软件 ⭐
   - [iMe](https://apps.apple.com/us/app/ime-ai-messenger-for-telegram/id1450480822) (Android, iOS)
-  - ![GitHub Repo stars](https://img.shields.io/github/stars/Swiftgram/Telegram-iOS) [Swiftgram](https://swiftgram.app)
+  - ![GitHub Repo stars](https://img.shields.io/github/stars/Swiftgram/Telegram-iOS) [Swiftgram](https://swiftgram.app) (iOS)
+  - ![GitHub Repo stars](https://img.shields.io/github/stars/iebb/mithka) [Mithka](https://github.com/iebb/mithka) (Android, iOS, macOS, Windows, Linux)
   - [Nicegram](https://nicegram.app) 开发者频道有2百多万订阅
   - [Turrit](https://apps.apple.com/us/app/turrit-messenger-for-telegram/id6471781238?mt=8) (Android, iOS) 位于新加坡的独立开发团队
   - [Lingogram](https://apps.apple.com/app/id6742133443) (Android, iOS)
@@ -1705,7 +1740,7 @@ Enjoy 🤩
   - [Numms](https://apps.apple.com/cn/app/id1644598526), [Calculator with History+](https://apps.apple.com/us/app/calculator-with-history/id1458583388), [Desktop Calculator](https://apps.apple.com/us/app/desktop-calculator/id6450638014), [Calculator mini](https://apps.apple.com/us/app/calculator-mini-combo/id1672581992)
   - ![GitHub Repo stars](https://img.shields.io/github/stars/clementwzk/OpenCalc) [OpenCalc](https://github.com/clementwzk/OpenCalc) (Android)
 - ![GitHub Repo stars](https://img.shields.io/github/stars/AutoDarkMode/Windows-Auto-Night-Mode) [Windows Auto Dark Mode](https://github.com/AutoDarkMode/Windows-Auto-Night-Mode) 根据本地时间自动启用黑暗模式
-- [NetLimiter](https://www.netlimiter.com) 程序网络控制 Change network configuration
+
 - ![GitHub Repo stars](https://img.shields.io/github/stars/sammwyy/MikuMikuBeam) [MikuMikuBeam](https://github.com/sammwyy/MikuMikuBeam) (Windows, Linux, macOS, Android)只需创建代理列表、用户代理列表文件即可开始测压。支持实时攻击可视化、基于工作线程的攻击处理等
 - [AutoOff](https://www.starcodec.com/en/autooff) 自动关机，最后更新2023.8.10
 - ![GitHub Repo stars](https://img.shields.io/github/stars/lukaslangrock/ShutdownTimerClassic) [ShutdownTimerClassic](https://github.com/lukaslangrock/ShutdownTimerClassic) 自动关机
@@ -1715,14 +1750,19 @@ Enjoy 🤩
 - [ShortCat](https://shortcat.app) (macOS) 用键盘操作mac电脑
 - ![GitHub Repo stars](https://img.shields.io/github/stars/noah-nuebling/mac-mouse-fix) [Mac Mouse Fix](https://github.com/noah-nuebling/mac-mouse-fix) (macOS) makes your mouse better
 - ![GitHub Repo stars](https://img.shields.io/github/stars/kulaklikkontrol/headphone-dial) [Headphone Dial](https://github.com/kulaklikkontrol/headphone-dial) (macOS) Free, open-source menu bar controls for Sony headphones: ANC, ambient sound, EQ, battery and Mac/iPhone audio switching (tested on WH-1000XM5)
+- ![GitHub Repo stars](https://img.shields.io/github/stars/Lemxy/WinRust) [WinRust](https://github.com/Lemxy/WinRust) (Windows) Built with Rust ⭐
+- ![GitHub Repo stars](https://img.shields.io/github/stars/Ray-lea/Argus) [Argus](https://github.com/Ray-lea/Argus) (Windows)  task manager Built with Rust⭐
+- ![GitHub Repo stars](https://img.shields.io/github/stars/RustWTM/RustWTM) [RustWTM](https://github.com/RustWTM/RustWTM)  (Windows) task manager Built with Rust⭐
+
 - OCR 图片文字识别
   - ![GitHub Repo stars](https://img.shields.io/github/stars/hiroi-sora/Umi-OCR) [Umi-OCR](https://github.com/hiroi-sora/Umi-OCR) 文字识别工具
   - ![GitHub Repo stars](https://img.shields.io/github/stars/TheJoeFin/Text-Grab) [Text-Grab](https://github.com/TheJoeFin/Text-Grab)
   - [CamScanner +](https://apps.apple.com/us/app/camscanner-ocr-scanner/id388624839) (iOS) OCR Scanner
-  - [Fish IdentifierㆍScuba Dive Log](https://apps.apple.com/app/id1457338313)
+  - [Fish IdentifierㆍScuba Dive Log](https://apps.apple.com/app/id1457338313) (iOS)
+
 - Microsoft Official App 微软官方软件
   - [微软开源项目](https://opensource.microsoft.com)
-  - ![GitHub Repo stars](https://img.shields.io/github/stars/Microsoft/vscode) [Visual Studio Code](https://code.visualstudio.com) 微软研发的代码编辑器VS Code 集成开发环境（IDE）
+  - ![GitHub Repo stars](https://img.shields.io/github/stars/Microsoft/vscode) [Visual Studio Code](https://code.visualstudio.com) 微软研发的代码编辑器 VS Code 集成开发环境（IDE）
   - [Sysinternals Suite](https://learn.microsoft.com/en-us/sysinternals/downloads/sysinternals-suite) 微软官方免费提供的系统工具集
     - [ZoomIt](https://learn.microsoft.com/zh-cn/sysinternals/downloads/zoomit) 用于演示的屏幕缩放、批注和录制工具
   - ![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/PowerToys) [Microsoft PowerToys](https://github.com/microsoft/PowerToys) 微软系统增强功能 Windows system utilities to maximize productivity
@@ -1731,8 +1771,13 @@ Enjoy 🤩
   - [Wintoys](https://apps.microsoft.com/store/detail/wintoys/9P8LTPGCBZXD?hl=en-us&gl=us)
   - [Windows File Recovery](https://apps.microsoft.com/detail/9n26s50ln705?hl=zh-cn&gl=CN) 微软出品的完全免费的删除文件数据恢复工具
   - [Autoruns](https://learn.microsoft.com/en-us/sysinternals/downloads/autoruns) Change Startup Programs
+
+- 网络管理
 - ![GitHub Repo stars](https://img.shields.io/github/stars/BornToBeRoot/NETworkManager) [NETworkManager](https://github.com/BornToBeRoot/NETworkManager) 管理网络和解决网络问题的强大工具
+- [NetLimiter](https://www.netlimiter.com) 程序网络控制 Change network configuration
 - [My NAT](https://apps.apple.com/us/app/my-nat/id6757288463) (iOS) 网络状态检测
+- ![GitHub Repo stars](https://img.shields.io/github/stars/zheznanohana/nekodrop) [nekodrop](https://github.com/zheznanohana/nekodrop) (Windows) 自带无线网卡在PC上原生收发 AirDrop
+
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Caldis/Mos) [Mos](https://github.com/Caldis/Mos) (macOS) 平滑鼠标滚动效果
 - ![GitHub Repo stars](https://img.shields.io/github/stars/lihaoyun6/AirBattery) [AirBattery](https://github.com/lihaoyun6/AirBattery) 在macOS上显示所有设备电量信息在Dock、状态栏、小组件上
 - [MagicKit Pro](https://apps.apple.com//app/id6746649752) (iOS)智能工具箱
@@ -1761,7 +1806,7 @@ Enjoy 🤩
 - ![GitHub Repo stars](https://img.shields.io/github/stars/ZenPrivacy/zen-desktop) [Zen](https://github.com/ZenPrivacy/zen-desktop) (Windows, macOS, Linux) 通过代理阻止广告
 - ![GitHub Repo stars](https://img.shields.io/github/stars/gkd-kit/gkd) [gkd](https://github.com/gkd-kit/gkd) (Android) 搞快点，自动跳过开屏广告
 	- [GKD_subscription](https://github.com/Lin-arm/GKD_subscription) 用于安卓 GKD 的第三方订阅规则
-- ![GitHub Repo stars](https://img.shields.io/github/stars/gorhill/uBlock) [uBlock Origin (uBO)](https://github.com/gorhill/uBlock) efficient blocker. Fast and lean. ⭐
+- ![GitHub Repo stars](https://img.shields.io/github/stars/gorhill/uBlock) [uBlock Origin (uBO)](https://github.com/gorhill/uBlock) efficient blocker. Fast and lean. 扩展页面限制大陆IP访问⭐
 	- [uBlock Origin (uBO) MV3 Port](https://github.com/r58playz/uBlock-mv3) 第三方开发者
 - ![GitHub Repo stars](https://img.shields.io/github/stars/iorate/ublacklist) [uBlacklist](https://github.com/iorate/ublacklist) Search filter [Subscriptions](https://iorate.github.io/ublacklist/subscriptions) ⭐
 - [Vivaldi-Tracker_Ad_Blocking_Lists-Customized](https://github.com/dayvid3/Vivaldi-Tracker_Ad_Blocking_Lists-Customized)
@@ -1787,7 +1832,7 @@ Enjoy 🤩
 
 - Adblock Filters
   - [QuantumultX 小白2.0配置](https://github.com/ddgksf2013) 去广告配置
-  - [Shadowrocket 去广告配置](https://github.com/Johnshall/Shadowrocket-ADBlock-Rules-Forever)、[shadowrocket-rules](https://github.com/GMOogway/shadowrocket-rules) ⭐
+  - [Shadowrocket 去广告配置](https://github.com/Johnshall/Shadowrocket-ADBlock-Rules-Forever)、[shadowrocket-rules](https://github.com/GMOogway/shadowrocket-rules) 、[出国规则](https://github.com/uxudjs/Shadowrocket)⭐
   - [AdRules](https://github.com/Cats-Team/AdRules) List for blocking ads in the Chinese region
   - [AdGuard Chinese filter](https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_224_Chinese/filter.txt) 中文广告
   - [LegitimateURLShortener](https://github.com/DandelionSprout/adfilt/blob/master/LegitimateURLShortener.txt) Query Parameter Cleaning Rules
@@ -1818,8 +1863,9 @@ Enjoy 🤩
   - ![GitHub Repo stars](https://img.shields.io/github/stars/zhongyang219/TrafficMonitor) [TrafficMonitor](https://github.com/zhongyang219/TrafficMonitor) 显示网速、CPU及内存利用率的桌面悬浮窗软件 Feb 10, 2025
   - ![GitHub Repo stars](https://img.shields.io/github/stars/Diorser/LiteMonitor) [LiteMonitor](https://github.com/Diorser/LiteMonitor) 桌面硬件监控软件，实时监测 CPU、GPU、内存、磁盘、网络等系统性能
   - [Net Speed Meter](https://netspeedm.com) 显示网速的软件
+  - ![GitHub Repo stars](https://img.shields.io/github/stars/domcyrus/rustnet) [RustNet](https://github.com/domcyrus/rustnet) 终端网络监控 built with Rust ⭐
   - [Test your IPv6](https://test-ipv6.com)
-  - ![GitHub Repo stars](https://img.shields.io/github/stars/GyulyVGC/sniffnet) [sniffnet](https://github.com/GyulyVGC/sniffnet) 监控网络，互联网流量流向的国家和域名信息、使用的协议，了解哪些应用和程序正在占用你的带宽
+  - ![GitHub Repo stars](https://img.shields.io/github/stars/GyulyVGC/sniffnet) [sniffnet](https://github.com/GyulyVGC/sniffnet) 监控网络，互联网流量流向的国家和域名信息、使用的协议，了解哪些应用和程序正在占用你的带宽，Built with Rust ⭐
   - Speed Test 网速测试：[Speed Cloudflare](https://speed.cloudflare.com), [Speedtest](https://www.speedtest.net)、[fast](https://fast.com)、[LibreSpeed](https://librespeed.org)
   - 网络分析：[Network Analyzer App](https://techet.net/netanalyzer), [WiFiman](https://wifiman.com), [Fing](https://apps.apple.com/us/app/fing-network-scanner/id430921107), [iSocketTool](https://apps.apple.com/us/app/isockettool/id1461652639)
   - IP查询：[IPinfo](https://ipinfo.io/what-is-my-ip)、[IPCheck.ing](https://ipcheck.ing)、[WHOER](https://whoer.net/zh)、[ping.pe](https://ping.pe)、[IP Address details](https://ipleak.net)、[myip](https://www.myip.com)、[whatismyipaddress](https://whatismyipaddress.com)
@@ -1863,14 +1909,16 @@ Enjoy 🤩
   - ![GitHub Repo stars](https://img.shields.io/github/stars/XTLS/Xray-core) [Xray-core](https://github.com/XTLS/Xray-core)
   - [SwitchHosts](https://swh.app) HOST管理
 
-### 🧹Clean 软件卸载&优化
+### 🧹Clean 软件清理&卸载&优化
 
 - [CCleaner](https://www.ccleaner.com/ccleaner) ⭐
-- ![GitHub Repo stars](https://img.shields.io/github/stars/itsfatduck/optimizerDuck) [optimizerDuck](https://github.com/itsfatduck/optimizerDuck)
-- ![GitHub Repo stars](https://img.shields.io/github/stars/harry0703/MangoDisk) [MangoDisk](https://github.com/harry0703/MangoDisk) (Windows, macOS)
+- ![GitHub Repo stars](https://img.shields.io/github/stars/itsfatduck/optimizerDuck) [optimizerDuck](https://github.com/itsfatduck/optimizerDuck) ⭐
+- ![GitHub Repo stars](https://img.shields.io/github/stars/TuguiDragos/Peel) [Peel](https://github.com/TuguiDragos/Peel) (macOS)
+- ![GitHub Repo stars](https://img.shields.io/github/stars/harry0703/MangoDisk) [MangoDisk](https://github.com/harry0703/MangoDisk) (Windows, macOS) ⭐
 - ![GitHub Repo stars](https://img.shields.io/github/stars/AdventDevInc/kudu) [kudu](https://github.com/AdventDevInc/kudu) (Windows, macOS and Linux) system cleaner and security scanner
+- ![GitHub Repo stars](https://img.shields.io/github/stars/flick9000/winscript) [winscript](https://github.com/flick9000/winscript) (Windows) 从 Windows 中移除预装的冗余软件和不必要的组件。卸载 Microsoft Store、OneDrive、Copilot 和 Edge;禁用小部件、召回和消费者功能;把不需要的都去掉
 - [Geek Uninstaller](https://geekuninstaller.com)
-- [Winslop](https://www.neowin.net/software/winslop-03550) (Windows) 去除不必要的系统冗余
+- ![GitHub Repo stars](https://img.shields.io/github/stars/builtbybel/FluentTweaker) [FluentTweaker](https://github.com/builtbybel/FluentTweaker) (Windows) 去除不必要的系统冗余
 - ![GitHub Repo stars](https://img.shields.io/github/stars/guhcostan/windows-cleaner-cli) [Windows Cleaner CLI](https://github.com/guhcostan/windows-cleaner-cli) Windows cleanup tool
 - [Revo Uninstaller](https://www.revouninstaller.com)
 - [Registry Finder](https://registry-finder.com)
@@ -1888,10 +1936,11 @@ Enjoy 🤩
 - ![GitHub Repo stars](https://img.shields.io/github/stars/alienator88/Pearcleaner) [Pearcleaner](https://github.com/alienator88/Pearcleaner) A free, source-available and fair-code licensed mac app cleaner
 - ![GitHub Repo stars](https://img.shields.io/github/stars/hellzerg/optimizer) [Optimizer](https://github.com/hellzerg/optimizer)
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Raphire/Win11Debloat) [Windows 11 Debloater Tool](https://github.com/Raphire/Win11Debloat) 删除预装的Windows臃肿软件 ⭐
+- ![GitHub Repo stars](https://img.shields.io/github/stars/ChrisTitusTech/winutil) [winutil](https://github.com/ChrisTitusTech/winutil) (Windows) 系统优化与配置工具⭐
 - ![GitHub Repo stars](https://img.shields.io/github/stars/memstechtips/Winhance) [Winhance](https://github.com/memstechtips/Winhance) 删除Windows应用程序（永久）
 - ![GitHub Repo stars](https://img.shields.io/github/stars/jdm-contrib/jdm) [JustDeleteMe](https://github.com/jdm-contrib/jdm) 迅速找到要删除帐户的服务
 - [Doggy Cleaner](https://apps.apple.com/us/app/doggy-cleaner-photo-storage/id6747192774) (iOS) 相册清理
-- ![GitHub Repo stars](https://img.shields.io/github/stars/builtbybel/FluentCleaner) [FluentCleaner](https://github.com/builtbybel/FluentCleaner) A real WinUI desktop cleaner with terminal control and multi-database support
+- ![GitHub Repo stars](https://img.shields.io/github/stars/builtbybel/FluentCleaner) [FluentCleaner](https://github.com/builtbybel/FluentCleaner) (Windows) A real WinUI desktop cleaner with terminal control and multi-database support
 - ![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/Procexp-Mac) [Process Explorer](https://github.com/microsoft/Procexp-Mac) (macOS) 微软 Sysinternals 官方出品，进程管理
 
 
@@ -1994,9 +2043,18 @@ Enjoy 🤩
 
 ### ⌨️Input Method 输入法和键盘 Clipboard 剪贴板 🖱️Remote Mouse 远程鼠标
 
-- ![GitHub Repo stars](https://img.shields.io/github/stars/rime/weasel) [Rime](https://github.com/rime/weasel) (小狼毫 weasel for Win；鼠须管 squirrel for macOS；中州韵 Linux + IBus 輸入法框架) 跨平台开源免费 ⭐
+- [中文输入法](https://apps.microsoft.com/detail/xpfpt96q7b9s4n?launch=true&hl=zh-CN&gl=CN) (Windows) 微软出的输入法。简单，准确，更懂中文
+- ![GitHub Repo stars](https://img.shields.io/github/stars/rime/weasel) [Rime 中州韻輸入法引擎](https://github.com/rime/weasel) (小狼毫 weasel for Win；鼠须管 squirrel for macOS；中州韵 Linux + IBus 輸入法框架) 跨平台开源免费 ⭐
   - ![GitHub Repo stars](https://img.shields.io/github/stars/gurecn/YuyanIme) [YuyanIme](https://github.com/gurecn/YuyanIme) (Android) 雨燕拼音输入法
+  - [Rime](https://github.com/oodzchen/rime-desktop) 裘钟，跨平台图形化管理 Rime 输入法配置
 - [仓输入法](https://apps.apple.com/us/app/%E4%BB%93%E8%BE%93%E5%85%A5%E6%B3%95/id6446617683) (iOS)
+- ![GitHub Repo stars](https://img.shields.io/github/stars/qingjian-team/qingjian) [青简 Qingjian](https://github.com/qingjian-team/qingjian/) (Windows, macOS, Linux, Android)
+- ![GitHub Repo stars](https://img.shields.io/github/stars/metasequoiaime/MSIME-Windows) [水杉输入法](https://github.com/metasequoiaime/MSIME-Windows) (Windows, macOS, iOS, Linux, Android)
+- ![GitHub Repo stars](https://img.shields.io/github/stars/iDvel/rime-ice) [雾凇拼音](https://github.com/iDvel/rime-ice) 简体中文 Rime 输入法配置
+- ![GitHub Repo stars](https://img.shields.io/github/stars/aardio/ImTip) [ImTip](https://github.com/aardio/ImTip) 输入法状态提示工具
+- ![GitHub Repo stars](https://img.shields.io/github/stars/huanfeng/WindInput) [清风输入法](https://github.com/huanfeng/WindInput)
+- [微明 Glimmer](https://github.com/OpenFabrica/glimmer) (Windows, macOS)
+
 - ![GitHub Repo stars](https://img.shields.io/github/stars/AutoHotkey/AutoHotkey) [AutoHotkey](https://www.autohotkey.com) a scripting language for desktop automation热键脚本语言
   - ![GitHub Repo stars](https://img.shields.io/github/stars/xianyukang/MyKeymap) [MyKeymap](https://github.com/xianyukang/MyKeymap) 一款基于AutoHotkey的键盘映射工具
 - [Clavier+](https://gryder.org/software/clavier-plus) 键盘全局快捷键工具
@@ -2011,11 +2069,13 @@ Enjoy 🤩
 - [KeyboardCleanTool](https://folivora.ai/keyboardcleantool) (macOS) 一键启用或禁用键盘
 - ![GitHub Repo stars](https://img.shields.io/github/stars/CrossPaste/crosspaste-desktop) [CrossPaste](https://github.com/CrossPaste/crosspaste-desktop) 跨设备的通用粘贴板
 - ![GitHub Repo stars](https://img.shields.io/github/stars/urikdev/Urik) [Urik](https://github.com/urikdev/Urik) (Android) Privacy-first keyboard
-- ![GitHub Repo stars](https://img.shields.io/github/stars/aardio/ImTip) [ImTip](https://github.com/aardio/ImTip) 输入法状态提示工具
+
 - ![GitHub Repo stars](https://img.shields.io/github/stars/PinchToDebug/DragWin) [DragWin](https://github.com/PinchToDebug/DragWin) (Windows) 使用鼠标右键移动窗口
 - ![GitHub Repo stars](https://img.shields.io/github/stars/alirezagsm/Trayy) [Trayy](https://github.com/alirezagsm/Trayy) (Windows) 程序关闭时自动最小化到托盘图标
 - ![GitHub Repo stars](https://img.shields.io/github/stars/feschber/lan-mouse) [Lan Mouse](https://github.com/feschber/lan-mouse) (Windows, Linux, macOS) 跨平台鼠标和键盘共享软件，通过一套鼠标和键盘使用多台电脑
+- [鼠标·键盘](https://apps.apple.com/cn/app/%E9%BC%A0%E6%A0%87-%E9%94%AE%E7%9B%98/id1515294700) iPhone 或 iPad 变成电脑的无线鼠标和键盘
 - [Spatial Pointer](https://apps.apple.com/sk/app/spatial-pointer/id6759103550) (iOS) iPhone手机变成鼠标
+- ![GitHub Repo stars](https://img.shields.io/github/stars/MicYou-Dev/MicYou) [MicYou](https://github.com/MicYou-Dev/MicYou)(Windows, Android) 手机当做麦克风
 - [Remote Mouse](https://www.remotemouse.net) 远程鼠标控制
 - [synergy](https://symless.com/synergy) 多电脑屏幕共享键盘鼠标
 - [Remote Mouse](https://apps.apple.com/us/app/remote-mouse/id385894596) (iOS)
@@ -2031,6 +2091,8 @@ Enjoy 🤩
 
 > 支持Manifest V2：Brave, Safari, Firefox, Supermium。不再支持Manifest V2：Edge, Chrome, Vivaldi。原生广告拦截功能：Brave, Vivaldi, Edge, DuckDuckGo。
 
+- ![GitHub Repo stars](https://img.shields.io/github/stars/citrolabs/ego-lite) [ego (lite)](https://github.com/citrolabs/ego-lite) browser for AI agents
+
 - **The Chromium-based web browser，Blink内核，Webkit的分支**
   - ![GitHub Repo stars](https://img.shields.io/github/stars/chromium/chromium) [Chromium](https://github.com/chromium/chromium) The Chromium Projects，遵循Berkeley Software Distribution (BSD)许可协议
   - [Google Chrome](https://www.google.com/intl/zh-CN/chrome) 谷歌浏览器，[Chrome status](https://chromestatus.com/roadmap)
@@ -2044,12 +2106,12 @@ Enjoy 🤩
   - ![GitHub Repo stars](https://img.shields.io/github/stars/dsfox-idea/brave-core) [Growser](https://github.com/dsfox-idea/brave-core) A fork of Brave-Browser. Remove: advertising and reward tokens, the wallet, the VPN, the AI assistant, the telemetry, the daily ping.
   - [Thorium Browser](https://thorium.rocks) 比普通Chromium的性能提高了8-38%
   - [SRWare Iron](https://www.srware.net/iron) 德国安全公司srware开发，去除了使用追踪等功能，增强隐私
-  - [Vivaldi](https://vivaldi.com) Base in Norway挪威，修改的Chromium开源，用户界面闭源，Lingvanex自动翻译。建议至少每6个月登录一次 ⭐
+  - [Vivaldi](https://vivaldi.com) Base in Norway挪威，修改的Chromium开源，用户界面闭源，Lingvanex自动翻译。建议至少每6个月登录一次，缺点是内核更新比较慢。 ⭐
   - [Yandex Browser](https://browser.yandex.com) 来自俄罗斯
   - [Coc Coc Browser](https://coccoc.com/en) 来自越南，in Vietnamese Cốc cốc means that Knock Knock
   - ![GitHub Repo stars](https://img.shields.io/github/stars/tuyafeng/Via) [Via Browser](https://github.com/tuyafeng/Via) (iOS, Android)
   - [Ulaa Browser](https://ulaa.zoho.com) (Windows) 电子邮件提供商Zoho推出的全平台隐私安全浏览器
-  - [Dia Browser](https://www.diabrowser.com)  (macOS, Windows) Atlassian Corporation在2025年9月收购了The Browser Company
+  - [Dia Browser](https://www.diabrowser.com)  (macOS, Windows) Atlassian Corporation在2025年9月收购了The Browser Company ⭐
   - ![GitHub Repo stars](https://img.shields.io/github/stars/deta/surf) [Deta Surf Browser](https://github.com/deta/surf) Deta GmbH 个人AI笔记本应用
   - [Comet](https://www.perplexity.ai/comet) 搜索广告公司Perplexity推出的AI浏览器
   - ![GitHub Repo stars](https://img.shields.io/github/stars/iridium-browser/iridium-browser) [Iridium Browser](https://iridiumbrowser.de) Enhance the privacy
@@ -2060,21 +2122,35 @@ Enjoy 🤩
   - [Epic Privacy Browser](https://epicbrowser.com) 始终在私密模式下运行
   - ![GitHub Repo stars](https://img.shields.io/github/stars/win32ss/supermium) [Supermium](https://github.com/win32ss/supermium) 兼容XP、2003、Vista、7 和 8.x
   - [Samsung Browser](https://browser.samsung.com/) (Windows, Android) 三星浏览器，桌面浏览器基于 Chromium
+  - ![GitHub Repo stars](https://img.shields.io/github/stars/vortexnode/SBrowserX) [SBrowserX](https://github.com/vortexnode/SBrowserX) (Android)
   - [Tempest Browser](https://tempest.com/browser) 暴风雨浏览器
   - ![GitHub Repo stars](https://img.shields.io/github/stars/minbrowser/min) [Min Browser](https://github.com/minbrowser/min) 开源，Chromium 内核
   - ![GitHub Repo stars](https://img.shields.io/github/stars/uazo/cromite) [Cromite](https://github.com/uazo/cromite) (Android, Windows, Linux) Cromite是从Bromite fork（分支）出来的项目，内置广告拦截功能和隐私保护，Win版是绿色版
   - ![GitHub Repo stars](https://img.shields.io/github/stars/gonzazoid/Ultimatum) [Ultimatum](https://github.com/gonzazoid/Ultimatum) (Android) Ultimatum is a chromium fork with webextensions support
-  - ![GitHub Repo stars](https://img.shields.io/github/stars/imputnet/helium) [Helium](https://github.com/imputnet/helium) 氦气,来自imputnet团队(开发过cobalt.tools),based on ungoogled-chromium，将支持 Widevine DRM，支持MV2，内置uBO  ⭐
-  - [Wavebox](https://wavebox.io) 💵
+  - ![GitHub Repo stars](https://img.shields.io/github/stars/imputnet/helium) [Helium](https://github.com/imputnet/helium) Chromium (fork), 氦气, 来自imputnet团队(开发过cobalt.tools), based on ungoogled-chromium，将支持 Widevine DRM，支持MV2，内置uBO  ⭐
+  - [Wavebox](https://wavebox.io) (macOS, Windows, Linux)💵
   - ![GitHub Repo stars](https://img.shields.io/github/stars/MiddleSchoolStudent/BotBrowser) [BotBrowser](https://github.com/MiddleSchoolStudent/BotBrowser) (Windows, macOS, Linux) 绕过 Cloudflare、Shape、PerimeterX、Datadome、Akamai、Kasada、hCaptcha、FunCaptcha 和 reCAPTCHA
-  - ![GitHub Repo stars](https://img.shields.io/github/stars/multiboxlabs/flow-browser) [Flow Browser](https://github.com/multiboxlabs/flow-browser) built on Electron.由于 Electron 的存在，性能会有所下降
-  - ![GitHub Repo stars](https://img.shields.io/github/stars/browseros-ai/BrowserOS) [BrowserOS](https://github.com/browseros-ai/BrowserOS) (macOS, 即将支持 Linux) 在您的浏览器上运行的AI代理，而不是在云中运行
+  - ![GitHub Repo stars](https://img.shields.io/github/stars/multiboxlabs/flow-browser) [Flow Browser](https://github.com/multiboxlabs/flow-browser) built on Electron. 由于 Electron 的存在，性能会有所下降
+  - ![GitHub Repo stars](https://img.shields.io/github/stars/browseros-ai/BrowserOS) [BrowserOS](https://github.com/browseros-ai/BrowserOS) (macOS, Linux) 在您的浏览器上运行的AI代理，而不是在云中运行
   - ![GitHub Repo stars](https://img.shields.io/github/stars/the-ora/browser) [Ora Browser](https://github.com/the-ora/browser) (macOS)
   - [AdsPower](https://www.adspower.com) 指纹浏览器
   - [Sailfish](https://github.com/SailfishBrowser) (iOS, macOS) Open source Chromium Engine
-  - [Elixir](https://github.com/SF-FLAM/ElixirBrowser) (Android) a Chromium-based browser with full extension support
-  - ![GitHub Repo stars](https://img.shields.io/github/stars/VictorKildahl/cra) [Cra](https://github.com/VictorKildahl/cra) (macOS) Chromium-based
-  - ![GitHub Repo stars](https://img.shields.io/github/stars/mantrakp04/ardia) [Ardia](https://github.com/mantrakp04/ardia) (macOS) Chromium-based
+  - [Elixir](https://github.com/SF-FLAM/ElixirBrowser) (Android) Chromium-based browser with full extension support
+  - ![GitHub Repo stars](https://img.shields.io/github/stars/VictorKildahl/cra) [Cra Browser](https://github.com/VictorKildahl/cra) (macOS, iOS) Chromium-based, solo developer
+  - ![GitHub Repo stars](https://img.shields.io/github/stars/mantrakp04/ardia) [Ardia](https://github.com/mantrakp04/ardia) (Windows, macOS, Linux, iOS, Android) Chromium-based. Built with Rust, Helium core
+  - ![GitHub Repo stars](https://img.shields.io/github/stars/razegrowth/Quo) [Quo](https://github.com/razegrowth/Quo)
+  - ![GitHub Repo stars](https://img.shields.io/github/stars/Compass-Browser/Compass) [Compass](https://github.com/Compass-Browser/Compass)
+  - ![GitHub Repo stars](https://img.shields.io/github/stars/MartinPTielemans/ilo) [ilo](https://github.com/MartinPTielemans/ilo)
+  - [Slimjet](https://www.slimjet.com) (Windows, macOS, Linux) Blink，FlashPeak Inc.总部在美国得克萨斯州奥斯丁市
+  - [Luma](https://lumabrowser.dev/)  (Windows) from Italy
+  - ![GitHub Repo stars](https://img.shields.io/github/stars/magnetite-browser/magnetite) [Magnetite](https://github.com/magnetite-browser/magnetite) Built with Rust, Chromium (CEF)
+  - [Strawberry browser](https://strawberrybrowser.com/)
+  - [Orbit Browser](https://github.com/emilnator/orbit) (macOS, Windows, iOS) 基于 Chromium，通过 CEF 嵌入，Built with Rust
+  - [yalqen](https://github.com/YSamed/yalqen)
+  - ![GitHub Repo stars](https://img.shields.io/github/stars/computer-agent-labs/dew) [dew](https://github.com/computer-agent-labs/dew) 由前 SigmaOS 联合创始人开发
+  - [Aside](https://aside.com) (macOS, Windows) Chromium-based
+  - [sideraven](https://github.com/Dweep4269/sideraven) (Android) Iceraven fork with a Zen Browser
+
 
 - [Safari](https://www.apple.com/safari) (macOS, iOS) WebKit引擎，Apple公司开发
   - [SigmaOS](https://sigmaos.com) (macOS) Sigma OS is a browser that uses WebKit, SwiftUI, and A1Kit to offer a fresh and smart browsing experience
@@ -2083,10 +2159,12 @@ Enjoy 🤩
   - [Browser Watch](https://apps.apple.com/us/app/browser-watch-wrist-search/id6466570949) (Apple Watch⌚️)
   - [Gear Browser−Extension Engine](https://apps.apple.com/us/app/gear-browser-extension-engine/id1458962238) (iOS)
   - ![GitHub Repo stars](https://img.shields.io/github/stars/OnionBrowser/OnionBrowser) [Onion Browser](https://github.com/OnionBrowser/OnionBrowser) (iOS) WebKit-based，隐私基础
-  - ![GitHub Repo stars](https://img.shields.io/github/stars/pauljoda/Crest) [Crest Browser](https://github.com/pauljoda/Crest) (iOS, macOS) WebKit
+  - ![GitHub Repo stars](https://img.shields.io/github/stars/pauljoda/Crest) [Crest Browser](https://github.com/pauljoda/Crest) (iOS, macOS, Windows) WebKit
   - [Yab Browser](https://yetanotherbrowser.com/) (iOS, macOS) WebKit, a browser like Arc, with AI
   - [Quetta Browser](https://www.quetta.net) (Windows, macOS, iOS, Android)
-  - ![GitHub Repo stars](https://img.shields.io/github/stars/phibrowser/phibrowser-mac) [Phi Browser](https://github.com/phibrowser/phibrowser-mac) (macOS, Windows)
+  - ![GitHub Repo stars](https://img.shields.io/github/stars/phibrowser/phibrowser-mac) [Phi Browser](https://github.com/phibrowser/phibrowser-mac) (macOS, Windows) Chromium (fork)
+  - ![GitHub Repo stars](https://img.shields.io/github/stars/zephium-browser/zephium) [Zephium](https://github.com/zephium-browser/zephium) (Windows, macOS) Chromium (fork), WebKit on macOS, the engine Safari uses, and WebView2 on Windows
+  - ![GitHub Repo stars](https://img.shields.io/github/stars/driceroland/Search) [Search](https://github.com/driceroland/Search) (macOS, iOS) WebKit
 
 
 - **Firefox，Gecko 内核**
@@ -2100,7 +2178,7 @@ Enjoy 🤩
   - [Fennec F-Droid](https://f-droid.org/packages/org.mozilla.fennec_fdroid) (Android) 火狐的更纯净开源版本
   - ![GitHub Repo stars](https://img.shields.io/github/stars/Floorp-Projects/Floorp) [Floorp](https://github.com/Floorp-Projects/Floorp) (Windows, macOS, Linux, iOS) 基于火狐, 支持鼠标手势, Floorp Notes, Privacy-preserving Firefox-based browser with Chromium-like UI and features ⭐
   - [Tor Browser](https://www.torproject.org) 开源免费，Firefox的修改版本，访问暗网（.onion网站），不支持Widevine
-  - ![GitHub Repo stars](https://img.shields.io/github/stars/zen-browser/desktop) [Zen Browser](https://github.com/zen-browser/desktop) (Windows, macOS, Linux) 缺少Widevine DRM（数字版权管理）许可证，无法访问Netflix、Spotify等需要DRM的流媒体服务 ⭐⭐⭐
+  - ![GitHub Repo stars](https://img.shields.io/github/stars/zen-browser/desktop) [Zen Browser](https://github.com/zen-browser/desktop) (Windows, macOS, Linux) 支持Widevine DRM ⭐⭐⭐
   - ![GitHub Repo stars](https://img.shields.io/github/stars/by-architect/Dejavu) [Dejavu](https://github.com/by-architect/Dejavu) (Android)
   - [IronFox](https://gitlab.com/ironfox-oss/IronFox) (Android) 原[Mull](https://f-droid.org/en/packages/us.spotco.fennec_dos)的延续
   - [Kito Browser](https://play.google.com/store/apps/details?id=com.yjllqint.kito&hl=en) (Android)
@@ -2114,8 +2192,8 @@ Enjoy 🤩
   - [Falkon](https://www.falkon.org) 使用QtWebEngine渲染引擎的KDE Web浏览器
   - ![GitHub Repo stars](https://img.shields.io/github/stars/qutebrowser/qutebrowser) [qutebrowser](https://github.com/qutebrowser/qutebrowser) (Windows, macOS) QtWebEngine引擎，A keyboard-driven, vim-like browser based on Python and Qt.
 
-- ![GitHub Repo stars](https://img.shields.io/github/stars/LadybirdBrowser/ladybird) [Ladybird](https://github.com/LadybirdBrowser/ladybird) (Linux, macOS) using a novel engine based on web standards
-  - [Photon Browser](https://github.com/PhotonBrowser/photon) Built on Ladybird
+- ![GitHub Repo stars](https://img.shields.io/github/stars/LadybirdBrowser/ladybird) [Ladybird](https://github.com/LadybirdBrowser/ladybird) (Linux, macOS) 瓢虫，using a novel engine based on web standards ⭐⭐
+  - ![GitHub Repo stars](https://img.shields.io/github/stars/elarisbrowser/elaris) [Elaris web browser](https://github.com/elarisbrowser/elaris) (Linux, macOS)
 
 
 - ![GitHub Repo stars](https://img.shields.io/github/stars/duckduckgo/apple-browsers) [DuckDuckGo](https://github.com/duckduckgo/apple-browsers) Windows based on Edge WebView2，故意设计不支持扩展，优先极致隐私而非灵活性
@@ -2134,10 +2212,10 @@ Enjoy 🤩
 - [SeaMonkey](https://www.seamonkey-project.org/releases) (Windows, macOS, Linux)
 - ![GitHub Repo stars](https://img.shields.io/github/stars/garuda-linux/firedragon) [Firedragon](https://github.com/garuda-linux/firedragon) (Linux) A Floorp fork with custom branding and opinionated settings 🐉 (mirrored from GitLab)
 
-- [Slimjet](https://www.slimjet.com) (Windows, macOS, Linux)
+
 - [ArcSphere](https://apps.apple.com/us/app/arcsphere-ai-native-browser/id6502280398) (iOS, Android) AI浏览器
-- ![GitHub Repo stars](https://img.shields.io/github/stars/GrapheneOS/Vanadium) [Vanadium](https://github.com/GrapheneOS/Vanadium)  [GrapheneOS](https://github.com/GrapheneOS)用户的浏览器，未正式提供给GrapheneOS以外的用户
-	- ![GitHub Repo stars](https://img.shields.io/github/stars/jqssun/android-titanium-browser) [Titanium Browser for Android](https://github.com/jqssun/android-titanium-browser) 基于GrapheneOS的 Vanadium
+- ![GitHub Repo stars](https://img.shields.io/github/stars/GrapheneOS/Vanadium) [Vanadium](https://github.com/GrapheneOS/Vanadium)  未提供给[GrapheneOS](https://github.com/GrapheneOS)以外的用户
+	- ![GitHub Repo stars](https://img.shields.io/github/stars/jqssun/android-titanium-browser) [Titanium Browser for Android](https://github.com/jqssun/android-titanium-browser) (Android) 基于GrapheneOS的 Vanadium
 - [WebLibre](https://github.com/FaFre/WebLibre)
 
 - 🗃️Archived
@@ -2254,10 +2332,13 @@ Enjoy 🤩
 ### 📂File Manager 文件管理
 
 - ![GitHub Repo stars](https://img.shields.io/github/stars/files-community/Files) [Files](https://github.com/files-community/Files) 开源文件管理器 ⭐
-- [Everything](https://www.voidtools.com) (Windows)文件查找 文件重命名 ⭐
+- ![GitHub Repo stars](https://img.shields.io/github/stars/Koimsurai/Arke) [Arke](https://github.com/Koimsurai/Arke) Built with Rust and GPUI ⭐⭐⭐
+- ![GitHub Repo stars](https://img.shields.io/github/stars/gelenmedya/rustyfiles) [rustyfiles](https://github.com/gelenmedya/rustyfiles) ⭐
+- ![GitHub Repo stars](https://img.shields.io/github/stars/yuan278501381/Tools3000) [Tools3000](https://github.com/yuan278501381/Tools3000) Built with Rust and C++20
+- [Everything](https://www.voidtools.com) (Windows) 文件查找 文件重命名 ⭐
   - ![GitHub Repo stars](https://img.shields.io/github/stars/srwi/EverythingToolbar) [EverythingToolbar](https://github.com/srwi/EverythingToolbar) Tweaked Taskbars
 - [Listary](https://www.listary.com) 第三方的文件管理系统 搜索实用程序
-- [once_power](https://github.com/ilgnefz/once_power) 文件批量重命名工具
+- ![GitHub Repo stars](https://img.shields.io/github/stars/ilgnefz/once_power) [OncePower](https://github.com/ilgnefz/once_power) 文件批量重命名工具
 - [TextSeek](https://www.textseek.net/en) 💵
 - [Agent Ransack](https://www.mythicsoft.com/agentransack) 快速有效地查找硬盘驱动器上的文件
 - ![GitHub Repo stars](https://img.shields.io/github/stars/WinMerge/winmerge) [WinMerge](https://github.com/WinMerge/winmerge) differencing and merging tool
@@ -2266,7 +2347,7 @@ Enjoy 🤩
 - [FastCopy](https://fastcopy.jp) 复制增强工具 ⭐
 - [Bulk Rename Utility](https://www.bulkrenameutility.co.uk) 文件重命名
 - [ReNamer](https://www.den4b.com/products/renamer) (Windows) 文件重命名
-- ![GitHub Repo stars](https://img.shields.io/github/stars/spacedriveapp/spacedrive) [Spacedrive](https://github.com/spacedriveapp/spacedrive) (Windows)
+- ![GitHub Repo stars](https://img.shields.io/github/stars/spacedriveapp/spacedrive) [Spacedrive](https://github.com/spacedriveapp/spacedrive) (Windows) Built with Rust，最近更新Mar 3, 2025
 - [OneCommander](https://www.onecommander.com) (Windows) 分免费版和Pro版
 - [Marta](https://marta.sh) (macOS) File Manager
 - ![GitHub Repo stars](https://img.shields.io/github/stars/MHNightCat/superfile) [superfile](https://github.com/MHNightCat/superfile) (Linux, macOS, Windows) 终端文件管理器
@@ -2285,9 +2366,9 @@ Enjoy 🤩
 
 #### 🌱Launcher 快捷启动
 
-- [Flow Launcher](https://www.flowlauncher.com) 快捷启动工具
+- ![GitHub Repo stars](https://img.shields.io/github/stars/Flow-Launcher/Flow.Launcher) [Flow Launcher](https://github.com/Flow-Launcher/Flow.Launcher) (Windows) 快捷启动工具 ⭐
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Wox-launcher/Wox) [Wox](https://github.com/Wox-launcher/Wox) (Windows, macOS) 开源快速启动工具
-- ![GitHub Repo stars](https://img.shields.io/github/stars/Flow-Launcher/Flow.Launcher) [Flow-Launcher](https://github.com/Flow-Launcher/Flow.Launcher) Quick file search & app launcher  (Windows) ⭐
+- ![GitHub Repo stars](https://img.shields.io/github/stars/Flow-Launcher/Flow.Launcher) [Flow-Launcher](https://github.com/Flow-Launcher/Flow.Launcher) (Windows) Quick file search & app launcher  ⭐
 - ![GitHub Repo stars](https://img.shields.io/github/stars/oliverschwendener/ueli) [ueli](https://github.com/oliverschwendener/ueli) Cross-Platform Keystroke Launcher
 - [GeekDesk](https://github.com/BookerLiu/GeekDesk)
 - [Fences](https://www.stardock.com/products/fences) Stardock公司推出的软件
@@ -2323,6 +2404,7 @@ Enjoy 🤩
 - [Google Drive](https://drive.google.com) 免费15G，单文件5G
   - [Google Photos](https://photos.google.com) 来自谷歌
 - [iCloud](https://www.icloud.com) 来自苹果，免费5G ⭐
+	- ![GitHub Repo stars](https://img.shields.io/github/stars/YashwanthKamireddi/Skykeep) [Skykeep](https://github.com/YashwanthKamireddi/Skykeep)
 - [Dropbox](https://www.dropbox.com) 支持live图，免费版限制三台设备，12个月内活跃
 - [MEGA](https://mega.nz) 来自新西兰，免费20G，3个月内活跃，支持Save HEIC as JPG
 - [Box](https://www.box.com) 总部位于美国，免费版单文件限制250Mb
@@ -2337,7 +2419,8 @@ Enjoy 🤩
 - [InfiniCLOUD](https://infini-cloud.net)
 - [Bitrix24](https://www.bitrix24.fr)
 - [PikPak](https://pikpak.me) 新加坡的团队开发
-- [Filen](https://filen.io) 2020年初在德国雷克林豪森成立，E2EE存储。免费用户3个月内活跃；付费用户（如月付/年付）只要订阅有效无需担心 inactivity 问题；终身计划（lifetime）需每 3 年登录一次。 ⭐
+	- ![GitHub Repo stars](https://img.shields.io/github/stars/NihilDigit/piko) [piko](https://github.com/NihilDigit/piko)
+- [Filen](https://filen.io) 2020年初在德国雷克林豪森成立，E2EE存储。免费用户3个月内活跃；付费用户（如月付/年付）只要订阅有效无需担心 inactivity 问题；lifetime需每 3 年登录一次 ⭐
 - [Sync](https://www.sync.com) 需付费
 - [Proton Drive](https://drive.proton.me) 免费5G，12个月内活跃 ⭐
 - [Rakuten Drive](https://www.rakuten-drive.com) 乐天网盘，免费10G
@@ -2365,6 +2448,7 @@ Enjoy 🤩
 - [Cloudreve](https://github.com/cloudreve/Cloudreve) Self-hosted file management and sharing system, supports multiple storage providers
 - ![GitHub Repo stars](https://img.shields.io/github/stars/lithium0003/ccViewer) [CryptCloudViewer](https://github.com/lithium0003/ccViewer) 可以在 Filen.io 云端播放音乐
 - [LitePan](https://github.com/Ponphil/LitePan) 多网盘聚合与管理工具，支持 Web 界面、WebDAV、STRM 生成、媒体整理等
+- ![GitHub Repo stars](https://img.shields.io/github/stars/fballiano/drivecraft) [drivecraft](https://github.com/fballiano/drivecraft) replacement for the apps of OneDrive, Dropbox, Box, and more，Built with Rust ⭐
 
 #### 🍉Cross-Platform File Transfer 跨平台文件传输
 
@@ -2382,7 +2466,6 @@ Enjoy 🤩
 - ![GitHub Repo stars](https://img.shields.io/github/stars/tailscale/tailcat) [tailcat](https://github.com/tailscale/tailcat)
 - ![GitHub Repo stars](https://img.shields.io/github/stars/denislupookov/altersend) [altersend](https://github.com/denislupookov/altersend)Send files directly between devices over the internet - no cloud storage, no size limits.
 - ![GitHub Repo stars](https://img.shields.io/github/stars/jqssun/android-airplay-server) [AirPlay Receiver for Android](https://github.com/jqssun/android-airplay-server) (Android)
-
 
 - 🗃️Archived
   - [Destiny](https://f-droid.org/packages/com.leastauthority.destiny) (Android) 通过 Magic Wormhole 协议创建的应用程序，2023年最后更新
@@ -2407,8 +2490,9 @@ Enjoy 🤩
 - ![GitHub Repo stars](https://img.shields.io/github/stars/transmission/transmission) [Transmission](https://github.com/transmission/transmission) Bittorrent客户端
 - ![GitHub Repo stars](https://img.shields.io/github/stars/putyy/res-downloader) [res-downloader](https://github.com/putyy/res-downloader) 视频号、小程序、抖音、快手、小红书、直播流、m3u8、酷狗、QQ音乐等常见网络资源下载  ⭐
 - [Internet Download Manager (IDM)](https://www.internetdownloadmanager.com) (Windows)⭐
+- ![GitHub Repo stars](https://img.shields.io/github/stars/anefzaoui/misterdownloadmanager) [Mister Download Manager](https://github.com/anefzaoui/misterdownloadmanager) (Windows, macOS, Linux) Faster than IDM，Built with Rust⭐⭐
 - [nexdm](https://nexdm.in) (Windows)
-- ![GitHub Repo stars](https://img.shields.io/github/stars/anmolkapil/plexo) [plexo](https://github.com/anmolkapil/plexo) (Windows, macOS, and Linux) 通过并行合并多个网络连接加快下载速度
+- ![GitHub Repo stars](https://img.shields.io/github/stars/anmolkapil/plexo) [plexo](https://github.com/anmolkapil/plexo) (Windows, macOS, Linux) 通过并行合并多个网络连接加快下载速度
 - [NeatDownloadManager](https://www.neatdownloadmanager.com/index.php/en)
 - [Torrex Lite](https://apps.microsoft.com/store/detail/torrex-lite-torrent-downloader/9WZDNCRFJB3D)
 - [4K Video Downloader](https://www.4kdownload.com)
@@ -2423,16 +2507,18 @@ Enjoy 🤩
 - ![GitHub Repo stars](https://img.shields.io/github/stars/zhiyiYo/Fluent-M3U8) [Fluent-M3U8](https://github.com/zhiyiYo/Fluent-M3U8) M3U8下载器
 - ![GitHub Repo stars](https://img.shields.io/github/stars/mikf/gallery-dl) [gallery-dl](https://github.com/mikf/gallery-dl) 命令行程序，用于从多个图像托管站点下载图像库和集合
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Ftbom/Aria2Manager) [Aria2Manager](https://github.com/Ftbom/Aria2Manager)
-- ![GitHub Repo stars](https://img.shields.io/github/stars/XiaoYouChR/Ghost-Downloader-3) [Ghost Downloader](https://github.com/XiaoYouChR/Ghost-Downloader-3)
+- ![GitHub Repo stars](https://img.shields.io/github/stars/XiaoYouChR/Ghost-Downloader-3) [Ghost Downloader 3](https://github.com/XiaoYouChR/Ghost-Downloader-3) 支持 ED2K
 - [TwitterDown](https://www.twitterdown.com) 下载X视频
 - [DownLoadPanda](https://dlpanda.com) DL熊猫
 - [SaveTik](https://savetik.co/zh-cn) 下载Tiktok视频
 - ![GitHub Repo stars](https://img.shields.io/github/stars/iyear/tdl) [tdl](https://github.com/iyear/tdl) A Telegram toolkit written in Golang
 - ![GitHub Repo stars](https://img.shields.io/github/stars/krau/SaveAny-Bot) [SaveAny-Bot](https://github.com/krau/SaveAny-Bot) Save Any Telegram File to Anywhere ⭐
-- ![GitHub Repo stars](https://img.shields.io/github/stars/AnInsomniacy/rayburst) [Rayburst](https://github.com/AnInsomniacy/rayburst) Motrix Next is now Rayburst ⭐ ![Last Commit](https://img.shields.io/github/release-date/AnInsomniacy/motrix-next)
-- ![GitHub Repo stars](https://img.shields.io/github/stars/agalwood/Motrix) [Motrix](https://github.com/agalwood/Motrix) 基于electron，Motrix Turbo 2.0复活  ⭐
+- ![GitHub Repo stars](https://img.shields.io/github/stars/AnInsomniacy/rayburst) [Rayburst](https://github.com/AnInsomniacy/rayburst) Motrix Next is now Rayburst, support ed2k ⭐ ![Last Commit](https://img.shields.io/github/release-date/AnInsomniacy/motrix-next)
+- ![GitHub Repo stars](https://img.shields.io/github/stars/agalwood/Motrix) [Motrix](https://github.com/agalwood/Motrix) 基于electron，Motrix Turbo 2.0复活  ⭐⭐
 - ![GitHub Repo stars](https://img.shields.io/github/stars/zerx-lab/FluxDown) [FluxDown](https://github.com/zerx-lab/FluxDown) Rust 驱动的多协议下载管理器 ⭐
 - ![GitHub Repo stars](https://img.shields.io/github/stars/subhra74/xdm) [Xtreme Download Manager](https://github.com/subhra74/xdm) 
+- ![GitHub Repo stars](https://img.shields.io/github/stars/BrisklyDev/brisk) [brisk](https://github.com/BrisklyDev/brisk) Ultra-fast, modern download manager
+- ![GitHub Repo stars](https://img.shields.io/github/stars/FortoGraphy/prism-download-manager) [Prism](https://github.com/FortoGraphy/prism-download-manager) (Windows, macOS and Linux) IDM alternative, 它会把一个文件拆成最多 32 路同时下载，碰上对单个连接限速的服务器，比浏览器直接下载快到 15 倍
 
 - 🗃️Archived
   - [XDown](https://xdown.org) 免费无广告的idm torrent合成体 最后更新2025-05-18
@@ -2442,12 +2528,13 @@ Enjoy 🤩
 ### 🖱️Remote Access and Control 远程访问控制
 
 - [Windows App](https://learn.microsoft.com/en-us/windows-app/get-started-connect-devices-desktops-apps) 微软远程桌面应用 Microsoft Remote Desktop
+- ![GitHub Repo stars](https://img.shields.io/github/stars/burakgon/OpenScreens) [OpenScreens](https://github.com/burakgon/OpenScreens) Remote desktop for Mac, iPhone and iPad
 - [TeamViewer](https://www.teamviewer.com/en-us)
   - [TeamViewer QuickSupport](https://www.teamviewer.com/en/info/quicksupport)
 - [AnyDesk](https://anydesk.com/zhs) 德国公司 ⭐
 - [Anyviewer](https://www.anyviewer.com) 傲梅免费远程桌面软件
 - [Chrome Remote Desktop](https://remotedesktop.google.com/access)
-- ![GitHub Repo stars](https://img.shields.io/github/stars/rustdesk/rustdesk) [RustDesk](https://rustdesk.com) 开源远程桌面客户端软件，可以把中继服务器改成自己的服务器
+- ![GitHub Repo stars](https://img.shields.io/github/stars/rustdesk/rustdesk) [RustDesk](https://rustdesk.com) 远程桌面，可把中继服务器改成自己的，Built with Rust ⭐
 - [HelpWire](https://www.helpwire.app)
 - ![GitHub Repo stars](https://img.shields.io/github/stars/galaxy-s10/billd-desk) [BilldDesk](https://github.com/galaxy-s10/billd-desk) 远程桌面控制，Pro版本需付费
 - ![GitHub Repo stars](https://img.shields.io/github/stars/dchapyshev/aspia) [aspia](https://github.com/dchapyshev/aspia)
@@ -2459,7 +2546,8 @@ Enjoy 🤩
 - [MeshCentral](https://meshcentral.com) 用于远程设备管理的开源、多平台、自托管、功能丰富的网站
 - [WireGuard](https://www.wireguard.com) 远程穿透
 - [woterm](https://github.com/aoyiduo/woterm) (Windows, Linux, macOS) 跨平台远程管理终端
-- [UU Remote](https://uuyc.163.com/) 网易UU远程
+- [UU Remote](https://uuyc.163.com/) 网易UU远程，付费
+- ![GitHub Repo stars](https://img.shields.io/github/stars/sqlpxc/airhand) [Airhand](https://github.com/sqlpxc/airhand) (Windows, macOS, Linux, Android) 采用 QUIC 传输协议，支持硬件编解码，最高可达 120fps
 - ![GitHub Repo stars](https://img.shields.io/github/stars/H-M-H/Weylus) [Weylus](https://github.com/H-M-H/Weylus) 手机变成电脑的触控屏
 - [Deskreen](https://deskreen.com) 电脑的辅助屏幕 Turn any device into a secondary screen for your computer
 - [Lantunnel](https://github.com/lantunnel/lantunnel) 开源内网穿透，加密组网工具
@@ -2564,14 +2652,14 @@ Enjoy 🤩
 - ![GitHub Repo stars](https://img.shields.io/github/stars/dkhamsing/open-source-ios-apps) [Open-Source iOS Apps](https://github.com/dkhamsing/open-source-ios-apps) 开源iOS应用程序
 - [Indie App Santa](https://apps.apple.com/us/app/indie-app-santa/id1594011307) APP限免
 
-- ![GitHub Repo stars](https://img.shields.io/github/stars/altstoreio/AltStore) [AltStore](https://github.com/altstoreio/AltStore) an alternative app store for non-jailbroken iOS devices. 欧盟可用 ⭐
-- ![GitHub Repo stars](https://img.shields.io/github/stars/SideStore/SideStore) [SideStore](https://github.com/SideStore/SideStore) forked from AltStore
+- ![GitHub Repo stars](https://img.shields.io/github/stars/altstoreio/AltStore) [AltStore](https://github.com/altstoreio/AltStore) an alternative app store for non-jailbroken iOS devices. 欧盟可用 
+- ![GitHub Repo stars](https://img.shields.io/github/stars/SideStore/SideStore) [SideStore](https://github.com/SideStore/SideStore) forked from AltStore ⭐
   - ![GitHub Repo stars](https://img.shields.io/github/stars/FrizzleM/SideInstaller) [SideInstaller](https://github.com/FrizzleM/SideInstaller) An an app that installs Sidestore on iOS 27, fully on-device
   - ![GitHub Repo stars](https://img.shields.io/github/stars/nab138/iloader) [iloader](https://github.com/nab138/iloader) (Windows, Linux, macOS) Install SideStore ⭐
   - ![GitHub Repo stars](https://img.shields.io/github/stars/opa334/TrollStore) [TrollStore](https://github.com/opa334/TrollStore) 巨魔商店，需越狱（电话录音，收费游戏免费装，无限制的音乐软件，强力去广告）
-
+- ![GitHub Repo stars](https://img.shields.io/github/stars/barismd/BariStore) [BariStore](https://github.com/barismd/BariStore)
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Lakr233/Asspp) [Asspp](https://github.com/Lakr233/Asspp) 一个界面管理多个 Apple ID，还能获取历史版本
-
+- [ESign Reborn](https://esignreborn.com/zh-hans/) ESign iOS 的替代品
 -  ![GitHub Repo stars](https://img.shields.io/github/stars/LiveContainer/LiveContainer) [LiveContainer](https://github.com/LiveContainer/LiveContainer) Run iOS apps without actually installing them
 - [IPA Installer](https://apps.apple.com/us/app/ipa-installer/id6748286191) (iOS) 专门用来在 iPhone/iPad 上直接安装 .ipa 或 .iipa 格式文件的工具
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Lakr233/vphone-cli) [vphone-cli](https://github.com/Lakr233/vphone-cli) (macOS) 开源命令行工具（MIT），在Mac上跑真实完整 iOS 虚拟机
@@ -2581,10 +2669,15 @@ Enjoy 🤩
 - [AirSign](https://tarplay.com/airsign/guide) 无需PC或Mac，即可直接在设备上签名和安装应用
 - [ForgeSign](https://github.com/Mesutcydev/ForgeSign-iOS) iPhone和iPad的设备内IPA重签名器
 - [AltLoad](https://github.com/mirazbakis/AltLoad) install AltStore and SideStore completely on-device
-- [AltDirect](https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/all-apps.json) SideStore Source
+- AltStore SideStore Source.json: [AltGallery](https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/all-apps.json) , [Apollo for Reddit](https://github.com/Balackburn/Apollo),[Kernarium](https://raw.githubusercontent.com/imxieyi/Kernarium/main/sideload/source.json)
 - ![GitHub Repo stars](https://img.shields.io/github/stars/missuo/resign) [IPA-Resign](https://github.com/missuo/resign) IPA签名工具
 - [Sideloadly](https://sideloadly.io) IPA签名工具
 - ![GitHub Repo stars](https://img.shields.io/github/stars/DanTheMan827/ios-app-signer) [iOS App Signer](https://dantheman827.github.io/ios-app-signer) IPA签名工具
+
+-  iOS运行安卓或Linux
+	- [Twoyi](https://twoyi.app/) (iOS, Android) runs a separate Android system on iPhone or Android phone
+	- ![GitHub Repo stars](https://img.shields.io/github/stars/imxieyi/Kernarium) [Andarium](https://github.com/imxieyi/Kernarium) (iOS) iOS运行安卓
+	- [ALink Apps+](https://alinkgram.com/apps/plus/) installs Android apps on your iPhone
 
 ### 👾Android
 
@@ -2605,6 +2698,7 @@ Enjoy 🤩
   - [TWRP](https://twrp.me) Android设备上进行备份、恢复、刷机
 
 - Android Simulator 安卓模拟器 虚拟化
+  - [WSABuilds](https://github.com/MustardChef/WSABuilds) Run Windows Subsystem For Android on Windows 10/11
   - [腾讯手游助手](https://syzs.qq.com) 腾讯收购了[GameLoop](https://gameloop.fun)
   - [LDplayer](https://www.ldplayer.net)
   - [Android Studio’s](https://developer.android.com/studio)
@@ -2627,6 +2721,9 @@ Enjoy 🤩
   - ![GitHub Repo stars](https://img.shields.io/github/stars/offa/android-foss) [android-foss](https://github.com/offa/android-foss)
   - ![GitHub Repo stars](https://img.shields.io/github/stars/offa/android-foss) [Awesome Android Apps](https://github.com/Psyhackological/AAA)
 
+
+
+
 ### 🐧Linux
 
 - [Distrochooser](https://distrochooser.de/en) 在线网站，帮助Linux初学者选择合适的Linux发行版
@@ -2637,7 +2734,7 @@ Enjoy 🤩
 - [Ubuntu](https://ubuntu.com) 基于Debian，以桌面应用为主的Linux发行版。使用GNOME桌面环境
   - [Linux Mint](https://linuxmint.com) 基于Ubuntu的Linux发行版，由Linux Mint Team团队于2006年开始发行
   - [elementary OS](https://elementary.io) 基于Ubuntu的桌面Linux发行版。采用自有的基于GNOME的名为Pantheon的桌面环境
-  - [Zorin OS](https://zorinos.com) (需付费)基于Ubuntu的Linux发行版。其目的是尽可能的模拟Windows的操作习惯，让用户可以方便的使用
+  - [Zorin OS](https://zorinos.com) 基于Ubuntu的Linux发行版，模拟Windows的操作习惯
   - [Xubuntu](https://xubuntu.org) Ubuntu操作系统的衍生版本。Xubuntu使用Xfce桌面环境，而不是Ubuntu的GNOME桌面环境
 - [Debian](https://www.debian.org) Linux开源社区项目，项目的一切都由其社区成员管理
   - [Vanilla OS](https://vanillaos.org) 新版基于Debian Sid
@@ -2663,6 +2760,7 @@ Enjoy 🤩
 ### 💻Virtual Machine 虚拟机
 
 - [Parallels Desktop for Mac](https://www.parallels.com) (macOS)
+- ![GitHub Repo stars](https://img.shields.io/github/stars/mxhm11cr/WSM) [WSM](https://github.com/mxhm11cr/WSM) Run macOS applications on Windows ⭐
 - [Oracle VirtualBox](https://www.virtualbox.org/wiki/Downloads) 开源免费软件 ⭐
 - [VMware Workstation Pro (Free)](https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware%20Workstation%20Pro&freeDownloads=true) (Windows, Linux) 已被博通Broadcom收购，免费向所有用户开放包括商用，Pro可以同时运行多个虚拟机
   - [VMware macOS Unlocker](https://github.com/paolo-projects/unlocker) 由于VMware Workstation不支持macOS，用此工具就可以使用Apple虚拟机
@@ -2715,7 +2813,7 @@ Enjoy 🤩
 - [Warsow](https://www.warsow.net) 免费和快节奏的FPS游戏
 - [XBOX](https://www.xbox.com) 微软旗下的游戏主机品牌
 - ![GitHub Repo stars](https://img.shields.io/github/stars/bobeff/open-source-games) [open-source-games](https://github.com/bobeff/open-source-games) 
-- [seedds/nxnative](https://github.com/seedds/nxnative)  Switch games running natively on iPhone, iPad and Mac: an NSP folder becomes an unsigned IPA
+- ![GitHub Repo stars](https://img.shields.io/github/stars/seedds/nxnative) [seedds/nxnative](https://github.com/seedds/nxnative)  Switch games running natively on iPhone, iPad and Mac: an NSP folder becomes an unsigned IPA ，把 Switch 游戏打包成 IPA，苹果设备运行任天堂游戏的新方案
 - [Play games across your devices](https://play.google.com/googleplaygames) (Windows)
 ### 🕹️Game Tool 游戏工具
 
@@ -2791,6 +2889,7 @@ Enjoy 🤩
 - [Filehippo](https://filehippo.com)
 - [lo4d](https://www.lo4d.com) 免费软件
 - ![GitHub Repo stars](https://img.shields.io/github/stars/rainxchzed/Github-Store) [Github-Store](https://github.com/rainxchzed/Github-Store) (Android, Windows) App store for GitHub releases
+- ![GitHub Repo stars](https://img.shields.io/github/stars/rustyardorg/rustyard) [rustyard](https://github.com/rustyardorg/rustyard) Rust apps ⭐
 
 ### 影视资源站（PT站、BT资源网站）
 
