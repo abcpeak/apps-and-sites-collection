@@ -1714,7 +1714,7 @@ Enjoy 🤩
 - ![GitHub Repo stars](https://img.shields.io/github/stars/MrKai77/Loop) [Loop](https://github.com/MrKai77/Loop) (macOS) 窗口管理
 - [ShortCat](https://shortcat.app) (macOS) 用键盘操作mac电脑
 - ![GitHub Repo stars](https://img.shields.io/github/stars/noah-nuebling/mac-mouse-fix) [Mac Mouse Fix](https://github.com/noah-nuebling/mac-mouse-fix) (macOS) makes your mouse better
-- [Headphone Control](https://kulaklikkontrol.github.io/) (macOS) Free native menu bar app to switch ANC, ambient sound, EQ, and multipoint for Sony headphones (tested on WH-1000XM5 hardware only; other models untested and unverified)
+- ![GitHub Repo stars](https://img.shields.io/github/stars/kulaklikkontrol/headphone-dial) [Headphone Dial](https://github.com/kulaklikkontrol/headphone-dial) (macOS) Free, open-source menu bar controls for Sony headphones: ANC, ambient sound, EQ, battery and Mac/iPhone audio switching (tested on WH-1000XM5)
 - OCR 图片文字识别
   - ![GitHub Repo stars](https://img.shields.io/github/stars/hiroi-sora/Umi-OCR) [Umi-OCR](https://github.com/hiroi-sora/Umi-OCR) 文字识别工具
   - ![GitHub Repo stars](https://img.shields.io/github/stars/TheJoeFin/Text-Grab) [Text-Grab](https://github.com/TheJoeFin/Text-Grab)
