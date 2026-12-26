@@ -1749,6 +1749,7 @@ Vector Database（向量数据库）
 - ![GitHub Repo stars](https://img.shields.io/github/stars/MrKai77/Loop) [Loop](https://github.com/MrKai77/Loop) (macOS) 窗口管理
 - [ShortCat](https://shortcat.app) (macOS) 用键盘操作mac电脑
 - ![GitHub Repo stars](https://img.shields.io/github/stars/noah-nuebling/mac-mouse-fix) [Mac Mouse Fix](https://github.com/noah-nuebling/mac-mouse-fix) (macOS) makes your mouse better
+- ![GitHub Repo stars](https://img.shields.io/github/stars/kulaklikkontrol/headphone-dial) [Headphone Dial](https://github.com/kulaklikkontrol/headphone-dial) (macOS) Free, open-source menu bar controls for Sony headphones: ANC, ambient sound, EQ, battery and Mac/iPhone audio switching (tested on WH-1000XM5)
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Lemxy/WinRust) [WinRust](https://github.com/Lemxy/WinRust) (Windows) Built with Rust ⭐
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Ray-lea/Argus) [Argus](https://github.com/Ray-lea/Argus) (Windows)  task manager Built with Rust⭐
 - ![GitHub Repo stars](https://img.shields.io/github/stars/RustWTM/RustWTM) [RustWTM](https://github.com/RustWTM/RustWTM)  (Windows) task manager Built with Rust⭐
