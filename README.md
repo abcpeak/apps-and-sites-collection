@@ -2821,6 +2821,7 @@ Vector Database（向量数据库）
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Heroic-Games-Launcher/HeroicGamesLauncher) [HeroicGamesLauncher](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher) (Windows, Linux, macOS) A games launcher for GOG, Amazon and Epic Games
 - [HsFreezer-Hidden-in-the-snow-](https://github.com/superDMS/HsFreezer-Hidden-in-the-snow-) 雪藏HsFreezer (Hidden in the snow)，游戏暂停冻结软件
 - ![GitHub Repo stars](https://img.shields.io/github/stars/game1024/Speedy) [Speedy](https://github.com/game1024/Speedy) 一款开源的游戏变速器
+- ![GitHub Repo stars](https://img.shields.io/github/stars/Jamailar/leanfps) [LeanFPS](https://leanfps.com/) (Windows) 记录游戏帧时间，对比同一场景的 1% Low 和慢帧分布。基础测量免费，调优功能部分收费。
 
 ### 🎮Emulators 掌机模拟器
 
