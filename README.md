@@ -2817,6 +2817,7 @@ Vector Database（向量数据库）
 ### 🕹️Game Tool 游戏工具
 
 - [JoyToKey](https://joytokey.net/en) 游戏摇杆控制
+- ![GitHub Repo stars](https://img.shields.io/github/stars/chosen-man/driver-driver) [Driver Driver](https://github.com/chosen-man/driver-driver) (Android) 为游戏模拟器下载和整理 GPU 驱动，按游戏记录可用的驱动版本。
 - ![GitHub Repo stars](https://img.shields.io/github/stars/JosefNemec/Playnite) [Playnite](https://github.com/JosefNemec/Playnite) An open source video game library manager and launcher with support for 3rd party libraries like Steam, Epic, GOG, EA App, Battle.net ⭐
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Heroic-Games-Launcher/HeroicGamesLauncher) [HeroicGamesLauncher](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher) (Windows, Linux, macOS) A games launcher for GOG, Amazon and Epic Games
 - [HsFreezer-Hidden-in-the-snow-](https://github.com/superDMS/HsFreezer-Hidden-in-the-snow-) 雪藏HsFreezer (Hidden in the snow)，游戏暂停冻结软件
