@@ -1913,6 +1913,7 @@ Vector Database（向量数据库）
 - [CCleaner](https://www.ccleaner.com/ccleaner) ⭐
 - ![GitHub Repo stars](https://img.shields.io/github/stars/itsfatduck/optimizerDuck) [optimizerDuck](https://github.com/itsfatduck/optimizerDuck) ⭐
 - ![GitHub Repo stars](https://img.shields.io/github/stars/TuguiDragos/Peel) [Peel](https://github.com/TuguiDragos/Peel) (macOS)
+- ![GitHub Repo stars](https://img.shields.io/github/stars/SSStingg/Papack) [Papack](https://github.com/SSStingg/Papack) (macOS) Free and open-source (GPL-3.0): migrate apps + data to an external drive, one-click cleanup, WeChat/QQ cache cleaning, 14 languages 开源免费，应用+数据迁移外置盘/一键清理/微信QQ专清，14 种语言
 - ![GitHub Repo stars](https://img.shields.io/github/stars/harry0703/MangoDisk) [MangoDisk](https://github.com/harry0703/MangoDisk) (Windows, macOS) ⭐
 - ![GitHub Repo stars](https://img.shields.io/github/stars/AdventDevInc/kudu) [kudu](https://github.com/AdventDevInc/kudu) (Windows, macOS and Linux) system cleaner and security scanner
 - ![GitHub Repo stars](https://img.shields.io/github/stars/flick9000/winscript) [winscript](https://github.com/flick9000/winscript) (Windows) 从 Windows 中移除预装的冗余软件和不必要的组件。卸载 Microsoft Store、OneDrive、Copilot 和 Edge;禁用小部件、召回和消费者功能;把不需要的都去掉
