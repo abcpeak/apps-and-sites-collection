@@ -2822,6 +2822,7 @@ Vector Database（向量数据库）
 - [HsFreezer-Hidden-in-the-snow-](https://github.com/superDMS/HsFreezer-Hidden-in-the-snow-) 雪藏HsFreezer (Hidden in the snow)，游戏暂停冻结软件
 - ![GitHub Repo stars](https://img.shields.io/github/stars/game1024/Speedy) [Speedy](https://github.com/game1024/Speedy) 一款开源的游戏变速器
 
+- ![GitHub Repo stars](https://img.shields.io/github/stars/SSStingg/SWizardNeo) [SWizardNeo](https://github.com/SSStingg/SWizardNeo) (macOS) Free and open-source (GPL-3.0) Nintendo Switch file transfer & game installer via MTP/DBIbackend/FTP/Hekate USB, 14 languages 开源免费，macOS 上给 Switch 传文件/装游戏，14 种语言
 ### 🎮Emulators 掌机模拟器
 
 - ![GitHub Repo stars](https://img.shields.io/github/stars/rileytestut/Delta) [Delta for iOS](https://github.com/rileytestut/Delta) (iOS)
