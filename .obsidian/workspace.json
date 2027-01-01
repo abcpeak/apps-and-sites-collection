@@ -45,7 +45,7 @@
               "state": {
                 "sortOrder": "alphabetical",
                 "autoReveal": false,
-                "showSearch": false,
+                "showSearch": true,
                 "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
@@ -202,6 +202,8 @@
   },
   "active": "eecbb6c36cbd77ef",
   "lastOpenFiles": [
+    "README.md",
+    "Untitled.md",
     "scripts/README.md",
     "small-lists/apps-built-with-rust.md",
     "small-lists/browser-extensions.md",
@@ -209,9 +211,7 @@
     "small-lists/很好用的开源安卓软件.md",
     "small-lists/web-and-apps-collection.md",
     "small-lists/行业内幕完整版.md",
-    "README.md",
     "small-lists/awesome-free-apps.md",
-    "Untitled.md",
     "chili-certainly88@bravealias.com.md",
     "small-lists/Awesome-Windows.md",
     "small-lists/programthink-README.wiki",

@@ -1429,6 +1429,7 @@ Vector Database（向量数据库）
   - ![GitHub Repo stars](https://img.shields.io/github/stars/thunderbird/thunderbird-android) [K-9 Mail](https://k9mail.app) (Android) Thunderbird
   - [Clean themes for Thunderbird](https://celest-watches.com/clean-themes)
 - ![GitHub Repo stars](https://img.shields.io/github/stars/flectar/mail) [Flectar Mail](https://github.com/flectar/mail) Built with Rust ⭐
+- ![GitHub Repo stars](https://img.shields.io/github/stars/ZIDAN44/mailcraft) [MailCraft](https://github.com/ZIDAN44/mailcraft) Built with Rust
 - [Spark Mail](https://sparkmailapp.com) 乌克兰公司Readdle的邮箱产品
 - [Missive](https://missiveapp.com) 需付费
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Foundry376/Mailspring) [Mailspring](https://github.com/Foundry376/Mailspring) (macOS, Linux, Windows)
@@ -2191,7 +2192,7 @@ Vector Database（向量数据库）
   - [Falkon](https://www.falkon.org) 使用QtWebEngine渲染引擎的KDE Web浏览器
   - ![GitHub Repo stars](https://img.shields.io/github/stars/qutebrowser/qutebrowser) [qutebrowser](https://github.com/qutebrowser/qutebrowser) (Windows, macOS) QtWebEngine引擎，A keyboard-driven, vim-like browser based on Python and Qt.
 
-- ![GitHub Repo stars](https://img.shields.io/github/stars/LadybirdBrowser/ladybird) [Ladybird](https://github.com/LadybirdBrowser/ladybird) (Linux, macOS) 瓢虫，using a novel engine based on web standards ⭐⭐
+- ![GitHub Repo stars](https://img.shields.io/github/stars/LadybirdBrowser/ladybird) [Ladybird](https://github.com/LadybirdBrowser/ladybird) (Linux, macOS, Windows) 瓢虫，using a novel engine based on web standards ⭐⭐
   - ![GitHub Repo stars](https://img.shields.io/github/stars/elarisbrowser/elaris) [Elaris web browser](https://github.com/elarisbrowser/elaris) (Linux, macOS)
 
 
