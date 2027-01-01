@@ -230,7 +230,6 @@ Don't forget to show your appreciation by giving this repository a ⭐Star!
 - ![GitHub Repo stars](https://img.shields.io/github/stars/voideditor/void) [Void](https://github.com/voideditor/void)
 - [JetBrains Rider](https://www.jetbrains.com/rider) .NET and game dev IDE
 - Online code editor 在线代码编辑器
-  - [Visual Studio Code for the Web](https://vscode.dev) VS Code Web
   - [StackBlitz](https://stackblitz.com)
   - [CodePen](https://codepen.io)
   - [CodeSandbox](https://codesandbox.io)
@@ -1291,7 +1290,7 @@ Vector Database（向量数据库）
 
 ### 📑Note Taking 笔记软件
 
-> WYSIWYG（所见即所得）：Marktext、Typora、Obsidian、VS Code、思源（Siyuan）等。本地编辑工具：Typora、VS Code、Notepad++、Obsidian、Trilium等。富文本编辑器（如Word、OneNote）。Obsidian、Joplin、Logseq和Typora都扩展了Markdown语法。
+> WYSIWYG 所见即所得: Marktext, Typora, Obsidian, VS Code, 思源（Siyuan）
 
 - ![GitHub Repo stars](https://img.shields.io/github/stars/AppFlowy-IO/AppFlowy) [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) (Windows, macOS, Linux) 使用Rust和Flutter构建
 - ![GitHub Repo stars](https://img.shields.io/github/stars/zed-industries/zed) [Zed](https://github.com/zed-industries/zed) (Windows, macOS, Linux) code editor Built with Rust ⭐⭐
@@ -1371,7 +1370,7 @@ Vector Database（向量数据库）
 - ![GitHub Repo stars](https://img.shields.io/github/stars/OmGodse/Notally) [Notally](https://github.com/OmGodse/Notally) (Android)
 - [HelixNotes](https://helixnotes.com/) (Linux, Windows, macOS, Android, iOS) GitLab开源
 - ![GitHub Repo stars](https://img.shields.io/github/stars/nikkoxgonzales/RENotepad) [RENotepad](https://github.com/nikkoxgonzales/RENotepad) Built with Rust
-- ![GitHub Repo stars](https://img.shields.io/github/stars/DEEIX-AI/Winc) [Winc](https://github.com/DEEIX-AI/Winc) Built with Rust and CPUI
+- ![GitHub Repo stars](https://img.shields.io/github/stars/DEEIX-AI/Winc) [Winc](https://github.com/DEEIX-AI/Winc) Built with Rust and CPUI ⭐
 - ![GitHub Repo stars](https://img.shields.io/github/stars/DejavuMoe/TypeDown) [TypeDown](https://github.com/DejavuMoe/TypeDown) (macOS, Windows, Linux)
 - [Blue Editor](https://github.com/betterblueblue/blue-editor) 本地 Markdown
 
@@ -1385,7 +1384,7 @@ Vector Database（向量数据库）
 - [Calligre Suite](https://calligra.org)
 - [KDE Office](https://apps.kde.org/categories/office)
 - [Google Docs](https://docs.google.com)
-- Proton Doc 不支持国家emoji
+- [Proton Doc](https://proton.me/drive/docs) 不支持国家emoji
 - [Tally](https://tally.so) 在线表单服务，免费
 - ![GitHub Repo stars](https://img.shields.io/github/stars/ELY-Open-Source/ElyOffice) [ElyOffice](https://github.com/ELY-Open-Source/ElyOffice) offline-first desktop apps in Rust and GPUI
 
@@ -1398,7 +1397,7 @@ Vector Database（向量数据库）
 - [Mail.ru](https://mail.ru) 俄罗斯
 - [Yandex Mail](https://mail.yandex.com) 俄罗斯
 - [GMX Mail](https://signup.gmx.com) 德国
-- [Aster mail](https://astermail.org/) 美国公司,Servers in Germany
+- [Aster mail](https://astermail.org/) 美国公司, Servers in Germany
 - [Naver Mail](https://mail.naver.com) 韩国，36个月不登录会删除账号
 - [Posteo](https://posteo.de) 德国，每年12欧元，还有一个日历应用
 - [Soverin](https://soverin.net)
@@ -1428,7 +1427,7 @@ Vector Database（向量数据库）
 - [Thunderbird](https://www.thunderbird.net) 开源，雷鸟邮件客户端
   - ![GitHub Repo stars](https://img.shields.io/github/stars/thunderbird/thunderbird-android) [K-9 Mail](https://k9mail.app) (Android) Thunderbird
   - [Clean themes for Thunderbird](https://celest-watches.com/clean-themes)
-- ![GitHub Repo stars](https://img.shields.io/github/stars/flectar/mail) [Flectar Mail](https://github.com/flectar/mail) Built with Rust ⭐
+- ![GitHub Repo stars](https://img.shields.io/github/stars/flectar/mail) [Flectar Mail](https://github.com/flectar/mail) (Linux, macOS, Windows, iOS, Android) Built with Rust ⭐
 - ![GitHub Repo stars](https://img.shields.io/github/stars/ZIDAN44/mailcraft) [MailCraft](https://github.com/ZIDAN44/mailcraft) Built with Rust
 - [Spark Mail](https://sparkmailapp.com) 乌克兰公司Readdle的邮箱产品
 - [Missive](https://missiveapp.com) 需付费
@@ -1446,6 +1445,7 @@ Vector Database（向量数据库）
 - ![GitHub Repo stars](https://img.shields.io/github/stars/gopkg-dev/damail) [DaMail](https://github.com/gopkg-dev/damail) AI整合不同邮件
 - ![GitHub Repo stars](https://img.shields.io/github/stars/nimbra-mail/desktop) [Nimbra](https://github.com/nimbra-mail/desktop) Built with Rust ⭐
 - ![GitHub Repo stars](https://img.shields.io/github/stars/daedlock/hyperbox) [hyperbox](https://github.com/daedlock/hyperbox) (Linux, macOS, Windows) Built with Rust ⭐
+- ![GitHub Repo stars](https://img.shields.io/github/stars/SoluceTechnologies/openmailbox) [openmailbox](https://github.com/SoluceTechnologies/openmailbox) (iOS, Android)
 
 #### Mail Forwarding 邮件转发 邮件别名（Alias）
 
@@ -1763,6 +1763,7 @@ Vector Database（向量数据库）
 - Microsoft Official App 微软官方软件
   - [微软开源项目](https://opensource.microsoft.com)
   - ![GitHub Repo stars](https://img.shields.io/github/stars/Microsoft/vscode) [Visual Studio Code](https://code.visualstudio.com) 微软研发的代码编辑器 VS Code 集成开发环境（IDE）
+	  - [Visual Studio Code for the Web](https://vscode.dev) VS Code Web
   - [Sysinternals Suite](https://learn.microsoft.com/en-us/sysinternals/downloads/sysinternals-suite) 微软官方免费提供的系统工具集
     - [ZoomIt](https://learn.microsoft.com/zh-cn/sysinternals/downloads/zoomit) 用于演示的屏幕缩放、批注和录制工具
   - ![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/PowerToys) [Microsoft PowerToys](https://github.com/microsoft/PowerToys) 微软系统增强功能 Windows system utilities to maximize productivity
@@ -1940,8 +1941,9 @@ Vector Database（向量数据库）
 - ![GitHub Repo stars](https://img.shields.io/github/stars/memstechtips/Winhance) [Winhance](https://github.com/memstechtips/Winhance) 删除Windows应用程序（永久）
 - ![GitHub Repo stars](https://img.shields.io/github/stars/jdm-contrib/jdm) [JustDeleteMe](https://github.com/jdm-contrib/jdm) 迅速找到要删除帐户的服务
 - [Doggy Cleaner](https://apps.apple.com/us/app/doggy-cleaner-photo-storage/id6747192774) (iOS) 相册清理
-- ![GitHub Repo stars](https://img.shields.io/github/stars/builtbybel/FluentCleaner) [FluentCleaner](https://github.com/builtbybel/FluentCleaner) (Windows) A real WinUI desktop cleaner with terminal control and multi-database support
+- ![GitHub Repo stars](https://img.shields.io/github/stars/builtbybel/FluentCleaner) [FluentCleaner](https://github.com/builtbybel/FluentCleaner) (Windows) desktop cleaner with terminal control and multi-database support
 - ![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/Procexp-Mac) [Process Explorer](https://github.com/microsoft/Procexp-Mac) (macOS) 微软 Sysinternals 官方出品，进程管理
+- ![GitHub Repo stars](https://img.shields.io/github/stars/thedogecraft/sparkle)[sparkle](https://github.com/thedogecraft/sparkle) (Windows) debloat and optimize
 
 
 - Hardware 检测
