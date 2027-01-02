@@ -1138,6 +1138,7 @@ Don't forget to show your appreciation by giving this repository a ⭐Star!
 - [Bandicam](https://www.bandicam.com/downloads) 由韩国开发的高清游戏及视频录制的电脑工具
 - [SAMPLITUDE](https://www.magix.com/us/music-editing/samplitude) 录音混响
 - [Wondershare Filmora](https://filmora.wondershare.com) 剪辑
+- [GenPlenty](https://genplenty.com/ai-video-editor) 💵 网页端 AI 视频编辑器，用文字描述要修改的画面
 - [XMedia Recode](https://www.xmedia-recode.de/en) 视频处理
 - [Mp3tag](https://www.mp3tag.de/en) 音频标签编辑器 ⭐
 - [Monkey&#39;s Audio](https://www.monkeysaudio.com) 无损音频压缩 Lossless audio compressor
